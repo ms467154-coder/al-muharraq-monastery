@@ -19,6 +19,7 @@ h1,h2,h3,h4{font-family:var(--font-head);font-weight:700;line-height:1.4}
 .topbar.scrolled{box-shadow:0 6px 20px rgba(58,54,50,.10)}
 .topbar .wrap{display:flex;align-items:center;justify-content:space-between;height:var(--h-top);gap:16px}
 .brand{display:flex;align-items:center;gap:12px;font-size:20px;font-weight:700}
+.brand-logo{width:52px;height:52px;border-radius:50%;display:block;object-fit:contain}
 .brand svg{width:26px;height:26px;flex:0 0 26px;fill:var(--sand)}
 .tools{display:flex;align-items:center;gap:10px}
 .lang{display:flex;align-items:center;padding:4px;border:1px solid var(--line);border-radius:999px;background:var(--white-veil)}
