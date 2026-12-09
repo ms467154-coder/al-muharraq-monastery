@@ -103,3 +103,8 @@
 .article .lead-fig .lead-img{display:block;width:100%;max-width:420px;height:auto;margin-inline:auto;
   border-radius:var(--r-img);box-shadow:0 10px 30px rgba(58,54,50,.16)}
 @media (max-width:768px){ .article .lead-fig .lead-img{max-width:100%} }
+
+/* فريم بسيط حوالين الصور */
+.heroimg{border:1px solid rgba(184,162,132,.65);padding:10px;background:var(--paper)}
+.article .lead-fig .lead-img{border:1px solid rgba(184,162,132,.65);padding:8px;background:var(--paper)}
+.ms-ph{border:1px solid rgba(184,162,132,.65)}
