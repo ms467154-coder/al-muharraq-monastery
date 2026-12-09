@@ -15,7 +15,7 @@ h1,h2,h3,h4{font-family:var(--font-head);font-weight:700;line-height:1.4}
 .skip:focus{inset-inline-start:8px;top:8px}
 
 /* ===== الهيدر ===== */
-.topbar{position:sticky;top:0;z-index:40;background:rgba(232,223,210,.92);backdrop-filter:blur(6px);border-bottom:1px solid var(--line);transition:box-shadow .2s}
+.topbar{position:sticky;top:0;z-index:40;background:rgba(232,223,210,.97);border-bottom:1px solid var(--line);transition:box-shadow .2s}
 .topbar.scrolled{box-shadow:0 6px 20px rgba(58,54,50,.10)}
 .topbar .wrap{display:flex;align-items:center;justify-content:space-between;height:var(--h-top);gap:16px}
 .brand{display:flex;align-items:center;gap:12px;font-size:20px;font-weight:700}
