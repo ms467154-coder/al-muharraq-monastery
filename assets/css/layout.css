@@ -88,3 +88,8 @@
   .mast-sub{flex-direction:column;gap:4px;margin:-6px 0 18px;font-size:12px}
   .mast-sub .dotsep{display:none}
 }
+
+/* المقدمة */
+.article .lead{font-size:19.5px}
+.article .lead-fig{margin:0 0 26px}
+@media (max-width:768px){ .article .lead{font-size:18px} .article .lead-fig .ph{height:230px!important} }
