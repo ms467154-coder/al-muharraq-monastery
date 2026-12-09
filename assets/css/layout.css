@@ -93,3 +93,6 @@
 .article .lead{font-size:19.5px}
 .article .lead-fig{margin:0 0 26px}
 @media (max-width:768px){ .article .lead{font-size:18px} .article .lead-fig .ph{height:230px!important} }
+
+/* صورة المقدمة على الموبايل */
+@media (max-width:768px){ .article .lead-fig .ph{height:300px!important} }
