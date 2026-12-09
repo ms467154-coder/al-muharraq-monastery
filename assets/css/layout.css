@@ -105,6 +105,9 @@
 @media (max-width:768px){ .article .lead-fig .lead-img{max-width:100%} }
 
 /* فريم بسيط حوالين الصور */
-.heroimg{border:1px solid rgba(184,162,132,.65);padding:10px;background:var(--paper)}
 .article .lead-fig .lead-img{border:1px solid rgba(184,162,132,.65);padding:8px;background:var(--paper)}
-.ms-ph{border:1px solid rgba(184,162,132,.65)}
+
+/* فريم حوالين صورة الغروب اللي في الرئيسية */
+.ms-ph.fit{display:flex;align-items:center;justify-content:center}
+.ms-ph.fit img{height:100%;width:auto;max-width:none;object-fit:cover;
+  border:1px solid rgba(184,162,132,.75);box-shadow:0 6px 18px rgba(58,54,50,.18)}
