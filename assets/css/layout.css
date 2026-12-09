@@ -175,6 +175,19 @@
 .fig-duo.fig-nat{align-items:start}
 .fig-duo.fig-nat figure img{aspect-ratio:auto;object-fit:contain}
 .fig-duo.fig-nat figcaption{text-align:center}
+/* الهياكل الثلاثة: عمود لكل هيكل، صورتين تحت بعض */
+.haykal-row{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin:26px 0 10px;align-items:start}
+.haykal-col{display:flex;flex-direction:column;gap:14px;margin:0}
+.haykal-col.mid{grid-column:2}
+.haykal-col figure{margin:0}
+.haykal-col figure img{width:100%;height:auto;aspect-ratio:auto;object-fit:contain;border-radius:2px}
+.haykal-col figcaption{text-align:center;font-size:15.5px;line-height:1.8;color:var(--ink-soft);margin-top:10px}
+.haykal-row .haykal-col figure:first-child figcaption{min-height:3.6em}
+@media (max-width:820px){
+  .haykal-row{grid-template-columns:1fr;gap:26px}
+  .haykal-col.mid{grid-column:auto}
+}
+
 /* اقتباس النقش */
 .article blockquote{margin:20px 0;padding:16px 22px;border-inline-start:3px solid var(--sand);background:rgba(162,118,74,.06);border-radius:2px}
 .article blockquote p{font-size:17px;line-height:2.05;margin:0 0 10px;color:var(--ink)}
