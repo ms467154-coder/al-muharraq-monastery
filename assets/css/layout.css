@@ -221,3 +221,7 @@
 .addr{font-size:16.5px;line-height:2;color:var(--ink);margin-bottom:10px}
 .addr strong{font-weight:700}
 @media (max-width:820px){ .map-fig iframe{height:280px} }
+
+/* صفحة المكونات الحديثة: صور تحت بعض بكابشن في النص */
+.fig-stack{margin:26px 0;display:grid;gap:6px}
+.fig-stack figcaption{text-align:center}
