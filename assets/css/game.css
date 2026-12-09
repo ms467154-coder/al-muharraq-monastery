@@ -1,0 +1,73 @@
+/* ===== اللعبة — شاشة المليونير ===== */
+.gamebody{background:radial-gradient(120% 85% at 50% -6%,#2A4D9E 0%,#16306B 26%,#0C1C46 52%,#060D24 78%,#04060F 100%);
+  min-height:100vh;color:#fff;position:relative;overflow-x:hidden}
+.gamebody .beam{position:fixed;top:-40px;inset-inline-start:50%;width:520px;height:520px;transform:translateX(-50%);
+  background:conic-gradient(from 180deg at 50% 0%,rgba(120,170,255,.20),rgba(120,170,255,0) 22%,rgba(120,170,255,.18) 40%,rgba(120,170,255,0) 60%,rgba(120,170,255,.14) 78%,rgba(120,170,255,0));
+  filter:blur(9px);pointer-events:none}
+.gold{background:linear-gradient(180deg,#FFE9A8,#F0C64B 45%,#C99B23);-webkit-background-clip:text;background-clip:text;color:transparent}
+.gwrap{position:relative;max-width:520px;margin-inline:auto;padding:26px 22px 30px;min-height:100vh;display:flex;flex-direction:column}
+.screen{display:none;flex:1;flex-direction:column}
+.screen.on{display:flex}
+.g-kicker{font-size:11px;letter-spacing:2px;color:#9DB4E0;text-align:center}
+.g-cross{color:#D4AF37;font-size:22px;text-align:center;line-height:1;margin-bottom:6px}
+.gwrap h1{font-family:var(--font-head);font-size:31px;text-align:center;margin:8px 0 0;color:#fff}
+.g-sub{font-size:12.5px;color:#A9BDE3;text-align:center;margin-top:8px;line-height:1.7}
+.levels{display:flex;gap:8px;justify-content:center;margin:22px 0 0}
+.lv{flex:1;text-align:center;font-size:14px;padding:11px 0;border-radius:9px;color:#CFDCF5;
+  background:linear-gradient(180deg,rgba(38,66,130,.85),rgba(18,34,78,.9));border:1px solid #33508F}
+.lv.on{color:#1A1200;font-weight:700;background:linear-gradient(180deg,#FFE7A3,#E8BC42 55%,#C2911F);
+  border-color:#F5D67E;box-shadow:0 0 22px rgba(240,198,75,.45)}
+.lv[disabled]{opacity:.45;cursor:not-allowed}
+.ladder{margin:18px auto 0;width:180px}
+.ladder div{display:flex;justify-content:space-between;font-size:12px;padding:3px 10px;border-radius:6px;color:#8EA6D4}
+.ladder .cp{color:#F0C64B;font-weight:600}
+.ladder .cur{color:#1A1200;font-weight:700;
+  background:linear-gradient(90deg,rgba(240,198,75,0),#F0C64B 12%,#FFE9A8 50%,#F0C64B 88%,rgba(240,198,75,0))}
+.g-spacer{flex:1}
+.gbtn{display:block;width:100%;text-align:center;font-family:var(--font-body);font-size:16px;font-weight:700;
+  padding:15px 0;border-radius:11px;background:linear-gradient(180deg,#FFE9A8,#EFC54A 48%,#C69520);
+  color:#1A1200;border:1px solid #FFEEB8;box-shadow:0 6px 18px rgba(240,198,75,.28);margin-top:10px}
+.gbtn.ghost{background:linear-gradient(180deg,rgba(30,52,104,.9),rgba(12,24,56,.95));color:#E7D3A0;
+  border:1px solid #6A5A2E;box-shadow:none}
+.gtop{display:flex;justify-content:space-between;align-items:center;font-size:12px;color:#B9C9E8}
+.gpill{font-size:11px;padding:3px 11px;border-radius:20px;color:#FFE9A8;background:rgba(212,175,55,.14);
+  border:1px solid rgba(212,175,55,.45);display:inline-block;margin-top:5px}
+.timer{width:58px;height:58px;border-radius:50%;display:flex;align-items:center;justify-content:center;flex:0 0 58px;
+  background:conic-gradient(from 0deg,#FFE9A8 0 100%,rgba(255,255,255,.07) 100% 100%);
+  box-shadow:0 0 18px rgba(240,198,75,.35);transition:background .3s}
+.timer b{width:46px;height:46px;border-radius:50%;background:#08132E;display:flex;align-items:center;justify-content:center;
+  font-family:var(--font-head);font-size:17px;font-weight:700;color:#FFE9A8}
+.timer.low{background:conic-gradient(from 0deg,#FF9D8A 0 30%,rgba(255,255,255,.07) 30% 100%);animation:pulse 1s infinite}
+.timer.low b{color:#FF9D8A}
+@keyframes pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.05)}}
+@media (prefers-reduced-motion:reduce){ .timer.low{animation:none} }
+.tlabel{font-size:10.5px;color:#9DB4E0;line-height:1.5;text-align:center}
+.barwrap{height:5px;border-radius:4px;background:#16274F;margin-top:14px;overflow:hidden}
+.barwrap i{display:block;height:100%;background:linear-gradient(90deg,#F0C64B,#FFE9A8);transition:width .3s}
+.imgbox{width:100%;height:172px;border-radius:14px;border:1px solid #3A5AA0;margin-top:16px;
+  background:linear-gradient(145deg,#1B2F5E,#0D1938);display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden}
+.imgbox img{width:100%;height:100%;object-fit:cover}
+.imgbox .tag{position:absolute;bottom:9px;inset-inline-start:9px;font-size:10px;color:#9DB4E0;
+  background:rgba(4,8,20,.7);padding:3px 8px;border-radius:6px;border:1px solid #2B4A86}
+.qtext{font-family:var(--font-head);font-weight:700;font-size:21px;line-height:1.6;text-align:center;margin:22px 6px 0;color:#fff}
+.ans{display:block;width:100%;margin-top:14px;text-align:center;font-family:var(--font-body);font-size:17px;font-weight:700;
+  padding:16px 0;color:#FFE9A8;background:linear-gradient(180deg,rgba(26,46,96,.92),rgba(11,22,52,.95));
+  border:1px solid #D4AF37;clip-path:polygon(4% 0,96% 0,100% 50%,96% 100%,4% 100%,0 50%)}
+.ans.right{border-color:#5BC98C;color:#C9F5D8;background:linear-gradient(180deg,rgba(20,70,52,.9),rgba(8,32,24,.95))}
+.ans.wrong{border-color:#E06A5A;color:#FFD5CD;background:linear-gradient(180deg,rgba(90,26,20,.9),rgba(40,10,8,.95))}
+.ans[disabled]{cursor:default}
+.life{display:flex;justify-content:center;gap:16px;margin-top:auto;padding-top:18px}
+.life i{width:56px;height:56px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-style:normal;
+  font-size:11.5px;font-weight:700;color:#FFE9A8;border:1px solid #D4AF37;
+  background:radial-gradient(circle at 50% 30%,rgba(240,198,75,.22),rgba(10,20,48,.9))}
+.gnote{text-align:center;font-size:13px;color:#A9BDE3;margin-top:14px;min-height:20px}
+.res{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center}
+.scorecircle{width:196px;height:196px;border-radius:50%;display:flex;align-items:center;justify-content:center;flex-direction:column;
+  border:2px solid rgba(240,198,75,.55);background:radial-gradient(circle at 50% 35%,rgba(240,198,75,.14),rgba(6,14,34,.2) 70%);
+  box-shadow:0 0 42px rgba(240,198,75,.18),inset 0 0 0 8px rgba(240,198,75,.05);margin-top:26px}
+.scorenum{font-family:var(--font-head);font-weight:700;font-size:46px;line-height:1;display:flex;align-items:baseline;gap:8px}
+.scorenum small{font-size:20px;color:#C9B98D;font-weight:400}
+.stars{margin-top:10px;font-size:15px;letter-spacing:4px;color:#F0C64B}
+.verdict{font-size:14px;color:#C7D6F2;margin-top:16px;text-align:center;line-height:1.7}
+.gfoot{font-size:12px;color:#7E93BF;text-align:center;margin-top:18px}
+.gfoot a{color:#B9C9E8;border-bottom:1px solid rgba(185,201,232,.4);padding-bottom:1px}

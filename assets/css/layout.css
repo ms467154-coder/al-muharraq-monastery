@@ -1,0 +1,79 @@
+/* ===== الرئيسية ===== */
+.masthead{padding:40px 0 0}
+.mast-title{display:flex;align-items:center;justify-content:center;gap:18px;margin-bottom:24px}
+.mast-title h1{font-size:46px;letter-spacing:.4px;text-align:center}
+.mast-title .orn{width:30px;height:30px;flex:0 0 30px;fill:var(--sand)}
+.heroimg{height:480px}
+@media (max-width:768px){
+  .masthead{padding:26px 0 0}
+  .mast-title h1{font-size:32px}
+  .mast-title .orn{width:22px;height:22px;flex-basis:22px}
+  .heroimg{height:260px}
+}
+
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:36px;padding:34px 0 50px}
+.ms-ph{height:290px}
+.ms-note{margin-top:14px;display:flex;gap:10px;align-items:flex-start}
+.ms-note .dot{width:8px;height:8px;border-radius:50%;background:var(--sand);margin-top:11px;flex:0 0 8px}
+.ms-note p{font-size:16px;color:var(--ink-soft)}
+@media (max-width:820px){ .duo{grid-template-columns:1fr;gap:26px;padding:26px 0 34px} .ms-ph{height:220px} }
+
+.rows{border-top:1px solid var(--line);margin-bottom:52px}
+.row{display:flex;align-items:center;gap:20px;padding:22px 6px;border-bottom:1px solid var(--line);transition:background .18s}
+.row:hover{background:var(--white-veil)}
+.row .num{width:38px;height:38px;flex:0 0 38px;border-radius:50%;border:1px solid rgba(110,90,67,.45);
+  display:flex;align-items:center;justify-content:center;font-size:15px;color:var(--earth)}
+.row h3{font-size:20px;min-width:330px}
+.row .bar{flex:1;margin:0}
+@media (max-width:820px){
+  .row{flex-wrap:wrap;gap:12px}
+  .row h3{min-width:0;font-size:18px;flex:1}
+  .row .bar{display:none}
+}
+
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;margin-bottom:52px}
+.card{background:var(--white-veil);border:1px solid var(--line-soft);border-radius:var(--r-box);overflow:hidden;transition:transform .18s,box-shadow .18s}
+.card:hover{transform:translateY(-3px);box-shadow:var(--shadow-card)}
+.card .ph{height:190px;border-radius:0}
+.card .body{padding:18px 20px 22px}
+.card h3{font-size:19px}
+.card .bar{height:9px;margin-top:10px}
+@media (max-width:900px){ .cards{grid-template-columns:1fr 1fr} }
+@media (max-width:620px){ .cards{grid-template-columns:1fr} }
+
+.modern{display:grid;grid-template-columns:1fr 1.15fr;background:var(--white-veil);border:1px solid var(--line-soft);
+  border-radius:var(--r-box);overflow:hidden;margin-bottom:56px}
+.modern .ph{height:260px;border-radius:0}
+.modern .body{padding:30px 34px;display:flex;flex-direction:column;justify-content:center}
+.modern h3{font-size:22px;margin-bottom:14px}
+@media (max-width:820px){ .modern{grid-template-columns:1fr} .modern .ph{height:200px} .modern .body{padding:22px} }
+
+.cta{text-align:center;padding:26px 0 60px}
+.btnrow{display:flex;gap:20px;justify-content:center;align-items:stretch;flex-wrap:wrap}
+.cta p{margin-top:14px;color:var(--earth);font-size:15px}
+
+/* ===== صفحات داخلية ===== */
+.pagehead{padding:38px 0 10px}
+.backlink{display:inline-flex;align-items:center;gap:8px;color:var(--earth);font-size:15px;margin-bottom:18px}
+.pagehead h1{font-size:38px}
+.pagehead .rule{height:2px;background:var(--sand);width:80px;margin-top:16px}
+@media (max-width:768px){ .pagehead h1{font-size:28px} }
+
+.article{max-width:720px;margin-inline:auto;padding:26px 0 40px;font-size:18px;line-height:2}
+.article p{margin-bottom:16px}
+.article h2{font-size:26px;margin:26px 0 12px}
+.article h3{font-size:20px;margin:20px 0 8px;color:var(--earth)}
+.article figure{margin:24px 0}
+.article figcaption{font-size:13.5px;color:var(--earth);margin-top:8px}
+
+.wip{max-width:720px;margin:30px auto 60px;background:var(--paper);border:1px solid var(--line-soft);
+  border-inline-start:3px solid var(--earth);border-radius:var(--r-box);padding:22px 24px}
+.wip h2{font-size:20px;margin-bottom:8px}
+.wip p{font-size:15.5px;color:var(--ink-soft)}
+
+/* timeline */
+.tl{border-inline-start:2px solid var(--line);margin-inline-start:8px;padding-inline-start:26px}
+.tl .item{position:relative;padding-bottom:26px}
+.tl .item::before{content:"";position:absolute;inset-inline-start:-34px;top:8px;width:12px;height:12px;border-radius:50%;
+  background:var(--sand);border:2px solid var(--bg)}
+.tl .yr{font-family:var(--font-head);font-weight:700;font-size:22px;color:var(--earth)}

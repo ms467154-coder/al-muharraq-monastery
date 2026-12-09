@@ -1,0 +1,74 @@
+<!doctype html>
+<html dir="rtl" lang="ar">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>لعبة الدير — اسم الدير</title>
+<meta name="description" content="لعبة كويز الدير: تلات مستويات، ٥ أسئلة في كل مستوى، ١٥ ثانية للسؤال.">
+<link rel="stylesheet" href="assets/css/fonts.css">
+<link rel="stylesheet" href="assets/css/tokens.css">
+<link rel="stylesheet" href="assets/css/base.css">
+<link rel="stylesheet" href="assets/css/game.css">
+</head>
+<body class="gamebody">
+<div class="beam" aria-hidden="true"></div>
+<div class="gwrap">
+
+  <!-- البداية -->
+  <section class="screen on" id="s-start">
+    <div class="g-cross">✛</div>
+    <div class="g-kicker">ل ع ب ة &nbsp; ا ل د ي ر</div>
+    <h1 class="gold">قد إيه تعرف الدير؟</h1>
+    <p class="g-sub">تلات مستويات، ٥ أسئلة في كل مستوى،<br>و١٥ ثانية للسؤال.</p>
+    <div class="levels" id="levels"></div>
+    <div class="ladder" id="ladder"></div>
+    <div class="g-spacer"></div>
+    <button class="gbtn" id="start">ابدأ اللعب</button>
+    <a class="gbtn ghost" href="catalogue.html">شوف الكتالوج الأول</a>
+    <p class="gfoot"><a href="index.html">رجوع للموقع</a></p>
+  </section>
+
+  <!-- السؤال -->
+  <section class="screen" id="s-q">
+    <div class="gtop">
+      <div style="display:flex;align-items:center;gap:9px">
+        <div class="timer" id="timer"><b id="tnum">٠:١٥</b></div>
+        <div class="tlabel">ثانية<br>للسؤال</div>
+      </div>
+      <div style="text-align:left">
+        <div id="qcount">سؤال ١ من ٥</div>
+        <span class="gpill" id="qlvl">سهل</span>
+      </div>
+    </div>
+    <div class="barwrap"><i id="progress" style="width:20%"></i></div>
+    <div class="imgbox" id="qimg" hidden><img id="qimgel" src="" alt=""><span class="tag">صورة السؤال</span></div>
+    <p class="qtext" id="qtext">…</p>
+    <button class="ans" id="ansTrue" data-v="1">صح</button>
+    <button class="ans" id="ansFalse" data-v="0">خطأ</button>
+    <p class="gnote" id="qnote"></p>
+    <div class="g-spacer"></div>
+    <button class="gbtn" id="next" hidden>السؤال اللي بعده</button>
+    <div class="life" aria-hidden="true"><i>٥٠:٥٠</i><i>صديق</i><i>جمهور</i></div>
+  </section>
+
+  <!-- النتيجة -->
+  <section class="screen" id="s-res">
+    <div class="g-kicker" style="margin-top:6px">ا ل ن ت ي ج ة</div>
+    <div class="res">
+      <h1 class="gold" style="font-size:27px">خلصت المستوى</h1>
+      <div class="scorecircle">
+        <div class="scorenum gold"><span id="scoreNum">٠</span> <small>من</small> ٥</div>
+        <div class="stars" id="stars">☆☆☆</div>
+      </div>
+      <p class="verdict" id="verdict">…</p>
+    </div>
+    <button class="gbtn" id="again">العب تاني</button>
+    <button class="gbtn ghost" id="harder" hidden>المستوى الأصعب</button>
+    <p class="gfoot"><a href="index.html">رجوع للموقع</a></p>
+  </section>
+
+</div>
+<script src="data/questions.js" defer></script>
+<script src="assets/js/game.js" defer></script>
+</body>
+</html>
