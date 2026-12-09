@@ -125,3 +125,7 @@
 .article li{margin-bottom:8px}
 .article ol ol,.article ol ul{margin-top:8px;margin-bottom:0}
 .article strong{color:var(--earth)}
+
+/* الصورة اليمين في الرئيسية: أعرض شوية بنفس الطول */
+.duo > .ms:first-child .ms-ph.fit{height:352px;aspect-ratio:1.15}
+.duo > .ms:first-child .ms-ph.fit img{object-position:center 42%}
