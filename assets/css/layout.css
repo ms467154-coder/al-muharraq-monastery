@@ -224,4 +224,4 @@
 
 /* صفحة المكونات الحديثة: صور تحت بعض بكابشن في النص */
 .fig-stack{margin:26px 0;display:grid;gap:6px}
-.fig-stack figcaption{text-align:center}
+.fig-stack figcaption{text-align:center;font-size:15.5px;line-height:1.85;margin-top:10px;color:var(--ink-soft)}
