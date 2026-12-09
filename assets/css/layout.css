@@ -178,3 +178,7 @@
 .article blockquote{margin:20px 0;padding:16px 22px;border-inline-start:3px solid var(--sand);background:rgba(162,118,74,.06);border-radius:2px}
 .article blockquote p{font-size:17px;line-height:2.05;margin:0 0 10px;color:var(--ink)}
 .article blockquote p:last-child{margin-bottom:0}
+
+/* سطر مختصر تحت عنوان الكارد */
+.card .excerpt{margin:10px 0 0;font-size:14px;line-height:1.8;color:var(--ink-soft);
+  display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
