@@ -109,3 +109,8 @@
 
 /* فريم بسيط حوالين صورة المقدمة */
 .article .lead-fig .lead-img{border:1px solid rgba(184,162,132,.7);padding:9px;background:var(--paper)}
+
+/* فريم طيني حوالين صورة الغروب في الرئيسية (فاريانت ١) */
+.ms-ph.fit{padding:9px;background:var(--paper)}
+.ms-ph.fit img{display:block;width:100%;height:100%;max-width:none;object-fit:cover;object-position:center 30%;
+  border:5px solid #A2764A;border-radius:2px;box-shadow:0 6px 18px rgba(58,54,50,.18)}
