@@ -14,8 +14,8 @@
 
 .duo{display:grid;grid-template-columns:1fr 1fr;gap:36px;padding:34px 0 50px}
 .ms-ph{height:400px}
-.ms-ph.fit{background:linear-gradient(160deg,#EFE7DA 0%,#E3D7C6 60%,#D9C9B3 100%)}
-.ms-ph.fit img{object-fit:contain}
+.ms-ph.fit{height:auto;aspect-ratio:1488/1838;max-width:392px;margin-inline:auto;padding:9px;background:var(--paper)}
+.ms-ph.fit img{display:block;width:100%;height:100%;object-fit:cover;object-position:center 50%;border:5px solid #A2764A;border-radius:2px}
 .ms-note{margin-top:14px;display:flex;gap:10px;align-items:flex-start}
 .ms-note .dot{width:8px;height:8px;border-radius:50%;background:var(--sand);margin-top:11px;flex:0 0 8px}
 .ms-note p{font-size:16px;color:var(--ink-soft)}
@@ -109,8 +109,3 @@
 
 /* فريم بسيط حوالين صورة المقدمة */
 .article .lead-fig .lead-img{border:1px solid rgba(184,162,132,.7);padding:9px;background:var(--paper)}
-
-/* فريم طيني حوالين صورة الغروب في الرئيسية (فاريانت ١) */
-.ms-ph.fit{padding:9px;background:var(--paper)}
-.ms-ph.fit img{display:block;width:100%;height:100%;max-width:none;object-fit:cover;object-position:center 30%;
-  border:5px solid #A2764A;border-radius:2px;box-shadow:0 6px 18px rgba(58,54,50,.18)}
