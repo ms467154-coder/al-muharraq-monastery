@@ -96,3 +96,8 @@
 
 /* صورة المقدمة على الموبايل */
 @media (max-width:768px){ .article .lead-fig .ph{height:300px!important} }
+
+/* صورة المقدمة كاملة زي ما هي، من غير قص */
+.article .lead-fig .lead-img{display:block;width:100%;max-width:560px;height:auto;margin-inline:auto;
+  border-radius:var(--r-img);box-shadow:0 10px 30px rgba(58,54,50,.16)}
+@media (max-width:768px){ .article .lead-fig .lead-img{max-width:100%} }
