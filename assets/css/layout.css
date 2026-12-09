@@ -116,3 +116,12 @@
 
 /* فريم بسيط حوالين صورة المقدمة */
 .article .lead-fig .lead-img{border:5px solid #A2764A;border-radius:2px;padding:9px;background:var(--paper)}
+
+/* صور صفحة المحتويات والقوائم */
+.article figure img{display:block;width:100%;height:auto;border:5px solid #A2764A;border-radius:2px;padding:9px;background:var(--paper)}
+.article ol,.article ul{margin:0 0 18px;padding-inline-start:26px}
+.article ol{list-style:arabic-indic}
+.article ul{list-style:disc}
+.article li{margin-bottom:8px}
+.article ol ol,.article ol ul{margin-top:8px;margin-bottom:0}
+.article strong{color:var(--earth)}
