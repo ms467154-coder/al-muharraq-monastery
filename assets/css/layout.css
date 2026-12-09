@@ -12,7 +12,7 @@
   .heroimg{height:260px;box-shadow:none}
 }
 
-.duo{display:flex;justify-content:center;align-items:flex-start;gap:22px;padding:34px 0 50px}
+.duo{display:flex;justify-content:center;align-items:flex-start;gap:64px;padding:34px 0 50px}
 .duo > .ms{display:block;flex:0 0 auto;max-width:100%}
 .ms-ph{height:400px}
 .ms-ph.fit{height:352px;aspect-ratio:994/1119;max-width:none;margin-inline:0;padding:9px;background:var(--paper)}
