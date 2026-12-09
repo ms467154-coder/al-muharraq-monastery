@@ -14,7 +14,7 @@
 
 .duo{display:grid;grid-template-columns:1fr 1fr;gap:36px;padding:34px 0 50px}
 .ms-ph{height:400px}
-.ms-ph.fit{height:auto;aspect-ratio:1488/1838;max-width:392px;margin-inline:auto;padding:9px;background:var(--paper)}
+.ms-ph.fit{height:auto;aspect-ratio:994/1119;max-width:392px;margin-inline:auto;padding:9px;background:var(--paper)}
 .ms-ph.fit img{display:block;width:100%;height:100%;object-fit:cover;object-position:center 50%;border:5px solid #A2764A;border-radius:2px}
 .ms-note{margin-top:14px;display:flex;gap:10px;align-items:flex-start}
 .ms-note .dot{width:8px;height:8px;border-radius:50%;background:var(--sand);margin-top:11px;flex:0 0 8px}
@@ -101,7 +101,7 @@
 
 /* صورة المقدمة كاملة زي ما هي، من غير قص */
 .article .lead-fig .lead-img{display:block;width:100%;max-width:420px;height:auto;margin-inline:auto;
-  border-radius:var(--r-img);box-shadow:0 10px 30px rgba(58,54,50,.16)}
+  border-radius:var(--r-img)}
 @media (max-width:768px){ .article .lead-fig .lead-img{max-width:100%} }
 
 /* فريم بسيط حوالين الصور */
