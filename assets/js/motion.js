@@ -16,3 +16,21 @@
     io.observe(n);
   });
 })();
+
+/* التنقل بين الصفحات: تلاشي وخروج ناعم */
+(function(){
+  if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  var supported = !!(window.CSS && CSS.supports && CSS.supports('view-transition-name: none'));
+  if (supported) return; // المتصفح بيعمل الانتقال بنفسه
+  document.addEventListener('click', function(e){
+    var a = e.target.closest && e.target.closest('a');
+    if (!a) return;
+    var href = a.getAttribute('href');
+    if (!href || href.charAt(0) === '#' || a.target === '_blank' || a.hasAttribute('download')) return;
+    if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.button !== 0) return;
+    if (a.hostname && a.hostname !== location.hostname) return;
+    e.preventDefault();
+    document.body.classList.add('leaving');
+    setTimeout(function(){ location.href = a.href; }, 210);
+  }, true);
+})();
