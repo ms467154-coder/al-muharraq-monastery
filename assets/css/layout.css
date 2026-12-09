@@ -3,13 +3,13 @@
 .mast-title{display:flex;align-items:center;justify-content:center;gap:18px;margin-bottom:24px}
 .mast-title h1{font-size:46px;letter-spacing:.4px;text-align:center}
 .mast-title .orn{width:30px;height:30px;flex:0 0 30px;fill:var(--sand)}
-.heroimg{height:520px}
-.heroimg img{object-position:center 42%}
+.heroimg{height:auto;max-width:1000px;margin-inline:auto;border-radius:var(--r-img);overflow:hidden;box-shadow:0 12px 34px rgba(58,54,50,.14)}
+.heroimg img{width:100%;height:auto;display:block;object-fit:contain;object-position:center}
 @media (max-width:768px){
   .masthead{padding:26px 0 0}
   .mast-title h1{font-size:32px}
   .mast-title .orn{width:22px;height:22px;flex-basis:22px}
-  .heroimg{height:300px}
+  .heroimg{max-width:100%;height:auto;box-shadow:none}
 }
 
 .duo{display:grid;grid-template-columns:1fr 1fr;gap:36px;padding:34px 0 50px}
