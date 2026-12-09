@@ -108,4 +108,4 @@
 
 
 /* فريم بسيط حوالين صورة المقدمة */
-.article .lead-fig .lead-img{border:1px solid rgba(184,162,132,.7);padding:9px;background:var(--paper)}
+.article .lead-fig .lead-img{border:5px solid #A2764A;border-radius:2px;padding:9px;background:var(--paper)}
