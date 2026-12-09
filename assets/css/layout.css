@@ -169,3 +169,12 @@
   .row .chev{order:3}
   .row .excerpt{order:4;flex:1 1 100%;font-size:13.5px;line-height:1.7;-webkit-line-clamp:3}
 }
+
+/* صورتين جنب بعض بارتفاعهم الطبيعي (مش مقصوصين) */
+.fig-duo.fig-nat{align-items:start}
+.fig-duo.fig-nat figure img{aspect-ratio:auto;object-fit:contain}
+.fig-duo.fig-nat figcaption{text-align:center}
+/* اقتباس النقش */
+.article blockquote{margin:20px 0;padding:16px 22px;border-inline-start:3px solid var(--sand);background:rgba(162,118,74,.06);border-radius:2px}
+.article blockquote p{font-size:17px;line-height:2.05;margin:0 0 10px;color:var(--ink)}
+.article blockquote p:last-child{margin-bottom:0}
