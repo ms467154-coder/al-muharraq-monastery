@@ -251,3 +251,7 @@
 .fig-grid.fig-two{grid-template-columns:repeat(2,1fr)}
 .fig-grid>figcaption{grid-column:1/-1;text-align:center}
 @media (max-width:620px){ .fig-grid.fig-two{grid-template-columns:1fr} }
+.icon-list{list-style:arabic-indic;padding-inline-start:28px;margin:26px 0 10px}
+.icon-list>li{margin-bottom:38px;padding-inline-start:6px}
+.icon-list>li::marker{color:#A2764A;font-weight:700}
+.icon-list figure{margin-top:20px}
