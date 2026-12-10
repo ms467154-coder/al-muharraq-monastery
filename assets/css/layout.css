@@ -247,3 +247,7 @@
 .fig-grid figcaption{text-align:center;font-size:14px;line-height:1.85;color:var(--ink-soft);margin-top:8px}
 @media (max-width:900px){ .fig-grid{grid-template-columns:repeat(2,1fr);gap:14px} }
 @media (max-width:620px){ .fig-grid{grid-template-columns:1fr;gap:18px} }
+
+.fig-grid.fig-two{grid-template-columns:repeat(2,1fr)}
+.fig-grid>figcaption{grid-column:1/-1;text-align:center}
+@media (max-width:620px){ .fig-grid.fig-two{grid-template-columns:1fr} }
