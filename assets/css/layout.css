@@ -72,7 +72,7 @@
 
 .article{max-width:720px;margin-inline:auto;padding:26px 0 40px;font-size:18px;line-height:2}
 .article p{margin-bottom:16px}
-.article h2{font-size:26px;margin:26px 0 12px}
+.article h2{font-size:26px;margin:26px 0 12px;color:var(--earth)}
 .article h3{font-size:20px;margin:20px 0 8px;color:var(--earth)}
 .article figure{margin:24px 0}
 .article figcaption{font-size:16px;line-height:1.85;color:var(--earth);margin-top:9px}

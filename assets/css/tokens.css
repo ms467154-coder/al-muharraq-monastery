@@ -1,8 +1,9 @@
 /* ===== الهوية ===== */
 :root{
-  --bg:#E8DFD2; --ink:#3A3632; --sand:#B8A284; --earth:#6E5A43;
+  --bg:#EDDFDA; --ink:#3A3632; --sand:#B8A284; --earth:#6B1F2E;
+  --burgundy:#6B1F2E; --burgundy-deep:#5E1626; --burgundy-soft:#F3E4E0;
   --paper:#FBF7F0; --light:#F3EDE3; --ink-soft:#4A453F;
-  --line:rgba(110,90,67,.28); --line-soft:rgba(110,90,67,.22);
+  --line:rgba(107,31,46,.24); --line-soft:rgba(107,31,46,.16);
   --white-veil:rgba(255,255,255,.34);
 
   --font-head:'Amiri',serif;

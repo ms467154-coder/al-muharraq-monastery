@@ -1,7 +1,7 @@
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
 body{
-  background:var(--bg); color:var(--ink);
+  background:linear-gradient(180deg,#E7D2CE 0%,#EDDFDA 20%,#F1E7E1 55%,#EDDFDA 100%) fixed; color:var(--ink);
   font-family:var(--font-body); font-size:17px; line-height:1.9;
   -webkit-font-smoothing:antialiased;
 }
@@ -15,24 +15,31 @@ h1,h2,h3,h4{font-family:var(--font-head);font-weight:700;line-height:1.4}
 .skip:focus{inset-inline-start:8px;top:8px}
 
 /* ===== الهيدر ===== */
-.topbar{position:sticky;top:0;z-index:40;background:rgba(232,223,210,.97);border-bottom:1px solid var(--line);transition:box-shadow .2s}
-.topbar.scrolled{box-shadow:0 6px 20px rgba(58,54,50,.10)}
+.topbar{position:sticky;top:0;z-index:40;background:var(--burgundy);border-bottom:1px solid rgba(0,0,0,.18);transition:box-shadow .2s}
+.topbar.scrolled{box-shadow:0 8px 24px rgba(58,20,30,.22)}
 .topbar .wrap{display:flex;align-items:center;justify-content:space-between;height:var(--h-top);gap:16px}
-.brand{display:flex;align-items:center;gap:12px;font-size:20px;font-weight:700}
+.brand{display:flex;align-items:center;gap:12px;font-size:20px;font-weight:700;color:var(--light)}
 .brand-logo{width:52px;height:52px;border-radius:50%;display:block;object-fit:contain}
 .brand svg{width:26px;height:26px;flex:0 0 26px;fill:var(--sand)}
 .tools{display:flex;align-items:center;gap:10px}
 .lang{display:flex;align-items:center;padding:4px;border:1px solid var(--line);border-radius:999px;background:var(--white-veil)}
+.topbar .lang{border-color:rgba(246,237,230,.45);background:rgba(255,255,255,.12)}
 .lang span{padding:4px 12px;border-radius:999px;font-size:13.5px;color:var(--earth)}
+.topbar .lang span{color:#F6EDE6}
+.topbar .lang .on{background:#F6EDE6;color:var(--burgundy)}
 .lang .on{background:var(--earth);color:var(--light)}
 .chip{display:inline-flex;align-items:center;gap:8px;padding:8px 14px;border:1px solid var(--line);border-radius:999px;font-size:14.5px;color:var(--earth);background:var(--white-veil)}
+.topbar .chip{color:#F6EDE6;border-color:rgba(246,237,230,.45);background:rgba(255,255,255,.10)}
+.topbar .chip svg{stroke:#F6EDE6}
 .chip svg{width:16px;height:16px;stroke:var(--earth);fill:none;stroke-width:1.7}
 .burger{display:none;width:44px;height:44px;align-items:center;justify-content:center;border:1px solid var(--line);border-radius:10px}
+.topbar .burger{border-color:rgba(246,237,230,.45)}
+.topbar .burger svg{stroke:#F6EDE6}
 .burger svg{width:22px;height:22px;stroke:var(--earth);fill:none;stroke-width:1.8}
 @media (max-width:900px){
   .tools{display:none}
   .burger{display:inline-flex}
-  .topbar.open .tools{display:flex;position:absolute;inset-inline:0;top:var(--h-top);flex-direction:column;align-items:stretch;gap:8px;background:var(--bg);border-bottom:1px solid var(--line);padding:14px var(--gutter)}
+  .topbar.open .tools{display:flex;position:absolute;inset-inline:0;top:var(--h-top);flex-direction:column;align-items:stretch;gap:8px;background:var(--burgundy-deep);border-bottom:1px solid rgba(0,0,0,.2);padding:14px var(--gutter)}
   .topbar.open .lang{align-self:flex-start}
 }
 
@@ -64,12 +71,12 @@ h1,h2,h3,h4{font-family:var(--font-head);font-weight:700;line-height:1.4}
 .bar.w90{width:90%}.bar.w75{width:75%}.bar.w60{width:60%}.bar.w45{width:45%}
 
 /* ===== الفوتر ===== */
-footer{border-top:1px solid var(--line);padding:24px 0 40px;margin-top:40px}
-footer .wrap{display:flex;justify-content:space-between;align-items:center;color:var(--earth);font-size:15px;gap:16px;flex-wrap:wrap;
+footer{background:var(--burgundy);border-top:1px solid rgba(0,0,0,.18);padding:24px 0 40px;margin-top:40px}
+footer .wrap{display:flex;justify-content:space-between;align-items:center;color:#F3E4DE;font-size:15px;gap:16px;flex-wrap:wrap;
   font-family:'Reem Kufi','Noto Naskh Arabic',system-ui,sans-serif}
 footer .fname{display:flex;align-items:center;gap:9px;font-weight:500}
 footer .fname img{width:24px;height:24px;border-radius:50%;flex:0 0 auto}
-footer a:hover{color:var(--earth-deep,#7A5330)}
+footer a:hover{color:#FFFFFF}
 
 /* ===== رابط نصي ===== */
 .openlink{display:inline-flex;align-items:center;gap:8px;color:var(--earth);font-size:16px;
