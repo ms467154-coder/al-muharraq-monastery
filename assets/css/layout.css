@@ -239,3 +239,11 @@
 /* صفحة المكونات الحديثة: صور تحت بعض بكابشن في النص */
 .fig-stack{margin:26px 0;display:grid;gap:6px}
 .fig-stack figcaption{text-align:center;font-size:17px;line-height:1.95;margin-top:12px;color:var(--ink-soft)}
+
+/* شبكة صور داخل الصفحات */
+.fig-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:28px 0 10px;align-items:start}
+.fig-grid figure{margin:0}
+.fig-grid img{display:block;width:100%;height:auto;border:5px solid #A2764A;border-radius:2px;padding:6px;background:var(--paper)}
+.fig-grid figcaption{text-align:center;font-size:14px;line-height:1.85;color:var(--ink-soft);margin-top:8px}
+@media (max-width:900px){ .fig-grid{grid-template-columns:repeat(2,1fr);gap:14px} }
+@media (max-width:620px){ .fig-grid{grid-template-columns:1fr;gap:18px} }
