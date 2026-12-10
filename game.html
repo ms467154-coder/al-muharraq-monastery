@@ -8,11 +8,11 @@
 <link rel="icon" href="assets/img/brand-logo.png" type="image/png">
 <link rel="preload" href="assets/fonts/amiri-700-arabic.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/noto-naskh-arabic-400-arabic.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/css/fonts.css?v=20261209cr">
-<link rel="stylesheet" href="assets/css/tokens.css?v=20261209cr">
-<link rel="stylesheet" href="assets/css/base.css?v=20261209cr">
-<link rel="stylesheet" href="assets/css/game.css?v=20261209cr">
-<link rel="stylesheet" href="assets/css/motion.css?v=20261209cr">
+<link rel="stylesheet" href="assets/css/fonts.css?v=20261209cs">
+<link rel="stylesheet" href="assets/css/tokens.css?v=20261209cs">
+<link rel="stylesheet" href="assets/css/base.css?v=20261209cs">
+<link rel="stylesheet" href="assets/css/game.css?v=20261209cs">
+<link rel="stylesheet" href="assets/css/motion.css?v=20261209cs">
 </head>
 <body class="gamebody">
 <div class="beam" aria-hidden="true"></div>
@@ -66,10 +66,28 @@
         <div class="stars" id="stars">☆☆☆</div>
       </div>
       <p class="verdict" id="verdict">…</p>
-      <div class="cointotal" id="cointotal"><i class="cico" aria-hidden="true"></i><b id="coinTotal">٠</b><span>نقطة</span></div>
+      <div class="cointotal" id="cointotal"><i class="cico" aria-hidden="true"></i><b id="coinTotal">٠</b><span>مجموعك</span></div>
     </div>
     <button class="gbtn" id="again">العب تاني</button>
     <button class="gbtn ghost" id="harder" hidden>المستوى الأصعب</button>
+    <p class="gfoot"><a href="index.html">رجوع للموقع</a></p>
+  </section>
+
+  <!-- التقييم النهائي -->
+  <section class="screen" id="s-final">
+    <div class="g-kicker" style="margin-top:6px">ا ل ت ق ي ي م &nbsp; ا ل ن ه ا ئ ي</div>
+    <div class="res">
+      <h1 class="gold" style="font-size:26px">خلصت التلات مستويات</h1>
+      <div class="finalcoin">
+        <div class="row"><i class="cico" aria-hidden="true"></i><b id="finTotal">٠</b></div>
+        <span>من ١٥٠٠ نقطة</span>
+      </div>
+      <div class="finrank" id="finRank">…</div>
+      <div class="stars" id="finStars">☆☆☆</div>
+      <p class="verdict" id="finSub">…</p>
+      <div class="finbreak" id="finBreak"></div>
+    </div>
+    <button class="gbtn" id="finAgain">العب من الأول</button>
     <p class="gfoot"><a href="index.html">رجوع للموقع</a></p>
   </section>
 
@@ -83,8 +101,8 @@
     <div class="lvo-coins" id="lvoCoins"></div>
   </div>
 </div>
-<script src="data/questions.js?v=20261209cr" defer></script>
-<script src="assets/js/game.js?v=20261209cr" defer></script>
-<script src="assets/js/motion.js?v=20261209cr" defer></script>
+<script src="data/questions.js?v=20261209cs" defer></script>
+<script src="assets/js/game.js?v=20261209cs" defer></script>
+<script src="assets/js/motion.js?v=20261209cs" defer></script>
 </body>
 </html>

@@ -3,10 +3,16 @@
   var PER=5, TIME=15, ORDER=['easy','medium','hard'];
   var NAMES={easy:'سهل',medium:'متوسط',hard:'صعب'};
   var TIERS=[[5,'خبير الدير'],[4,'زائر متمكن'],[3,'زائر مهتم'],[0,'لسه في حاجات كتير تعرفها']];
+  var FIN=[[15,'خبير الدير','إنت عارف الدير حتة حتة.'],
+           [13,'زائر متمكن','معرفتك بالدير قوية، ناقصك تفاصيل صغيرة.'],
+           [10,'زائر مهتم','أساس حلو، خد لفة على الموقع وارجع تلعب.'],
+           [6,'لسه بتتعرف عليه','بداية كويسة، شوف صفحات الدير الأول.'],
+           [0,'لسه في حاجات كتير تعرفها','ابدأ من الموقع وبعدها ارجع العب.']];
+  var MAX=PER*ORDER.length;
   var KEY='deir.game.v1';
 
   var bank=null, level='easy', qs=[], i=0, score=0, left=TIME, tick=null, locked=false;
-  var PV=100, points=0, coinAnim=null;
+  var PV=100, points=0, coinAnim=null, runLevels={};
   var store=load();
 
   var $=function(id){return document.getElementById(id);};
@@ -89,7 +95,7 @@
       if(bv===correctV(qs[i]) && bv!==v) b.classList.add('right');
     });
   }
-  function show(id){ ['s-start','s-q','s-res'].forEach(function(s){ $(s).classList.toggle('on', s===id); }); }
+  function show(id){ ['s-start','s-q','s-res','s-final'].forEach(function(s){ $(s).classList.toggle('on', s===id); }); }
 
   function buildLevels(){
     $('levels').innerHTML = ORDER.map(function(l){
@@ -117,10 +123,15 @@
     return arr.slice(0,PER);
   }
 
+  function resetRun(){
+    points=0; runLevels={};
+    $('coinNum').textContent=ar(0);
+  }
+
   function startGame(){
     if(!bank) return;
-    qs=pick(); i=0; score=0; points=0;
-    $('coinNum').textContent=ar(0);
+    qs=pick(); i=0; score=0;
+    $('coinNum').textContent=ar(points);
     show('s-q'); renderQ();
   }
 
@@ -189,10 +200,12 @@
     var idx=ORDER.indexOf(level);
     if(score>=4 && idx<ORDER.length-1 && store.unlocked.indexOf(ORDER[idx+1])<0) store.unlocked.push(ORDER[idx+1]);
     save();
+    runLevels[level]=score;
+    if(idx===ORDER.length-1) return showFinal();
     $('scoreNum').textContent=ar(score);
     $('stars').textContent = score>=4?'★★★':(score>=3?'★★☆':'★☆☆');
     $('verdict').textContent='تقييمك: '+TIERS.filter(function(t){return score>=t[0];})[0][1];
-    var total=score*PV, shown=0, tot=$('coinTotal'), tAnim=setInterval(function(){
+    var total=points, shown=0, tot=$('coinTotal'), tAnim=setInterval(function(){
       shown+=Math.max(10,Math.round(total/14));
       if(shown>=total){ shown=total; clearInterval(tAnim); }
       tot.textContent=ar(shown);
@@ -204,8 +217,30 @@
     show('s-res');
   }
 
+  function showFinal(){
+    var right=0;
+    ORDER.forEach(function(l){ if(runLevels[l]!=null) right+=runLevels[l]; });
+    var tier=FIN.filter(function(t){ return right>=t[0]; })[0];
+    var total=points;
+    $('finRank').textContent=tier[1];
+    $('finStars').textContent = right>=13?'★★★':(right>=9?'★★☆':'★☆☆');
+    $('finSub').textContent = tier[2]+' جاوبت '+ar(right)+' من '+ar(MAX)+' صح.';
+    $('finBreak').innerHTML = ORDER.map(function(l){
+      var sc=runLevels[l];
+      return '<i>'+NAMES[l]+': '+(sc==null?'—':ar(sc)+'/٥')+'</i>';
+    }).join('');
+    var shown=0, el=$('finTotal'), a=setInterval(function(){
+      shown+=Math.max(15,Math.round(total/16));
+      if(shown>=total){ shown=total; clearInterval(a); }
+      el.textContent=ar(shown);
+    },55);
+    if(total===0) el.textContent=ar(0);
+    show('s-final');
+  }
+
   // أحداث
   $('start').addEventListener('click',function(){
+    resetRun();
     levelIntro(NAMES[level],'٥ أسئلة · ١٥ ثانية للسؤال · ١٠٠ نقطة للسؤال',startGame);
   });
   $('answers').addEventListener('click',function(e){
@@ -213,7 +248,10 @@
     answer(Number(b.dataset.v), b);
   });
   $('next').addEventListener('click',nextQ);
-  $('again').addEventListener('click',startGame);
+  $('again').addEventListener('click',function(){ resetRun(); startGame(); });
+  $('finAgain').addEventListener('click',function(){
+    resetRun(); level='easy'; buildLevels(); buildLadder(); show('s-start');
+  });
   $('harder').addEventListener('click',function(e){
     level=e.currentTarget.dataset.l;
     levelIntro(NAMES[level],'٥ أسئلة · ١٥ ثانية للسؤال · ١٠٠ نقطة للسؤال',startGame);
