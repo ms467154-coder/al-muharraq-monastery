@@ -8,11 +8,11 @@
 <link rel="icon" href="assets/img/brand-logo.png" type="image/png">
 <link rel="preload" href="assets/fonts/amiri-700-arabic.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/noto-naskh-arabic-400-arabic.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/css/fonts.css?v=20261209cp">
-<link rel="stylesheet" href="assets/css/tokens.css?v=20261209cp">
-<link rel="stylesheet" href="assets/css/base.css?v=20261209cp">
-<link rel="stylesheet" href="assets/css/game.css?v=20261209cp">
-<link rel="stylesheet" href="assets/css/motion.css?v=20261209cp">
+<link rel="stylesheet" href="assets/css/fonts.css?v=20261209cq">
+<link rel="stylesheet" href="assets/css/tokens.css?v=20261209cq">
+<link rel="stylesheet" href="assets/css/base.css?v=20261209cq">
+<link rel="stylesheet" href="assets/css/game.css?v=20261209cq">
+<link rel="stylesheet" href="assets/css/motion.css?v=20261209cq">
 </head>
 <body class="gamebody">
 <div class="beam" aria-hidden="true"></div>
@@ -41,7 +41,9 @@
       </div>
       <div style="text-align:left">
         <div id="qcount">سؤال ١ من ٥</div>
-        <span class="gpill" id="qlvl">سهل</span>
+        <div class="qmeta"><span class="gpill" id="qlvl">سهل</span>
+          <span class="coinhud" id="coinhud"><i class="cico" aria-hidden="true"></i><b id="coinNum">٠</b></span>
+        </div>
       </div>
     </div>
     <div class="barwrap"><i id="progress" style="width:20%"></i></div>
@@ -64,6 +66,7 @@
         <div class="stars" id="stars">☆☆☆</div>
       </div>
       <p class="verdict" id="verdict">…</p>
+      <div class="cointotal" id="cointotal"><i class="cico" aria-hidden="true"></i><b id="coinTotal">٠</b><span>نقطة</span></div>
     </div>
     <button class="gbtn" id="again">العب تاني</button>
     <button class="gbtn ghost" id="harder" hidden>المستوى الأصعب</button>
@@ -71,8 +74,17 @@
   </section>
 
 </div>
-<script src="data/questions.js?v=20261209cp" defer></script>
-<script src="assets/js/game.js?v=20261209cp" defer></script>
-<script src="assets/js/motion.js?v=20261209cp" defer></script>
+
+<div class="lvloverlay" id="lvloverlay" hidden aria-hidden="true">
+  <div class="lvo-inner">
+    <div class="lvo-kicker">ا ل م س ت و ى</div>
+    <div class="lvo-name" id="lvoName">سهل</div>
+    <div class="lvo-sub" id="lvoSub">٥ أسئلة · ١٥ ثانية للسؤال</div>
+    <div class="lvo-coins" id="lvoCoins"></div>
+  </div>
+</div>
+<script src="data/questions.js?v=20261209cq" defer></script>
+<script src="assets/js/game.js?v=20261209cq" defer></script>
+<script src="assets/js/motion.js?v=20261209cq" defer></script>
 </body>
 </html>
