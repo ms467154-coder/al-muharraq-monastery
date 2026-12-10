@@ -125,3 +125,5 @@
 @media (prefers-reduced-motion:reduce){
   .lvloverlay,.lvo-inner,.lvo-coins i,.flycoin{animation-duration:.01ms!important}
 }
+
+.lvloverlay[hidden]{display:none!important}
