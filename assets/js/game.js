@@ -12,6 +12,37 @@
   function load(){ try{ return JSON.parse(localStorage.getItem(KEY))||{best:{},unlocked:['easy']}; }catch(e){ return {best:{},unlocked:['easy']}; } }
   function save(){ try{ localStorage.setItem(KEY, JSON.stringify(store)); }catch(e){} }
   function ar(n){ return String(n).replace(/\d/g,function(d){return '٠١٢٣٤٥٦٧٨٩'[d];}); }
+  function isMCQ(q){ return q.type==='mcq' && q.options && q.options.length; }
+  function correctV(q){ return isMCQ(q)? Number(q.answer) : (q.answer?1:0); }
+  function answerLabel(q){ return isMCQ(q)? q.options[correctV(q)] : (q.answer?'صح':'خطأ'); }
+  function renderAnswers(q){
+    var box=$('answers'); box.innerHTML='';
+    if(isMCQ(q)){
+      q.options.forEach(function(opt,idx){
+        var b=document.createElement('button');
+        b.className='ans opt'; b.type='button'; b.dataset.v=idx;
+        b.innerHTML='<span class="ol">'+ar(idx+1)+'</span><span class="ot">'+opt+'</span>';
+        box.appendChild(b);
+      });
+    } else {
+      [['صح',1],['خطأ',0]].forEach(function(pair){
+        var b=document.createElement('button');
+        b.className='ans'; b.type='button'; b.dataset.v=pair[1];
+        b.textContent=pair[0];
+        box.appendChild(b);
+      });
+    }
+  }
+  function setAnswersDisabled(v){
+    [].forEach.call($('answers').children,function(b){ b.disabled=v; });
+  }
+  function markAnswer(v,ok){
+    [].forEach.call($('answers').children,function(b){
+      var bv=Number(b.dataset.v);
+      if(bv===v) b.classList.add(ok?'right':'wrong');
+      if(bv===correctV(qs[i]) && bv!==v) b.classList.add('right');
+    });
+  }
   function show(id){ ['s-start','s-q','s-res'].forEach(function(s){ $(s).classList.toggle('on', s===id); }); }
 
   function buildLevels(){
@@ -54,8 +85,7 @@
     $('qtext').textContent=q.q;
     $('qnote').textContent='';
     $('next').hidden=true;
-    $('ansTrue').disabled=false; $('ansFalse').disabled=false;
-    $('ansTrue').className='ans'; $('ansFalse').className='ans';
+    renderAnswers(q);
     if(q.img){ $('qimg').hidden=false; $('qimgel').src=q.img; $('qimgel').alt=''; }
     else { $('qimg').hidden=true; }
     startTimer();
@@ -78,23 +108,23 @@
   function answer(v){
     if(locked) return;
     locked=true; clearInterval(tick);
-    var q=qs[i], ok=(v===q.answer);
+    var q=qs[i], ok=(Number(v)===correctV(q));
     if(ok) score++;
-    $('ansTrue').disabled=true; $('ansFalse').disabled=true;
-    $(ok?(v?'ansTrue':'ansFalse'):(v?'ansFalse':'ansTrue')).classList.add(ok?'right':'wrong');
-    if(!ok) $(v?'ansTrue':'ansFalse').classList.add('wrong');
-    else $(v?'ansFalse':'ansTrue').classList.add('right');
-    $('qnote').textContent = (ok?'صح. ':'الإجابة الصح: '+(q.answer?'صح':'خطأ')+'. ')+(q.note||'');
+    setAnswersDisabled(true);
+    markAnswer(Number(v),ok);
+    $('qnote').textContent = (ok?'صح. ':'الإجابة الصح: '+answerLabel(q)+'. ')+(q.note||'');
     $('next').hidden=false;
     $('next').textContent = (i===PER-1)?'شوف نتيجتك':'السؤال اللي بعده';
   }
   function timeout(){
     if(locked) return;
     locked=true;
-    $('ansTrue').disabled=true; $('ansFalse').disabled=true;
+    setAnswersDisabled(true);
     var q=qs[i];
-    $(q.answer?'ansTrue':'ansFalse').classList.add('right');
-    $('qnote').textContent='الوقت خلص. الإجابة الصح: '+(q.answer?'صح':'خطأ')+'. '+(q.note||'');
+    [].forEach.call($('answers').children,function(b){
+      if(Number(b.dataset.v)===correctV(q)) b.classList.add('right');
+    });
+    $('qnote').textContent='الوقت خلص. الإجابة الصح: '+answerLabel(q)+'. '+(q.note||'');
     $('next').hidden=false;
     $('next').textContent=(i===PER-1)?'شوف نتيجتك':'السؤال اللي بعده';
   }
@@ -122,15 +152,16 @@
 
   // أحداث
   $('start').addEventListener('click',startGame);
-  $('ansTrue').addEventListener('click',function(){answer(true);});
-  $('ansFalse').addEventListener('click',function(){answer(false);});
+  $('answers').addEventListener('click',function(e){
+    var b=e.target.closest('.ans'); if(!b||b.disabled) return;
+    answer(Number(b.dataset.v));
+  });
   $('next').addEventListener('click',nextQ);
   $('again').addEventListener('click',startGame);
   $('harder').addEventListener('click',function(e){ level=e.currentTarget.dataset.l; startGame(); });
   addEventListener('keydown',function(e){
     if(!$('s-q').classList.contains('on')) return;
-    if(e.key==='1') answer(true);
-    if(e.key==='2') answer(false);
+    if(/^[1-9]$/.test(e.key)) answer(Number(e.key)-1);
     if(e.key==='Enter' && !$('next').hidden) nextQ();
   });
 

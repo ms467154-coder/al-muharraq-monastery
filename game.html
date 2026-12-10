@@ -8,11 +8,11 @@
 <link rel="icon" href="assets/img/brand-logo.png" type="image/png">
 <link rel="preload" href="assets/fonts/amiri-700-arabic.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/noto-naskh-arabic-400-arabic.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/css/fonts.css?v=20261209cm">
-<link rel="stylesheet" href="assets/css/tokens.css?v=20261209cm">
-<link rel="stylesheet" href="assets/css/base.css?v=20261209cm">
-<link rel="stylesheet" href="assets/css/game.css?v=20261209cm">
-<link rel="stylesheet" href="assets/css/motion.css?v=20261209cm">
+<link rel="stylesheet" href="assets/css/fonts.css?v=20261209co">
+<link rel="stylesheet" href="assets/css/tokens.css?v=20261209co">
+<link rel="stylesheet" href="assets/css/base.css?v=20261209co">
+<link rel="stylesheet" href="assets/css/game.css?v=20261209co">
+<link rel="stylesheet" href="assets/css/motion.css?v=20261209co">
 </head>
 <body class="gamebody">
 <div class="beam" aria-hidden="true"></div>
@@ -47,8 +47,7 @@
     <div class="barwrap"><i id="progress" style="width:20%"></i></div>
     <div class="imgbox" id="qimg" hidden><img id="qimgel" src="" alt=""><span class="tag">صورة السؤال</span></div>
     <p class="qtext" id="qtext">…</p>
-    <button class="ans" id="ansTrue" data-v="1">صح</button>
-    <button class="ans" id="ansFalse" data-v="0">خطأ</button>
+    <div id="answers"></div>
     <p class="gnote" id="qnote"></p>
     <div class="g-spacer"></div>
     <button class="gbtn" id="next" hidden>السؤال اللي بعده</button>
@@ -72,8 +71,8 @@
   </section>
 
 </div>
-<script src="data/questions.js?v=20261209cm" defer></script>
-<script src="assets/js/game.js?v=20261209cm" defer></script>
-<script src="assets/js/motion.js?v=20261209cm" defer></script>
+<script src="data/questions.js?v=20261209co" defer></script>
+<script src="assets/js/game.js?v=20261209co" defer></script>
+<script src="assets/js/motion.js?v=20261209co" defer></script>
 </body>
 </html>
