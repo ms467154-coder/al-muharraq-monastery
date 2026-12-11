@@ -1,8 +1,8 @@
 (function(){
-  var KEY='deir.site.language', I=window.I18N||{en:{},fr:{}};
+  var KEY='deir.site.language', BASE=(document.currentScript&&document.currentScript.src||'').replace(/assets\/js\/i18n\.js.*$/,'');
   function lang(){try{var v=localStorage.getItem(KEY);return v==='en'||v==='fr'?v:'ar';}catch(e){return 'ar';}}
   function norm(s){return String(s).replace(/[\s\u00a0]+/g,' ').trim();}
-  function text(s,l){l=l||lang();if(l==='ar')return s;var d=I[l]||{},k=norm(s),v=Object.prototype.hasOwnProperty.call(d,k)?d[k]:null,gs=window.GAME_TRANSLATIONS&&window.GAME_TRANSLATIONS.static&&window.GAME_TRANSLATIONS.static[k];if(typeof v!=='string'&&gs)v=gs[l];return typeof v==='string'&&v.length?v:s;}
+  function text(s,l){l=l||lang();if(l==='ar')return s;var d=(window.I18N||{})[l]||{},k=norm(s),v=Object.prototype.hasOwnProperty.call(d,k)?d[k]:null,gs=window.GAME_TRANSLATIONS&&window.GAME_TRANSLATIONS.static&&window.GAME_TRANSLATIONS.static[k];if(typeof v!=='string'&&gs)v=gs[l];return typeof v==='string'&&v.length?v:s;}
   function apply(l){
     l=(l==='en'||l==='fr')?l:'ar';
     document.documentElement.lang=l;document.documentElement.dir=l==='ar'?'rtl':'ltr';
@@ -16,7 +16,8 @@
     document.querySelectorAll('[data-lang-choice]').forEach(function(el){var on=el.dataset.langChoice===l;el.classList.toggle('on',on);if(on)el.setAttribute('aria-current','true');else el.removeAttribute('aria-current');});
     window.dispatchEvent(new CustomEvent('site-language-change',{detail:{lang:l}}));
   }
-  function set(l){l=(l==='en'||l==='fr')?l:'ar';try{localStorage.setItem(KEY,l);}catch(e){}apply(l);}
+  function loadDict(cb){if(window.I18N)return cb();var s=document.createElement('script');s.src=BASE+'data/translations.js?v=20261211-speed';s.onload=cb;s.onerror=cb;document.head.appendChild(s);}
+  function set(l){l=(l==='en'||l==='fr')?l:'ar';try{localStorage.setItem(KEY,l);}catch(e){}if(l!=='ar'&&!window.I18N){loadDict(function(){apply(l);});}else{apply(l);}}
   document.addEventListener('click',function(e){var b=e.target.closest('[data-lang-choice]');if(b){e.preventDefault();set(b.dataset.langChoice);}});
   window.SiteI18n={get:lang,t:text,apply:apply,set:set,enable:function(){apply(lang());},isReady:function(){return true;}};
   document.querySelectorAll('[data-lang-choice]').forEach(function(el){el.disabled=false;});

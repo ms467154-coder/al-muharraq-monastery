@@ -26,7 +26,7 @@ window.CATALOGUE = [
     "w": 863,
     "h": 646,
     "srcset": "assets/img/catalogue/photos/photo-001-600.webp 600w, assets/img/catalogue/photos/photo-001.webp 863w",
-    "sizes": "(max-width: 620px) 92vw, (max-width: 1100px) 42vw, 360px"
+    "sizes": "(max-width: 760px) 46vw, (max-width: 1000px) 30vw, 23vw"
   },
   {
     "id": "p002",
@@ -37,7 +37,7 @@ window.CATALOGUE = [
     "w": 1170,
     "h": 1251,
     "srcset": "assets/img/catalogue/photos/photo-002-600.webp 600w, assets/img/catalogue/photos/photo-002.webp 1170w",
-    "sizes": "(max-width: 620px) 92vw, (max-width: 1100px) 42vw, 360px"
+    "sizes": "(max-width: 760px) 46vw, (max-width: 1000px) 30vw, 23vw"
   },
   {
     "id": "p003",
@@ -48,7 +48,7 @@ window.CATALOGUE = [
     "w": 1168,
     "h": 1210,
     "srcset": "assets/img/catalogue/photos/photo-003-600.webp 600w, assets/img/catalogue/photos/photo-003.webp 1168w",
-    "sizes": "(max-width: 620px) 92vw, (max-width: 1100px) 42vw, 360px"
+    "sizes": "(max-width: 760px) 46vw, (max-width: 1000px) 30vw, 23vw"
   },
   {
     "id": "p004",
@@ -59,7 +59,7 @@ window.CATALOGUE = [
     "w": 1168,
     "h": 1239,
     "srcset": "assets/img/catalogue/photos/photo-004-600.webp 600w, assets/img/catalogue/photos/photo-004.webp 1168w",
-    "sizes": "(max-width: 620px) 92vw, (max-width: 1100px) 42vw, 360px"
+    "sizes": "(max-width: 760px) 46vw, (max-width: 1000px) 30vw, 23vw"
   },
   {
     "id": "p005",
@@ -70,7 +70,7 @@ window.CATALOGUE = [
     "w": 1168,
     "h": 1242,
     "srcset": "assets/img/catalogue/photos/photo-005-600.webp 600w, assets/img/catalogue/photos/photo-005.webp 1168w",
-    "sizes": "(max-width: 620px) 92vw, (max-width: 1100px) 42vw, 360px"
+    "sizes": "(max-width: 760px) 46vw, (max-width: 1000px) 30vw, 23vw"
   },
   {
     "id": "p006",
@@ -81,7 +81,7 @@ window.CATALOGUE = [
     "w": 1169,
     "h": 1253,
     "srcset": "assets/img/catalogue/photos/photo-006-600.webp 600w, assets/img/catalogue/photos/photo-006.webp 1169w",
-    "sizes": "(max-width: 620px) 92vw, (max-width: 1100px) 42vw, 360px"
+    "sizes": "(max-width: 760px) 46vw, (max-width: 1000px) 30vw, 23vw"
   },
   {
     "id": "p007",
@@ -92,7 +92,7 @@ window.CATALOGUE = [
     "w": 1168,
     "h": 1236,
     "srcset": "assets/img/catalogue/photos/photo-007-600.webp 600w, assets/img/catalogue/photos/photo-007.webp 1168w",
-    "sizes": "(max-width: 620px) 92vw, (max-width: 1100px) 42vw, 360px"
+    "sizes": "(max-width: 760px) 46vw, (max-width: 1000px) 30vw, 23vw"
   },
   {
     "id": "p008",
@@ -103,7 +103,7 @@ window.CATALOGUE = [
     "w": 1168,
     "h": 1249,
     "srcset": "assets/img/catalogue/photos/photo-008-600.webp 600w, assets/img/catalogue/photos/photo-008.webp 1168w",
-    "sizes": "(max-width: 620px) 92vw, (max-width: 1100px) 42vw, 360px"
+    "sizes": "(max-width: 760px) 46vw, (max-width: 1000px) 30vw, 23vw"
   },
   {
     "id": "p009",
@@ -114,7 +114,7 @@ window.CATALOGUE = [
     "w": 1168,
     "h": 1234,
     "srcset": "assets/img/catalogue/photos/photo-009-600.webp 600w, assets/img/catalogue/photos/photo-009.webp 1168w",
-    "sizes": "(max-width: 620px) 92vw, (max-width: 1100px) 42vw, 360px"
+    "sizes": "(max-width: 760px) 46vw, (max-width: 1000px) 30vw, 23vw"
   },
   {
     "id": "p010",
@@ -125,7 +125,7 @@ window.CATALOGUE = [
     "w": 1168,
     "h": 1242,
     "srcset": "assets/img/catalogue/photos/photo-010-600.webp 600w, assets/img/catalogue/photos/photo-010.webp 1168w",
-    "sizes": "(max-width: 620px) 92vw, (max-width: 1100px) 42vw, 360px"
+    "sizes": "(max-width: 760px) 46vw, (max-width: 1000px) 30vw, 23vw"
   },
   {
     "id": "p011",
@@ -136,7 +136,7 @@ window.CATALOGUE = [
     "w": 1164,
     "h": 1253,
     "srcset": "assets/img/catalogue/photos/photo-011-600.webp 600w, assets/img/catalogue/photos/photo-011.webp 1164w",
-    "sizes": "(max-width: 620px) 92vw, (max-width: 1100px) 42vw, 360px"
+    "sizes": "(max-width: 760px) 46vw, (max-width: 1000px) 30vw, 23vw"
   },
   {
     "id": "p012",
@@ -147,7 +147,7 @@ window.CATALOGUE = [
     "w": 1167,
     "h": 1222,
     "srcset": "assets/img/catalogue/photos/photo-012-600.webp 600w, assets/img/catalogue/photos/photo-012.webp 1167w",
-    "sizes": "(max-width: 620px) 92vw, (max-width: 1100px) 42vw, 360px"
+    "sizes": "(max-width: 760px) 46vw, (max-width: 1000px) 30vw, 23vw"
   },
   {
     "id": "p013",
@@ -158,7 +158,7 @@ window.CATALOGUE = [
     "w": 1169,
     "h": 1248,
     "srcset": "assets/img/catalogue/photos/photo-013-600.webp 600w, assets/img/catalogue/photos/photo-013.webp 1169w",
-    "sizes": "(max-width: 620px) 92vw, (max-width: 1100px) 42vw, 360px"
+    "sizes": "(max-width: 760px) 46vw, (max-width: 1000px) 30vw, 23vw"
   },
   {
     "id": "p014",
@@ -169,7 +169,7 @@ window.CATALOGUE = [
     "w": 1169,
     "h": 1236,
     "srcset": "assets/img/catalogue/photos/photo-014-600.webp 600w, assets/img/catalogue/photos/photo-014.webp 1169w",
-    "sizes": "(max-width: 620px) 92vw, (max-width: 1100px) 42vw, 360px"
+    "sizes": "(max-width: 760px) 46vw, (max-width: 1000px) 30vw, 23vw"
   },
   {
     "id": "p015",
@@ -180,7 +180,7 @@ window.CATALOGUE = [
     "w": 1168,
     "h": 1248,
     "srcset": "assets/img/catalogue/photos/photo-015-600.webp 600w, assets/img/catalogue/photos/photo-015.webp 1168w",
-    "sizes": "(max-width: 620px) 92vw, (max-width: 1100px) 42vw, 360px"
+    "sizes": "(max-width: 760px) 46vw, (max-width: 1000px) 30vw, 23vw"
   },
   {
     "id": "p016",
@@ -191,7 +191,7 @@ window.CATALOGUE = [
     "w": 1167,
     "h": 1243,
     "srcset": "assets/img/catalogue/photos/photo-016-600.webp 600w, assets/img/catalogue/photos/photo-016.webp 1167w",
-    "sizes": "(max-width: 620px) 92vw, (max-width: 1100px) 42vw, 360px"
+    "sizes": "(max-width: 760px) 46vw, (max-width: 1000px) 30vw, 23vw"
   },
   {
     "id": "p017",
@@ -202,7 +202,7 @@ window.CATALOGUE = [
     "w": 952,
     "h": 610,
     "srcset": "assets/img/catalogue/photos/photo-017-600.webp 600w, assets/img/catalogue/photos/photo-017.webp 952w",
-    "sizes": "(max-width: 620px) 92vw, (max-width: 1100px) 42vw, 360px"
+    "sizes": "(max-width: 760px) 46vw, (max-width: 1000px) 30vw, 23vw"
   },
   {
     "id": "p018",
@@ -213,7 +213,7 @@ window.CATALOGUE = [
     "w": 853,
     "h": 1280,
     "srcset": "assets/img/catalogue/photos/photo-018-600.webp 600w, assets/img/catalogue/photos/photo-018.webp 853w",
-    "sizes": "(max-width: 620px) 92vw, (max-width: 1100px) 42vw, 360px"
+    "sizes": "(max-width: 760px) 46vw, (max-width: 1000px) 30vw, 23vw"
   },
   {
     "id": "p019",
@@ -224,7 +224,7 @@ window.CATALOGUE = [
     "w": 1169,
     "h": 1246,
     "srcset": "assets/img/catalogue/photos/photo-019-600.webp 600w, assets/img/catalogue/photos/photo-019.webp 1169w",
-    "sizes": "(max-width: 620px) 92vw, (max-width: 1100px) 42vw, 360px"
+    "sizes": "(max-width: 760px) 46vw, (max-width: 1000px) 30vw, 23vw"
   },
   {
     "id": "p021",
@@ -235,7 +235,7 @@ window.CATALOGUE = [
     "w": 1168,
     "h": 1239,
     "srcset": "assets/img/catalogue/photos/photo-021-600.webp 600w, assets/img/catalogue/photos/photo-021.webp 1168w",
-    "sizes": "(max-width: 620px) 92vw, (max-width: 1100px) 42vw, 360px"
+    "sizes": "(max-width: 760px) 46vw, (max-width: 1000px) 30vw, 23vw"
   },
   {
     "id": "p022",
@@ -246,7 +246,7 @@ window.CATALOGUE = [
     "w": 1168,
     "h": 1222,
     "srcset": "assets/img/catalogue/photos/photo-022-600.webp 600w, assets/img/catalogue/photos/photo-022.webp 1168w",
-    "sizes": "(max-width: 620px) 92vw, (max-width: 1100px) 42vw, 360px"
+    "sizes": "(max-width: 760px) 46vw, (max-width: 1000px) 30vw, 23vw"
   },
   {
     "id": "p023",
@@ -257,7 +257,7 @@ window.CATALOGUE = [
     "w": 1170,
     "h": 1182,
     "srcset": "assets/img/catalogue/photos/photo-023-600.webp 600w, assets/img/catalogue/photos/photo-023.webp 1170w",
-    "sizes": "(max-width: 620px) 92vw, (max-width: 1100px) 42vw, 360px"
+    "sizes": "(max-width: 760px) 46vw, (max-width: 1000px) 30vw, 23vw"
   },
   {
     "id": "p024",
@@ -268,7 +268,7 @@ window.CATALOGUE = [
     "w": 1170,
     "h": 1164,
     "srcset": "assets/img/catalogue/photos/photo-024-600.webp 600w, assets/img/catalogue/photos/photo-024.webp 1170w",
-    "sizes": "(max-width: 620px) 92vw, (max-width: 1100px) 42vw, 360px"
+    "sizes": "(max-width: 760px) 46vw, (max-width: 1000px) 30vw, 23vw"
   },
   {
     "id": "p044",
@@ -279,7 +279,7 @@ window.CATALOGUE = [
     "w": 1280,
     "h": 1180,
     "srcset": "assets/img/catalogue/photos/photo-044-600.webp 600w, assets/img/catalogue/photos/photo-044.webp 1280w",
-    "sizes": "(max-width: 620px) 92vw, (max-width: 1100px) 42vw, 360px"
+    "sizes": "(max-width: 760px) 46vw, (max-width: 1000px) 30vw, 23vw"
   },
   {
     "id": "p029",
@@ -290,7 +290,7 @@ window.CATALOGUE = [
     "w": 1170,
     "h": 1224,
     "srcset": "assets/img/catalogue/photos/photo-029-600.webp 600w, assets/img/catalogue/photos/photo-029.webp 1170w",
-    "sizes": "(max-width: 620px) 92vw, (max-width: 1100px) 42vw, 360px"
+    "sizes": "(max-width: 760px) 46vw, (max-width: 1000px) 30vw, 23vw"
   },
   {
     "id": "p045",
@@ -301,7 +301,7 @@ window.CATALOGUE = [
     "w": 1170,
     "h": 1224,
     "srcset": "assets/img/catalogue/photos/photo-045-600.webp 600w, assets/img/catalogue/photos/photo-045.webp 1170w",
-    "sizes": "(max-width: 620px) 92vw, (max-width: 1100px) 42vw, 360px"
+    "sizes": "(max-width: 760px) 46vw, (max-width: 1000px) 30vw, 23vw"
   },
   {
     "id": "p025",
@@ -312,7 +312,7 @@ window.CATALOGUE = [
     "w": 960,
     "h": 1280,
     "srcset": "assets/img/catalogue/photos/photo-025-600.webp 600w, assets/img/catalogue/photos/photo-025.webp 960w",
-    "sizes": "(max-width: 620px) 92vw, (max-width: 1100px) 42vw, 360px"
+    "sizes": "(max-width: 760px) 46vw, (max-width: 1000px) 30vw, 23vw"
   },
   {
     "id": "p026",
@@ -323,7 +323,7 @@ window.CATALOGUE = [
     "w": 1280,
     "h": 853,
     "srcset": "assets/img/catalogue/photos/photo-026-600.webp 600w, assets/img/catalogue/photos/photo-026.webp 1280w",
-    "sizes": "(max-width: 620px) 92vw, (max-width: 1100px) 42vw, 360px"
+    "sizes": "(max-width: 760px) 46vw, (max-width: 1000px) 30vw, 23vw"
   },
   {
     "id": "p027",
@@ -334,7 +334,7 @@ window.CATALOGUE = [
     "w": 576,
     "h": 1280,
     "srcset": "assets/img/catalogue/photos/photo-027-600.webp 600w, assets/img/catalogue/photos/photo-027.webp 576w",
-    "sizes": "(max-width: 620px) 92vw, (max-width: 1100px) 42vw, 360px"
+    "sizes": "(max-width: 760px) 46vw, (max-width: 1000px) 30vw, 23vw"
   },
   {
     "id": "p028",
@@ -345,7 +345,7 @@ window.CATALOGUE = [
     "w": 1170,
     "h": 1234,
     "srcset": "assets/img/catalogue/photos/photo-028-600.webp 600w, assets/img/catalogue/photos/photo-028.webp 1170w",
-    "sizes": "(max-width: 620px) 92vw, (max-width: 1100px) 42vw, 360px"
+    "sizes": "(max-width: 760px) 46vw, (max-width: 1000px) 30vw, 23vw"
   },
   {
     "id": "p030",
@@ -356,7 +356,7 @@ window.CATALOGUE = [
     "w": 1170,
     "h": 1236,
     "srcset": "assets/img/catalogue/photos/photo-030-600.webp 600w, assets/img/catalogue/photos/photo-030.webp 1170w",
-    "sizes": "(max-width: 620px) 92vw, (max-width: 1100px) 42vw, 360px"
+    "sizes": "(max-width: 760px) 46vw, (max-width: 1000px) 30vw, 23vw"
   },
   {
     "id": "p031",
@@ -367,7 +367,7 @@ window.CATALOGUE = [
     "w": 1170,
     "h": 1249,
     "srcset": "assets/img/catalogue/photos/photo-031-600.webp 600w, assets/img/catalogue/photos/photo-031.webp 1170w",
-    "sizes": "(max-width: 620px) 92vw, (max-width: 1100px) 42vw, 360px"
+    "sizes": "(max-width: 760px) 46vw, (max-width: 1000px) 30vw, 23vw"
   },
   {
     "id": "p032",
@@ -378,7 +378,7 @@ window.CATALOGUE = [
     "w": 1170,
     "h": 1259,
     "srcset": "assets/img/catalogue/photos/photo-032-600.webp 600w, assets/img/catalogue/photos/photo-032.webp 1170w",
-    "sizes": "(max-width: 620px) 92vw, (max-width: 1100px) 42vw, 360px"
+    "sizes": "(max-width: 760px) 46vw, (max-width: 1000px) 30vw, 23vw"
   },
   {
     "id": "p033",
@@ -389,7 +389,7 @@ window.CATALOGUE = [
     "w": 1168,
     "h": 1234,
     "srcset": "assets/img/catalogue/photos/photo-033-600.webp 600w, assets/img/catalogue/photos/photo-033.webp 1168w",
-    "sizes": "(max-width: 620px) 92vw, (max-width: 1100px) 42vw, 360px"
+    "sizes": "(max-width: 760px) 46vw, (max-width: 1000px) 30vw, 23vw"
   },
   {
     "id": "p034",
@@ -400,7 +400,7 @@ window.CATALOGUE = [
     "w": 1169,
     "h": 1241,
     "srcset": "assets/img/catalogue/photos/photo-034-600.webp 600w, assets/img/catalogue/photos/photo-034.webp 1169w",
-    "sizes": "(max-width: 620px) 92vw, (max-width: 1100px) 42vw, 360px"
+    "sizes": "(max-width: 760px) 46vw, (max-width: 1000px) 30vw, 23vw"
   },
   {
     "id": "p035",
@@ -411,7 +411,7 @@ window.CATALOGUE = [
     "w": 1168,
     "h": 1241,
     "srcset": "assets/img/catalogue/photos/photo-035-600.webp 600w, assets/img/catalogue/photos/photo-035.webp 1168w",
-    "sizes": "(max-width: 620px) 92vw, (max-width: 1100px) 42vw, 360px"
+    "sizes": "(max-width: 760px) 46vw, (max-width: 1000px) 30vw, 23vw"
   },
   {
     "id": "p036",
@@ -422,7 +422,7 @@ window.CATALOGUE = [
     "w": 1168,
     "h": 1244,
     "srcset": "assets/img/catalogue/photos/photo-036-600.webp 600w, assets/img/catalogue/photos/photo-036.webp 1168w",
-    "sizes": "(max-width: 620px) 92vw, (max-width: 1100px) 42vw, 360px"
+    "sizes": "(max-width: 760px) 46vw, (max-width: 1000px) 30vw, 23vw"
   },
   {
     "id": "p037",
@@ -433,7 +433,7 @@ window.CATALOGUE = [
     "w": 1170,
     "h": 1254,
     "srcset": "assets/img/catalogue/photos/photo-037-600.webp 600w, assets/img/catalogue/photos/photo-037.webp 1170w",
-    "sizes": "(max-width: 620px) 92vw, (max-width: 1100px) 42vw, 360px"
+    "sizes": "(max-width: 760px) 46vw, (max-width: 1000px) 30vw, 23vw"
   },
   {
     "id": "p038",
@@ -444,7 +444,7 @@ window.CATALOGUE = [
     "w": 1170,
     "h": 1246,
     "srcset": "assets/img/catalogue/photos/photo-038-600.webp 600w, assets/img/catalogue/photos/photo-038.webp 1170w",
-    "sizes": "(max-width: 620px) 92vw, (max-width: 1100px) 42vw, 360px"
+    "sizes": "(max-width: 760px) 46vw, (max-width: 1000px) 30vw, 23vw"
   },
   {
     "id": "p039",
@@ -455,7 +455,7 @@ window.CATALOGUE = [
     "w": 1170,
     "h": 1251,
     "srcset": "assets/img/catalogue/photos/photo-039-600.webp 600w, assets/img/catalogue/photos/photo-039.webp 1170w",
-    "sizes": "(max-width: 620px) 92vw, (max-width: 1100px) 42vw, 360px"
+    "sizes": "(max-width: 760px) 46vw, (max-width: 1000px) 30vw, 23vw"
   },
   {
     "id": "p040",
@@ -466,7 +466,7 @@ window.CATALOGUE = [
     "w": 1170,
     "h": 1224,
     "srcset": "assets/img/catalogue/photos/photo-040-600.webp 600w, assets/img/catalogue/photos/photo-040.webp 1170w",
-    "sizes": "(max-width: 620px) 92vw, (max-width: 1100px) 42vw, 360px"
+    "sizes": "(max-width: 760px) 46vw, (max-width: 1000px) 30vw, 23vw"
   },
   {
     "id": "p041",
@@ -477,7 +477,7 @@ window.CATALOGUE = [
     "w": 1169,
     "h": 1242,
     "srcset": "assets/img/catalogue/photos/photo-041-600.webp 600w, assets/img/catalogue/photos/photo-041.webp 1169w",
-    "sizes": "(max-width: 620px) 92vw, (max-width: 1100px) 42vw, 360px"
+    "sizes": "(max-width: 760px) 46vw, (max-width: 1000px) 30vw, 23vw"
   },
   {
     "id": "p042",
@@ -488,7 +488,7 @@ window.CATALOGUE = [
     "w": 1170,
     "h": 1212,
     "srcset": "assets/img/catalogue/photos/photo-042-600.webp 600w, assets/img/catalogue/photos/photo-042.webp 1170w",
-    "sizes": "(max-width: 620px) 92vw, (max-width: 1100px) 42vw, 360px"
+    "sizes": "(max-width: 760px) 46vw, (max-width: 1000px) 30vw, 23vw"
   },
   {
     "id": "p043",
@@ -499,7 +499,7 @@ window.CATALOGUE = [
     "w": 1170,
     "h": 1216,
     "srcset": "assets/img/catalogue/photos/photo-043-600.webp 600w, assets/img/catalogue/photos/photo-043.webp 1170w",
-    "sizes": "(max-width: 620px) 92vw, (max-width: 1100px) 42vw, 360px"
+    "sizes": "(max-width: 760px) 46vw, (max-width: 1000px) 30vw, 23vw"
   },
   {
     "id": "p046",
@@ -510,7 +510,7 @@ window.CATALOGUE = [
     "w": 1280,
     "h": 850,
     "srcset": "assets/img/catalogue/photos/photo-046-600.webp 600w, assets/img/catalogue/photos/photo-046.webp 1280w",
-    "sizes": "(max-width: 620px) 92vw, (max-width: 1100px) 42vw, 360px"
+    "sizes": "(max-width: 760px) 46vw, (max-width: 1000px) 30vw, 23vw"
   },
   {
     "id": "p047",
@@ -521,7 +521,7 @@ window.CATALOGUE = [
     "w": 1170,
     "h": 1234,
     "srcset": "assets/img/catalogue/photos/photo-047-600.webp 600w, assets/img/catalogue/photos/photo-047.webp 1170w",
-    "sizes": "(max-width: 620px) 92vw, (max-width: 1100px) 42vw, 360px"
+    "sizes": "(max-width: 760px) 46vw, (max-width: 1000px) 30vw, 23vw"
   },
   {
     "id": "p048",
@@ -532,7 +532,7 @@ window.CATALOGUE = [
     "w": 1169,
     "h": 1253,
     "srcset": "assets/img/catalogue/photos/photo-048-600.webp 600w, assets/img/catalogue/photos/photo-048.webp 1169w",
-    "sizes": "(max-width: 620px) 92vw, (max-width: 1100px) 42vw, 360px"
+    "sizes": "(max-width: 760px) 46vw, (max-width: 1000px) 30vw, 23vw"
   },
   {
     "id": "p049",
@@ -543,7 +543,7 @@ window.CATALOGUE = [
     "w": 853,
     "h": 1280,
     "srcset": "assets/img/catalogue/photos/photo-049-600.webp 600w, assets/img/catalogue/photos/photo-049.webp 853w",
-    "sizes": "(max-width: 620px) 92vw, (max-width: 1100px) 42vw, 360px"
+    "sizes": "(max-width: 760px) 46vw, (max-width: 1000px) 30vw, 23vw"
   },
   {
     "id": "p050",
@@ -554,7 +554,7 @@ window.CATALOGUE = [
     "w": 853,
     "h": 1280,
     "srcset": "assets/img/catalogue/photos/photo-050-600.webp 600w, assets/img/catalogue/photos/photo-050.webp 853w",
-    "sizes": "(max-width: 620px) 92vw, (max-width: 1100px) 42vw, 360px"
+    "sizes": "(max-width: 760px) 46vw, (max-width: 1000px) 30vw, 23vw"
   },
   {
     "id": "p051",
@@ -565,7 +565,7 @@ window.CATALOGUE = [
     "w": 495,
     "h": 619,
     "srcset": "assets/img/catalogue/photos/photo-051-600.webp 600w, assets/img/catalogue/photos/photo-051.webp 495w",
-    "sizes": "(max-width: 620px) 92vw, (max-width: 1100px) 42vw, 360px"
+    "sizes": "(max-width: 760px) 46vw, (max-width: 1000px) 30vw, 23vw"
   },
   {
     "id": "p052",
@@ -576,7 +576,7 @@ window.CATALOGUE = [
     "w": 853,
     "h": 1280,
     "srcset": "assets/img/catalogue/photos/photo-052-600.webp 600w, assets/img/catalogue/photos/photo-052.webp 853w",
-    "sizes": "(max-width: 620px) 92vw, (max-width: 1100px) 42vw, 360px"
+    "sizes": "(max-width: 760px) 46vw, (max-width: 1000px) 30vw, 23vw"
   },
   {
     "id": "p053",
@@ -587,7 +587,7 @@ window.CATALOGUE = [
     "w": 1280,
     "h": 631,
     "srcset": "assets/img/catalogue/photos/photo-053-600.webp 600w, assets/img/catalogue/photos/photo-053.webp 1280w",
-    "sizes": "(max-width: 620px) 92vw, (max-width: 1100px) 42vw, 360px"
+    "sizes": "(max-width: 760px) 46vw, (max-width: 1000px) 30vw, 23vw"
   },
   {
     "id": "p054",
@@ -598,7 +598,7 @@ window.CATALOGUE = [
     "w": 1169,
     "h": 1253,
     "srcset": "assets/img/catalogue/photos/photo-054-600.webp 600w, assets/img/catalogue/photos/photo-054.webp 1169w",
-    "sizes": "(max-width: 620px) 92vw, (max-width: 1100px) 42vw, 360px"
+    "sizes": "(max-width: 760px) 46vw, (max-width: 1000px) 30vw, 23vw"
   },
   {
     "id": "p062",
@@ -609,7 +609,7 @@ window.CATALOGUE = [
     "w": 1169,
     "h": 1253,
     "srcset": "assets/img/catalogue/photos/photo-062-600.webp 600w, assets/img/catalogue/photos/photo-062.webp 1169w",
-    "sizes": "(max-width: 620px) 92vw, (max-width: 1100px) 42vw, 360px"
+    "sizes": "(max-width: 760px) 46vw, (max-width: 1000px) 30vw, 23vw"
   },
   {
     "id": "p063",
@@ -620,7 +620,7 @@ window.CATALOGUE = [
     "w": 1169,
     "h": 1246,
     "srcset": "assets/img/catalogue/photos/photo-063-600.webp 600w, assets/img/catalogue/photos/photo-063.webp 1169w",
-    "sizes": "(max-width: 620px) 92vw, (max-width: 1100px) 42vw, 360px"
+    "sizes": "(max-width: 760px) 46vw, (max-width: 1000px) 30vw, 23vw"
   },
   {
     "id": "p064",
@@ -631,7 +631,7 @@ window.CATALOGUE = [
     "w": 1169,
     "h": 1251,
     "srcset": "assets/img/catalogue/photos/photo-064-600.webp 600w, assets/img/catalogue/photos/photo-064.webp 1169w",
-    "sizes": "(max-width: 620px) 92vw, (max-width: 1100px) 42vw, 360px"
+    "sizes": "(max-width: 760px) 46vw, (max-width: 1000px) 30vw, 23vw"
   },
   {
     "id": "p065",
@@ -642,7 +642,7 @@ window.CATALOGUE = [
     "w": 1168,
     "h": 1244,
     "srcset": "assets/img/catalogue/photos/photo-065-600.webp 600w, assets/img/catalogue/photos/photo-065.webp 1168w",
-    "sizes": "(max-width: 620px) 92vw, (max-width: 1100px) 42vw, 360px"
+    "sizes": "(max-width: 760px) 46vw, (max-width: 1000px) 30vw, 23vw"
   },
   {
     "id": "p066",
@@ -653,7 +653,7 @@ window.CATALOGUE = [
     "w": 1169,
     "h": 1246,
     "srcset": "assets/img/catalogue/photos/photo-066-600.webp 600w, assets/img/catalogue/photos/photo-066.webp 1169w",
-    "sizes": "(max-width: 620px) 92vw, (max-width: 1100px) 42vw, 360px"
+    "sizes": "(max-width: 760px) 46vw, (max-width: 1000px) 30vw, 23vw"
   },
   {
     "id": "p067",
@@ -664,7 +664,7 @@ window.CATALOGUE = [
     "w": 1168,
     "h": 1249,
     "srcset": "assets/img/catalogue/photos/photo-067-600.webp 600w, assets/img/catalogue/photos/photo-067.webp 1168w",
-    "sizes": "(max-width: 620px) 92vw, (max-width: 1100px) 42vw, 360px"
+    "sizes": "(max-width: 760px) 46vw, (max-width: 1000px) 30vw, 23vw"
   },
   {
     "id": "p068",
@@ -675,7 +675,7 @@ window.CATALOGUE = [
     "w": 1169,
     "h": 1231,
     "srcset": "assets/img/catalogue/photos/photo-068-600.webp 600w, assets/img/catalogue/photos/photo-068.webp 1169w",
-    "sizes": "(max-width: 620px) 92vw, (max-width: 1100px) 42vw, 360px"
+    "sizes": "(max-width: 760px) 46vw, (max-width: 1000px) 30vw, 23vw"
   },
   {
     "id": "p069",
@@ -686,7 +686,7 @@ window.CATALOGUE = [
     "w": 1280,
     "h": 853,
     "srcset": "assets/img/catalogue/photos/photo-069-600.webp 600w, assets/img/catalogue/photos/photo-069.webp 1280w",
-    "sizes": "(max-width: 620px) 92vw, (max-width: 1100px) 42vw, 360px"
+    "sizes": "(max-width: 760px) 46vw, (max-width: 1000px) 30vw, 23vw"
   },
   {
     "id": "p076",
@@ -697,7 +697,7 @@ window.CATALOGUE = [
     "w": 1280,
     "h": 948,
     "srcset": "assets/img/catalogue/photos/photo-076-600.webp 600w, assets/img/catalogue/photos/photo-076.webp 1280w",
-    "sizes": "(max-width: 620px) 92vw, (max-width: 1100px) 42vw, 360px"
+    "sizes": "(max-width: 760px) 46vw, (max-width: 1000px) 30vw, 23vw"
   },
   {
     "id": "p071",
@@ -708,7 +708,7 @@ window.CATALOGUE = [
     "w": 1280,
     "h": 853,
     "srcset": "assets/img/catalogue/photos/photo-071-600.webp 600w, assets/img/catalogue/photos/photo-071.webp 1280w",
-    "sizes": "(max-width: 620px) 92vw, (max-width: 1100px) 42vw, 360px"
+    "sizes": "(max-width: 760px) 46vw, (max-width: 1000px) 30vw, 23vw"
   },
   {
     "id": "p073",
@@ -719,7 +719,7 @@ window.CATALOGUE = [
     "w": 1280,
     "h": 853,
     "srcset": "assets/img/catalogue/photos/photo-073-600.webp 600w, assets/img/catalogue/photos/photo-073.webp 1280w",
-    "sizes": "(max-width: 620px) 92vw, (max-width: 1100px) 42vw, 360px"
+    "sizes": "(max-width: 760px) 46vw, (max-width: 1000px) 30vw, 23vw"
   },
   {
     "id": "p070",
@@ -730,7 +730,7 @@ window.CATALOGUE = [
     "w": 1280,
     "h": 853,
     "srcset": "assets/img/catalogue/photos/photo-070-600.webp 600w, assets/img/catalogue/photos/photo-070.webp 1280w",
-    "sizes": "(max-width: 620px) 92vw, (max-width: 1100px) 42vw, 360px"
+    "sizes": "(max-width: 760px) 46vw, (max-width: 1000px) 30vw, 23vw"
   },
   {
     "id": "p078",
@@ -741,7 +741,7 @@ window.CATALOGUE = [
     "w": 1170,
     "h": 1244,
     "srcset": "assets/img/catalogue/photos/photo-078-600.webp 600w, assets/img/catalogue/photos/photo-078.webp 1170w",
-    "sizes": "(max-width: 620px) 92vw, (max-width: 1100px) 42vw, 360px"
+    "sizes": "(max-width: 760px) 46vw, (max-width: 1000px) 30vw, 23vw"
   },
   {
     "id": "p072",
@@ -752,7 +752,7 @@ window.CATALOGUE = [
     "w": 1280,
     "h": 853,
     "srcset": "assets/img/catalogue/photos/photo-072-600.webp 600w, assets/img/catalogue/photos/photo-072.webp 1280w",
-    "sizes": "(max-width: 620px) 92vw, (max-width: 1100px) 42vw, 360px"
+    "sizes": "(max-width: 760px) 46vw, (max-width: 1000px) 30vw, 23vw"
   },
   {
     "id": "p081",
@@ -763,7 +763,7 @@ window.CATALOGUE = [
     "w": 1168,
     "h": 1249,
     "srcset": "assets/img/catalogue/photos/photo-081-600.webp 600w, assets/img/catalogue/photos/photo-081.webp 1168w",
-    "sizes": "(max-width: 620px) 92vw, (max-width: 1100px) 42vw, 360px"
+    "sizes": "(max-width: 760px) 46vw, (max-width: 1000px) 30vw, 23vw"
   },
   {
     "id": "p077",
@@ -774,7 +774,7 @@ window.CATALOGUE = [
     "w": 1170,
     "h": 1231,
     "srcset": "assets/img/catalogue/photos/photo-077-600.webp 600w, assets/img/catalogue/photos/photo-077.webp 1170w",
-    "sizes": "(max-width: 620px) 92vw, (max-width: 1100px) 42vw, 360px"
+    "sizes": "(max-width: 760px) 46vw, (max-width: 1000px) 30vw, 23vw"
   },
   {
     "id": "p075",
@@ -785,7 +785,7 @@ window.CATALOGUE = [
     "w": 1226,
     "h": 1280,
     "srcset": "assets/img/catalogue/photos/photo-075-600.webp 600w, assets/img/catalogue/photos/photo-075.webp 1226w",
-    "sizes": "(max-width: 620px) 92vw, (max-width: 1100px) 42vw, 360px"
+    "sizes": "(max-width: 760px) 46vw, (max-width: 1000px) 30vw, 23vw"
   },
   {
     "id": "p074",
@@ -796,7 +796,7 @@ window.CATALOGUE = [
     "w": 853,
     "h": 1280,
     "srcset": "assets/img/catalogue/photos/photo-074-600.webp 600w, assets/img/catalogue/photos/photo-074.webp 853w",
-    "sizes": "(max-width: 620px) 92vw, (max-width: 1100px) 42vw, 360px"
+    "sizes": "(max-width: 760px) 46vw, (max-width: 1000px) 30vw, 23vw"
   },
   {
     "id": "p082",
@@ -807,7 +807,7 @@ window.CATALOGUE = [
     "w": 1084,
     "h": 610,
     "srcset": "assets/img/catalogue/photos/photo-082-600.webp 600w, assets/img/catalogue/photos/photo-082.webp 1084w",
-    "sizes": "(max-width: 620px) 92vw, (max-width: 1100px) 42vw, 360px"
+    "sizes": "(max-width: 760px) 46vw, (max-width: 1000px) 30vw, 23vw"
   },
   {
     "id": "p079",
@@ -818,6 +818,6 @@ window.CATALOGUE = [
     "w": 1168,
     "h": 1232,
     "srcset": "assets/img/catalogue/photos/photo-079-600.webp 600w, assets/img/catalogue/photos/photo-079.webp 1168w",
-    "sizes": "(max-width: 620px) 92vw, (max-width: 1100px) 42vw, 360px"
+    "sizes": "(max-width: 760px) 46vw, (max-width: 1000px) 30vw, 23vw"
   }
 ];
