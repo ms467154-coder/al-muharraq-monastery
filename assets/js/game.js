@@ -24,18 +24,10 @@
   function load(){ try{ return JSON.parse(localStorage.getItem(KEY))||{best:{},unlocked:['easy']}; }catch(e){ return {best:{},unlocked:['easy']}; } }
   function save(){ try{ localStorage.setItem(KEY, JSON.stringify(store)); }catch(e){} }
   function formatNumber(value){
-    var latin='0123456789', arabic='٠١٢٣٤٥٦٧٨٩';
-    return String(value).replace(/[0-9٠-٩]/g,function(d){
-      var n=d>='٠'&&d<='٩'?d.charCodeAt(0)-'٠'.charCodeAt(0):d.charCodeAt(0)-48;
-      return L()==='ar'?arabic[n]:latin[n];
-    });
+    return window.SiteI18n&&window.SiteI18n.formatDigits?window.SiteI18n.formatDigits(value,L()):String(value);
   }
   function localizeVisibleNumbers(){
-    var walker=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT),node;
-    while((node=walker.nextNode())){
-      if(node.parentElement&&/^(SCRIPT|STYLE)$/.test(node.parentElement.tagName))continue;
-      if(/[0-9٠-٩]/.test(node.nodeValue))node.nodeValue=formatNumber(node.nodeValue);
-    }
+    if(window.SiteI18n&&window.SiteI18n.normalizeNumbers)window.SiteI18n.normalizeNumbers(document.body,L());
   }
   function questionCount(current,total){
     if(L()==='ar')return 'سؤال '+formatNumber(current)+' من '+formatNumber(total);
@@ -185,7 +177,7 @@
     var pct=Math.max(0,left/TIME*100), t=$('timer');
     t.style.background='conic-gradient(from 0deg,#FFE9A8 0 '+pct+'%,rgba(255,255,255,.07) '+pct+'% 100%)';
     t.classList.toggle('low', left<=5);
-    $('tnum').textContent=(L()==='ar'?'٠:':'0:')+formatNumber(Math.max(0,left)).padStart(2,L()==='ar'?'٠':'0');
+    $('tnum').textContent=formatNumber((L()==='ar'?'٠:':'0:')+String(Math.max(0,left)).padStart(2,L()==='ar'?'٠':'0'));
   }
 
   function refreshLocked(){var q=Q(qs[i]);renderAnswers(q);setAnswersDisabled(true);[].forEach.call($('answers').children,function(b){var v=Number(b.dataset.v);if(v===correctV(q))b.classList.add('right');if(lastChosen!==null&&v===lastChosen&&!lastAnswerOK)b.classList.add('wrong');});$('qtext').textContent=formatNumber(q.q);$('qnote').textContent=formatNumber(timedOut?answerPrefix(true)+answerLabel(q)+'. '+q.note:(lastAnswerOK?T('صح.')+' ':answerPrefix(false)+answerLabel(q)+'. ')+q.note);$('next').hidden=false;$('next').textContent=T((i===PER-1)?'شوف نتيجتك':'السؤال اللي بعده');}
