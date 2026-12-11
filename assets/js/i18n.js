@@ -56,7 +56,7 @@
     normalizeTree(document.body,l);
   }
   function loadDict(cb){if(window.I18N)return cb();var s=document.createElement('script');s.src=BASE+'data/translations.js?v=20261211-speed';s.onload=cb;s.onerror=cb;document.head.appendChild(s);}
-  function set(l){l=(l==='en'||l==='fr')?'en':l==='ar'?'ar':'ar';try{localStorage.setItem(KEY,l);}catch(e){}if(l!=='ar'&&!window.I18N){loadDict(function(){apply(l);});}else{apply(l);}}
+  function set(l){l=(l==='en'||l==='fr'||l==='ar')?l:'ar';try{localStorage.setItem(KEY,l);}catch(e){}if(l!=='ar'&&!window.I18N){loadDict(function(){apply(l);});}else{apply(l);}}
   document.addEventListener('click',function(e){var b=e.target.closest('[data-lang-choice]');if(b){e.preventDefault();set(b.dataset.langChoice);}});
   window.SiteI18n={get:lang,t:text,formatDigits:digits,normalizeNumbers:normalizeTree,apply:apply,set:set,enable:function(){apply(lang());},isReady:function(){return true;}};
   document.querySelectorAll('[data-lang-choice]').forEach(function(el){el.disabled=false;});
