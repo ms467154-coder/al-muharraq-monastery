@@ -129,7 +129,8 @@ window.I18N = {
     "ابدأ اللعبة": "Start the quiz",
     "كتالوج الصور": "Photo catalogue",
     "كويز الدير بثلاث مستويات صعوبة · كتالوج صور الدير والكنائس": "A three-level monastery quiz · photo catalogue of the monastery and its churches",
-    "تواصل": "Contact"
+    "تواصل": "Contact",
+    "· تواصل": "· Contact"
   },
   "fr": {
     "الكنيسة الأثرية": "L'Église Ancienne",
@@ -261,6 +262,7 @@ window.I18N = {
     "ابدأ اللعبة": "Lancer le quiz",
     "كتالوج الصور": "Catalogue de photos",
     "كويز الدير بثلاث مستويات صعوبة · كتالوج صور الدير والكنائس": "Quiz du monastère en trois niveaux · catalogue de photos du monastère et de ses églises",
-    "تواصل": "Contact"
+    "تواصل": "Contact",
+    "· تواصل": "· Contact"
   }
 };
