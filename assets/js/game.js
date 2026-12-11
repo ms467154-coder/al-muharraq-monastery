@@ -2,6 +2,11 @@
 (function(){
   var PER=5, TIME=15, ORDER=['easy','medium','hard'];
   var NAMES={easy:'سهل',medium:'متوسط',hard:'صعب'};
+  var GT=window.GAME_TRANSLATIONS||{static:{},questions:{}};
+  function L(){return window.SiteI18n?window.SiteI18n.get():'ar';}
+  function T(ar){return L()==='ar'?ar:((GT.static||{})[ar]&&GT.static[ar][L()]||ar);}
+  function Q(q){var d=GT.questions&&GT.questions[q.id]&&GT.questions[q.id][L()];if(!d||L()==='ar')return q;var c={};Object.keys(q).forEach(function(k){c[k]=q[k];});c.q=d.q;c.note=d.note;if(d.options)c.options=d.options;return c;}
+  function listenLang(){window.addEventListener('site-language-change',function(){if(bank){buildLevels();buildLadder();if($('s-q').classList.contains('on')){if(locked)refreshLocked();else{var remain=left;renderQ();left=remain;paintTimer();}}if($('s-res').classList.contains('on'))finishView();if($('s-final').classList.contains('on'))showFinal();$('coinNum').textContent=L()==='ar'?ar(points):points;}});}
   var TIERS=[[5,'خبير الدير'],[4,'زائر متمكن'],[3,'زائر مهتم'],[0,'لسه في حاجات كتير تعرفها']];
   var FIN=[[15,'خبير الدير','إنت عارف الدير حتة حتة.'],
            [13,'زائر متمكن','معرفتك بالدير قوية، ناقصك تفاصيل صغيرة.'],
@@ -12,7 +17,7 @@
   var KEY='deir.game.v1';
 
   var bank=null, level='easy', qs=[], i=0, score=0, left=TIME, tick=null, locked=false;
-  var PV=100, points=0, coinAnim=null, runLevels={};
+  var PV=100, points=0, coinAnim=null, runLevels={}, timedOut=false, lastAnswerOK=false, lastChosen=null, finalRight=0;
   var store=load();
 
   var $=function(id){return document.getElementById(id);};
@@ -20,7 +25,7 @@
   function save(){ try{ localStorage.setItem(KEY, JSON.stringify(store)); }catch(e){} }
   function ar(n){ return String(n).replace(/\d/g,function(d){return '٠١٢٣٤٥٦٧٨٩'[d];}); }
   function paintCoins(v){
-    $('coinNum').textContent=ar(v);
+    $('coinNum').textContent=L()==='ar'?ar(v):v;
     $('coinhud').classList.add('bump');
     setTimeout(function(){ $('coinhud').classList.remove('bump'); },200);
   }
@@ -30,7 +35,7 @@
     coinAnim=setInterval(function(){
       from+=Math.max(1,Math.round(n/6));
       if(from>=points){ from=points; clearInterval(coinAnim); }
-      $('coinNum').textContent=ar(from);
+      $('coinNum').textContent=L()==='ar'?ar(from):from;
     },45);
     $('coinhud').classList.add('bump');
     setTimeout(function(){ $('coinhud').classList.remove('bump'); },220);
@@ -48,8 +53,8 @@
   }
   function levelIntro(name,sub,after){
     var ov=$('lvloverlay');
-    $('lvoName').textContent=name;
-    $('lvoSub').textContent=sub;
+    $('lvoName').textContent=T(name);
+    $('lvoSub').textContent=L()==='ar'?sub:T('٥ أسئلة · ١٥ ثانية للسؤال')+' · '+T('١٠٠ نقطة للسؤال');
     var box=$('lvoCoins'); box.innerHTML='';
     for(var k=0;k<14;k++){
       var c=document.createElement('i');
@@ -66,7 +71,8 @@
   }
   function isMCQ(q){ return q.type==='mcq' && q.options && q.options.length; }
   function correctV(q){ return isMCQ(q)? Number(q.answer) : (q.answer?1:0); }
-  function answerLabel(q){ return isMCQ(q)? q.options[correctV(q)] : (q.answer?'صح':'خطأ'); }
+  function answerLabel(q){ return isMCQ(q)? q.options[correctV(q)] : T(q.answer?'صح':'خطأ'); }
+  function answerPrefix(timeout){if(L()==='ar')return timeout?'الوقت خلص. الإجابة الصح: ':'الإجابة الصح: ';return timeout?T('الوقت خلص. الإجابة الصح:'):T('الإجابة الصح:');}
   function renderAnswers(q){
     var box=$('answers'); box.innerHTML='';
     if(isMCQ(q)){
@@ -77,7 +83,7 @@
         box.appendChild(b);
       });
     } else {
-      [['صح',1],['خطأ',0]].forEach(function(pair){
+      [[T('صح'),1],[T('خطأ'),0]].forEach(function(pair){
         var b=document.createElement('button');
         b.className='ans'; b.type='button'; b.dataset.v=pair[1];
         b.textContent=pair[0];
@@ -102,17 +108,17 @@
       var on = store.unlocked.indexOf(l)>-1;
       var best = store.best[l];
       return '<button class="lv'+(l===level?' on':'')+'" data-l="'+l+'"'+(on?'':' disabled')+'>'+
-             NAMES[l]+(best!=null?' · '+ar(best)+'/٥':'')+(on?'':' <svg viewBox="0 0 24 24" width="12" height="12" aria-hidden="true" style="vertical-align:-1px;fill:none;stroke:#CFDCF5;stroke-width:2"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>')+'</button>';
+             T(NAMES[l])+(best!=null?' · '+(L()==='ar'?ar(best):best)+(L()==='ar'?'/٥':'/5'):'')+(on?'':' <svg viewBox="0 0 24 24" width="12" height="12" aria-hidden="true" style="vertical-align:-1px;fill:none;stroke:#CFDCF5;stroke-width:2"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>')+'</button>';
     }).join('');
-    $('levels').addEventListener('click',function(e){
+    $('levels').onclick=function(e){
       var b=e.target.closest('.lv'); if(!b||b.disabled) return;
       level=b.dataset.l; buildLevels(); buildLadder();
-    });
+    };
   }
   function buildLadder(){
     var rows='';
     for(var n=PER;n>=1;n--){
-      rows+='<div class="'+(n===PER?'cp':'')+'"><span>'+ar(n)+'</span><span>'+ar(n*100)+'</span></div>';
+      rows+='<div class="'+(n===PER?'cp':'')+'"><span>'+(L()==='ar'?ar(n):n)+'</span><span>'+(L()==='ar'?ar(n*100):n*100)+'</span></div>';
     }
     $('ladder').innerHTML=rows;
   }
@@ -125,21 +131,21 @@
 
   function resetRun(){
     points=0; runLevels={};
-    $('coinNum').textContent=ar(0);
+    $('coinNum').textContent=L()==='ar'?ar(0):'0';
   }
 
   function startGame(){
     if(!bank) return;
     qs=pick(); i=0; score=0;
-    $('coinNum').textContent=ar(points);
+    $('coinNum').textContent=L()==='ar'?ar(points):points;
     show('s-q'); renderQ();
   }
 
   function renderQ(){
-    locked=false;
-    var q=qs[i];
-    $('qcount').textContent='سؤال '+ar(i+1)+' من '+ar(PER);
-    $('qlvl').textContent=NAMES[level];
+    locked=false; timedOut=false;lastAnswerOK=false;lastChosen=null;
+    var q=Q(qs[i]);
+    $('qcount').textContent=L()==='ar'?'سؤال '+ar(i+1)+' من '+ar(PER):T('سؤال ١ من ٥').replace('1',String(i+1)).replace('5',String(PER));
+    $('qlvl').textContent=T(NAMES[level]);
     $('progress').style.width=Math.round((i)/PER*100)+'%';
     $('qtext').textContent=q.q;
     $('qnote').textContent='';
@@ -161,31 +167,32 @@
     var pct=Math.max(0,left/TIME*100), t=$('timer');
     t.style.background='conic-gradient(from 0deg,#FFE9A8 0 '+pct+'%,rgba(255,255,255,.07) '+pct+'% 100%)';
     t.classList.toggle('low', left<=5);
-    $('tnum').textContent='٠:'+ar(Math.max(0,left)).padStart(2,'٠');
+    $('tnum').textContent=L()==='ar'?'٠:'+ar(Math.max(0,left)).padStart(2,'٠'):'0:'+String(Math.max(0,left)).padStart(2,'0');
   }
 
+  function refreshLocked(){var q=Q(qs[i]);renderAnswers(q);setAnswersDisabled(true);[].forEach.call($('answers').children,function(b){var v=Number(b.dataset.v);if(v===correctV(q))b.classList.add('right');if(lastChosen!==null&&v===lastChosen&&!lastAnswerOK)b.classList.add('wrong');});$('qtext').textContent=q.q;$('qnote').textContent=timedOut?answerPrefix(true)+answerLabel(q)+'. '+q.note:(lastAnswerOK?T('صح.')+' ':answerPrefix(false)+answerLabel(q)+'. ')+q.note;$('next').hidden=false;$('next').textContent=T((i===PER-1)?'شوف نتيجتك':'السؤال اللي بعده');}
   function answer(v,e_btn){
     if(locked) return;
-    locked=true; clearInterval(tick);
-    var q=qs[i], ok=(Number(v)===correctV(q));
-    if(ok){ score++; addCoins(PV); flyCoin(e_btn||null); }
+    locked=true; timedOut=false; clearInterval(tick);
+    var q=Q(qs[i]), ok=(Number(v)===correctV(q));
+    lastChosen=Number(v);lastAnswerOK=ok; if(ok){ score++; addCoins(PV); flyCoin(e_btn||null); }
     setAnswersDisabled(true);
     markAnswer(Number(v),ok);
-    $('qnote').textContent = (ok?'صح. ':'الإجابة الصح: '+answerLabel(q)+'. ')+(q.note||'');
+    $('qnote').textContent = (ok?T('صح.')+' ':answerPrefix(false)+answerLabel(Q(q))+'. ')+(Q(q).note||'');
     $('next').hidden=false;
-    $('next').textContent = (i===PER-1)?'شوف نتيجتك':'السؤال اللي بعده';
+    $('next').textContent = T((i===PER-1)?'شوف نتيجتك':'السؤال اللي بعده');
   }
   function timeout(){
     if(locked) return;
-    locked=true;
+    locked=true; timedOut=true;
     setAnswersDisabled(true);
-    var q=qs[i];
+    var q=Q(qs[i]);
     [].forEach.call($('answers').children,function(b){
       if(Number(b.dataset.v)===correctV(q)) b.classList.add('right');
     });
-    $('qnote').textContent='الوقت خلص. الإجابة الصح: '+answerLabel(q)+'. '+(q.note||'');
+    $('qnote').textContent=answerPrefix(true)+answerLabel(Q(q))+'. '+(Q(q).note||'');
     $('next').hidden=false;
-    $('next').textContent=(i===PER-1)?'شوف نتيجتك':'السؤال اللي بعده';
+    $('next').textContent=T((i===PER-1)?'شوف نتيجتك':'السؤال اللي بعده');
   }
 
   function nextQ(){
@@ -202,39 +209,45 @@
     save();
     runLevels[level]=score;
     if(idx===ORDER.length-1) return showFinal();
-    $('scoreNum').textContent=ar(score);
+    $('scoreNum').textContent=L()==='ar'?ar(score):score;
     $('stars').textContent = score>=4?'★★★':(score>=3?'★★☆':'★☆☆');
-    $('verdict').textContent='تقييمك: '+TIERS.filter(function(t){return score>=t[0];})[0][1];
+    $('verdict').textContent=T('تقييمك:')+' '+T(TIERS.filter(function(t){return score>=t[0];})[0][1]);
     var total=points, shown=0, tot=$('coinTotal'), tAnim=setInterval(function(){
       shown+=Math.max(10,Math.round(total/14));
       if(shown>=total){ shown=total; clearInterval(tAnim); }
-      tot.textContent=ar(shown);
+      tot.textContent=L()==='ar'?ar(shown):shown;
     },55);
     if(total===0) tot.textContent=ar(0);
     var harder=$('harder'), nx=ORDER[idx+1];
-    if(nx && store.unlocked.indexOf(nx)>-1){ harder.hidden=false; harder.textContent='المستوى '+NAMES[nx]; harder.dataset.l=nx; }
+    if(nx && store.unlocked.indexOf(nx)>-1){ harder.hidden=false; harder.textContent=T('المستوى')+' '+T(NAMES[nx]); harder.dataset.l=nx; }
     else harder.hidden=true;
     show('s-res');
   }
 
+  function finishView(){
+    $('scoreNum').textContent=L()==='ar'?ar(score):score; $('coinTotal').textContent=L()==='ar'?ar(points):points;
+    $('verdict').textContent=T('تقييمك:')+' '+T(TIERS.filter(function(t){return score>=t[0];})[0][1]);
+    var nx=ORDER[ORDER.indexOf(level)+1],harder=$('harder');if(nx&&store.unlocked.indexOf(nx)>-1){harder.textContent=T('المستوى')+' '+T(NAMES[nx]);}
+  }
   function showFinal(){
     var right=0;
     ORDER.forEach(function(l){ if(runLevels[l]!=null) right+=runLevels[l]; });
     var tier=FIN.filter(function(t){ return right>=t[0]; })[0];
     var total=points;
-    $('finRank').textContent=tier[1];
+    finalRight=right; $('finRank').textContent=T(tier[1]);
     $('finStars').textContent = right>=13?'★★★':(right>=9?'★★☆':'★☆☆');
-    $('finSub').textContent = tier[2]+' جاوبت '+ar(right)+' من '+ar(MAX)+' صح.';
+    $('finSub').textContent = T(tier[2])+' '+T('جاوبت')+' '+(L()==='ar'?ar(right):right)+' '+T('من')+' '+(L()==='ar'?ar(MAX):MAX)+' '+T('صح.') ;
     $('finBreak').innerHTML = ORDER.map(function(l){
       var sc=runLevels[l];
-      return '<i>'+NAMES[l]+': '+(sc==null?'—':ar(sc)+'/٥')+'</i>';
+      return '<i>'+T(NAMES[l])+': '+(sc==null?'—':(L()==='ar'?ar(sc):sc)+(L()==='ar'?'/٥':'/5'))+'</i>';
     }).join('');
     var shown=0, el=$('finTotal'), a=setInterval(function(){
       shown+=Math.max(15,Math.round(total/16));
       if(shown>=total){ shown=total; clearInterval(a); }
-      el.textContent=ar(shown);
+      el.textContent=L()==='ar'?ar(shown):shown;
     },55);
     if(total===0) el.textContent=ar(0);
+    if(L()!=='ar') el.textContent=total;
     show('s-final');
   }
 
@@ -263,6 +276,6 @@
   });
 
   bank = window.QUESTIONS;
-  if(!bank){ $('qtext').textContent='تعذّر تحميل الأسئلة.'; return; }
-  buildLevels(); buildLadder();
+  if(!bank){ $('qtext').textContent=T('تعذّر تحميل الأسئلة.'); return; }
+  buildLevels(); buildLadder(); listenLang();
 })();

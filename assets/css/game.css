@@ -140,3 +140,4 @@
 .finbreak{display:flex;gap:9px;margin-top:18px;flex-wrap:wrap;justify-content:center}
 .finbreak i{font-style:normal;font-size:12.5px;color:#C7D6F2;padding:4px 12px;border-radius:999px;
   border:1px solid rgba(212,175,55,.4);background:rgba(255,214,120,.06)}
+.g-tools{display:flex;justify-content:flex-end;min-height:30px;margin-bottom:4px}.g-tools .lang{display:flex;align-items:center;gap:2px}.g-tools .lang button{font-size:12px}
