@@ -1,5 +1,7 @@
 window.I18N = {
   "en": {
+    "ثلاث لوحات دينية متجاورة": "Three religious panels displayed together",
+    "الأيقونات القبطية تعبير فني وروحي عن الإيمان والتراث الكنسي. تضم كنائس الدير أيقونات قديمة ولوحات مرسومة على جدرانه، إلى جانب أيقونات محفوظة في صناديق عرض.": "Coptic icons are an artistic and spiritual expression of faith and church heritage. The monastery churches hold old icons and painted panels on their walls, alongside icons kept in display cases.",
     "الكنيسة الأثرية": "The Ancient Church",
     "كنيسة مارجرجس": "St. George Church",
     "الحصن الأثري وكنيسة الملاك ميخائيل": "The Ancient Fortress and The Church of the Archangel Michael",
@@ -547,6 +549,8 @@ window.I18N = {
     "امسح الكود تفتح الموقع": "Scan the code to open the website"
   },
   "fr": {
+    "ثلاث لوحات دينية متجاورة": "Trois panneaux religieux présentés côte à côte",
+    "الأيقونات القبطية تعبير فني وروحي عن الإيمان والتراث الكنسي. تضم كنائس الدير أيقونات قديمة ولوحات مرسومة على جدرانه، إلى جانب أيقونات محفوظة في صناديق عرض.": "Les icônes coptes expriment la foi et le patrimoine de l’Église par l’art. Les églises du monastère conservent de vieilles icônes et des panneaux peints sur leurs murs, ainsi que des icônes présentées dans des vitrines.",
     "الكنيسة الأثرية": "L'Église Ancienne",
     "كنيسة مارجرجس": "Église Saint-Georges",
     "الحصن الأثري وكنيسة الملاك ميخائيل": "L'Ancienne Forteresse et L'Église de l'Archange Michel",
