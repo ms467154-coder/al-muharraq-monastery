@@ -6,7 +6,7 @@
   function L(){return window.SiteI18n?window.SiteI18n.get():'ar';}
   function T(ar){return L()==='ar'?ar:((GT.static||{})[ar]&&GT.static[ar][L()]||ar);}
   function Q(q){var d=GT.questions&&GT.questions[q.id]&&GT.questions[q.id][L()];if(!d||L()==='ar')return q;var c={};Object.keys(q).forEach(function(k){c[k]=q[k];});c.q=formatNumber(d.q);c.note=typeof d.note==='string'?formatNumber(d.note):d.note;if(d.options)c.options=d.options.map(formatNumber);return c;}
-  function listenLang(){window.addEventListener('site-language-change',function(){localizeVisibleNumbers();$('scoreMax').textContent=formatNumber(PER);$('finPointsLabel').textContent=formatNumber(L()==='ar'?'من '+(PER*PV)+' نقطة':(PER*PV)+' points');if(bank){buildLevels();buildLadder();if($('s-q').classList.contains('on')){if(locked)refreshLocked();else{var remain=left;renderQ();left=remain;paintTimer();}}if($('s-res').classList.contains('on'))finishView();if($('s-final').classList.contains('on'))showFinal();$('coinNum').textContent=formatNumber(points);}});}
+  function listenLang(){window.addEventListener('site-language-change',function(){localizeVisibleNumbers();$('scoreMax').textContent=formatNumber(PER);$('finPointsLabel').textContent=L()==='ar'?formatNumber('من '+(PER*PV)+' نقطة'):(L()==='fr'?'sur '+formatNumber(PER*PV)+' points':'out of '+formatNumber(PER*PV)+' points');if(bank){buildLevels();buildLadder();if($('s-q').classList.contains('on')){if(locked)refreshLocked();else{var remain=left;renderQ();left=remain;paintTimer();}}if($('s-res').classList.contains('on'))finishView();if($('s-final').classList.contains('on'))showFinal();$('coinNum').textContent=formatNumber(points);}});}
   var TIERS=[[5,'خبير الدير'],[4,'زائر متمكن'],[3,'زائر مهتم'],[0,'لسه في حاجات كتير تعرفها']];
   var FIN=[[15,'خبير الدير','إنت عارف الدير حتة حتة.'],
            [13,'زائر متمكن','معرفتك بالدير قوية، ناقصك تفاصيل صغيرة.'],
@@ -254,7 +254,7 @@
     var total=points;
     finalRight=right; $('finRank').textContent=T(tier[1]);
     $('finStars').textContent = right>=13?'★★★':(right>=9?'★★☆':'★☆☆');
-    $('finSub').textContent = formatNumber(T(tier[2])+' '+T('جاوبت')+' '+right+' '+T('من')+' '+MAX+' '+T('صح.'));
+    $('finSub').textContent = L()==='ar' ? formatNumber(T(tier[2])+' '+T('جاوبت')+' '+right+' '+T('من')+' '+MAX+' '+T('صح.')) : (L()==='fr' ? ('Vous avez répondu correctement à '+formatNumber(right)+' questions sur '+formatNumber(MAX)+'.') : ('You answered '+formatNumber(right)+' of '+formatNumber(MAX)+' questions correctly.'));
     $('finBreak').innerHTML = ORDER.map(function(l){
       var sc=runLevels[l];
       return '<i>'+formatNumber(T(NAMES[l])+': '+(sc==null?'—':sc+'/'+PER))+'</i>';
@@ -295,7 +295,7 @@
   bank = window.QUESTIONS;
   if(!bank){ $('qtext').textContent=T('تعذّر تحميل الأسئلة.'); return; }
   $('scoreMax').textContent=formatNumber(PER);
-  $('finPointsLabel').textContent=formatNumber(L()==='ar'?'من '+(PER*PV)+' نقطة':(PER*PV)+' points');
+  $('finPointsLabel').textContent=L()==='ar'?formatNumber('من '+(PER*PV)+' نقطة'):(L()==='fr'?'sur '+formatNumber(PER*PV)+' points':'out of '+formatNumber(PER*PV)+' points');
   localizeVisibleNumbers();
   buildLevels(); buildLadder(); listenLang();
 })();

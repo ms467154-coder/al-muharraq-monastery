@@ -1,11 +1,21 @@
 window.GAME_TRANSLATIONS = {
   "static": {
-    "لعبة كويز الدير: تلات مستويات، ٥ أسئلة في كل مستوى، ١٥ ثانية للسؤال.": {"en":"Monastery quiz: three levels, five questions per level, 15 seconds per question.","fr":"Quiz du monastère : trois niveaux, cinq questions par niveau, 15 secondes par question."},
-    "١٠٠ نقطة للسؤال": {"en":"100 points per question","fr":"100 points par question"},
-    "ل ع ب ة   ا ل د ي ر": {"en":"THE MONASTERY QUIZ","fr":"QUIZ DU MONASTÈRE"},
-    "ا ل ت ق ي ي م ا ل ن ه ا ئ ي": {"en":"FINAL SCORE","fr":"SCORE FINAL"},
-    "١٠٠ نقطة للسؤال": {"en":"100 points per question","fr":"100 points par question"},
-    "١٠٠ نقطة للسؤال": {"en":"100 points per question","fr":"100 points par question"},
+    "لعبة كويز الدير: تلات مستويات، ٥ أسئلة في كل مستوى، ١٥ ثانية للسؤال.": {
+      "en": "Monastery quiz: three levels, five questions per level, 15 seconds per question.",
+      "fr": "Quiz du monastère : trois niveaux, cinq questions par niveau, 15 secondes par question."
+    },
+    "١٠٠ نقطة للسؤال": {
+      "en": "100 points per question",
+      "fr": "100 points par question"
+    },
+    "ل ع ب ة   ا ل د ي ر": {
+      "en": "THE MONASTERY QUIZ",
+      "fr": "QUIZ DU MONASTÈRE"
+    },
+    "ا ل ت ق ي ي م ا ل ن ه ا ئ ي": {
+      "en": "FINAL SCORE",
+      "fr": "SCORE FINAL"
+    },
     "ا ل ع ب ة": {
       "en": "THE MONASTERY QUIZ",
       "fr": "QUIZ DU MONASTÈRE"
@@ -147,20 +157,20 @@ window.GAME_TRANSLATIONS = {
       "fr": "Bonne réponse."
     },
     "الإجابة الصح:": {
-      "en": "C",
-      "fr": "o"
+      "en": "Correct answer:",
+      "fr": "Bonne réponse :"
     },
     "الوقت خلص. الإجابة الصح:": {
-      "en": "T",
-      "fr": "i"
+      "en": "Time is up. The correct answer is:",
+      "fr": "Le temps est écoulé. La bonne réponse est :"
     },
     "تقييمك:": {
-      "en": "Y",
-      "fr": "o"
+      "en": "Your rating:",
+      "fr": "Votre résultat :"
     },
     "جاوبت": {
-      "en": "Y",
-      "fr": "o"
+      "en": "You answered",
+      "fr": "Vous avez répondu"
     },
     "تعذّر تحميل الأسئلة.": {
       "en": "Could not load the questions.",
