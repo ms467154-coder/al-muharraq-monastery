@@ -1,10 +1,10 @@
 <!doctype html>
-<html dir="rtl" lang="ar">
+<html dir="rtl" lang="ar" data-i18n-ready>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>كتالوج الصور — دير السيدة العذراء المحرق</title>
-<meta name="description" content="كتالوج صور الدير والكنائس والحصن والأيقونات والمخطوطات.">
+<title data-i18n-ar="كتالوج الصور — دير السيدة العذراء المحرق">كتالوج الصور — دير السيدة العذراء المحرق</title>
+<meta name="description" content="كتالوج صور الدير والكنائس والحصن والأيقونات والمخطوطات." data-i18n-content-ar="كتالوج صور الدير والكنائس والحصن والأيقونات والمخطوطات.">
 <link rel="icon" href="assets/img/brand-logo.webp" type="image/webp">
 <link rel="preload" href="assets/fonts/amiri-700-arabic.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/noto-naskh-arabic-400-arabic.woff2" as="font" type="font/woff2" crossorigin>
@@ -14,44 +14,48 @@
 <link rel="stylesheet" href="assets/css/layout.css?v=20261211i2">
 <link rel="stylesheet" href="assets/css/catalogue.css?v=20261211i2">
 <link rel="stylesheet" href="assets/css/motion.css?v=20261211i2">
+<link rel="stylesheet" href="assets/css/language.css?v=20261211i3">
 </head>
 <body>
-<a class="skip" href="#main">تخطَّ إلى المحتوى</a>
+<a class="skip" href="#main" data-i18n-ar="تخطَّ إلى المحتوى">تخطَّ إلى المحتوى</a>
 <header class="topbar" id="topbar">
   <div class="wrap">
-    <a class="brand" href="index.html"><img class="brand-logo" src="assets/img/brand-logo.webp" alt="دير المحرق" width="52" height="52" loading="eager"></a>
+    <a class="brand" href="index.html"><img class="brand-logo" src="assets/img/brand-logo.webp" alt="دير المحرق" data-i18n-alt-ar="دير المحرق" width="52" height="52" loading="eager"></a>
     <div class="tools" id="tools">
-      <div class="lang" role="group" aria-label="اللغة"><span class="on" aria-current="true">ع</span><span>EN</span><span>FR</span></div>
-      <a class="chip" href="visit.html">مواعيد الزيارة</a>
-      <a class="chip" href="location.html">موقع الدير</a>
+      <div class="lang" role="group" aria-label="اللغة" data-i18n-aria-label-ar="اللغة"><button type="button" class="on" aria-current="true" data-lang-choice="ar" data-i18n-ar="ع" disabled>ع</button><button type="button" data-lang-choice="en" disabled>EN</button><button type="button" data-lang-choice="fr" disabled>FR</button></div>
+      <a class="chip" href="visit.html" data-i18n-ar="مواعيد الزيارة">مواعيد الزيارة</a>
+      <a class="chip" href="location.html" data-i18n-ar="موقع الدير">موقع الدير</a>
     </div>
-    <button class="burger" id="burger" aria-label="القائمة" aria-expanded="false" aria-controls="tools"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+    <button class="burger" id="burger" aria-label="القائمة" data-i18n-aria-label-ar="القائمة" aria-expanded="false" aria-controls="tools"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
   </div>
 </header>
 <main id="main">
 <div class="wrap">
   <div class="pagehead">
-    <a class="backlink" href="index.html"><svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 6l-6 6 6 6"/></svg> الرئيسية</a>
-    <h1>كتالوج الصور</h1>
+    <a class="backlink" href="index.html"><svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 6l-6 6 6 6"/></svg><span data-i18n-ar="الرئيسية">الرئيسية</span></a>
+    <h1 data-i18n-ar="كتالوج الصور">كتالوج الصور</h1>
     <div class="rule"></div>
-    <p style="margin-top:14px;color:var(--ink-soft)">صور من الكنيسة الأثرية وكنيسة مارجرجس والحصن وباقي الدير. اضغط على أي صورة لعرضها بحجم أكبر.</p>
+    <p style="margin-top:14px;color:var(--ink-soft)" data-i18n-ar="صور من الكنيسة الأثرية وكنيسة مارجرجس والحصن وباقي الدير. اضغط على أي صورة لعرضها بحجم أكبر.">صور من الكنيسة الأثرية وكنيسة مارجرجس والحصن وباقي الدير. اضغط على أي صورة لعرضها بحجم أكبر.</p>
   </div>
-  <div class="chips" id="chips" role="group" aria-label="الأقسام"></div>
+  <div class="chips" id="chips" role="group" aria-label="الأقسام" data-i18n-aria-label-ar="الأقسام"></div>
   <div class="gal" id="gal" aria-live="polite"></div>
 </div>
 </main>
 <footer>
-  <div class="wrap"><span class="fname"><img src="assets/img/brand-logo.webp" alt="" width="24" height="24" loading="lazy">دير السيدة العذراء المحرق</span><span><a href="visit.html">مواعيد الزيارة</a> · <a href="location.html">العنوان</a> · تواصل</span></div>
+  <div class="wrap"><span class="fname"><img src="assets/img/brand-logo.webp" alt="" width="24" height="24" loading="lazy"><span data-i18n-ar="دير السيدة العذراء المحرق">دير السيدة العذراء المحرق</span></span><span><a href="visit.html" data-i18n-ar="مواعيد الزيارة">مواعيد الزيارة</a> · <a href="location.html" data-i18n-ar="العنوان">العنوان</a> <span data-i18n-ar="· تواصل">· تواصل</span></span></div>
 </footer>
 
-<div class="lightbox" id="lb" role="dialog" aria-modal="true" aria-label="عرض الصورة">
+<div class="lightbox" id="lb" role="dialog" aria-modal="true" aria-label="عرض الصورة" data-i18n-aria-label-ar="عرض الصورة">
   <span class="lb-count" id="lbCount"></span>
-  <button class="lb-x" id="lbX" aria-label="إغلاق">×</button>
-  <button class="lb-arrow prev" id="lbPrev" aria-label="السابق">›</button>
+  <button class="lb-x" id="lbX" aria-label="إغلاق" data-i18n-aria-label-ar="إغلاق">×</button>
+  <button class="lb-arrow prev" id="lbPrev" aria-label="السابق" data-i18n-aria-label-ar="السابق">›</button>
   <img id="lbImg" src="" alt="">
-  <button class="lb-arrow next" id="lbNext" aria-label="التالي">‹</button>
+  <button class="lb-arrow next" id="lbNext" aria-label="التالي" data-i18n-aria-label-ar="التالي">‹</button>
   <div class="lb-cap" id="lbCap"></div>
 </div>
+<script src="data/translations.js?v=20261211i3" defer></script>
+<script src="data/catalogue-translations.js?v=20261211i3" defer></script>
+<script src="assets/js/i18n.js?v=20261211i3" defer></script>
 <script src="assets/js/main.js?v=20261211i2" defer></script>
 <script src="assets/js/motion.js?v=20261211i2" defer></script>
 <script src="data/catalogue.js?v=20261211i2" defer></script>
