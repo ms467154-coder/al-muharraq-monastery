@@ -145,8 +145,8 @@
     $('qnote').textContent='';
     $('next').hidden=true;
     renderAnswers(q);
-    if(q.img){ $('qimg').hidden=false; $('qimgel').src=q.img; $('qimgel').alt=''; }
-    else { $('qimg').hidden=true; }
+    if(q.img){ $('qimg').hidden=false; $('qimgel').src=q.img; $('qimgel').srcset=q.srcset||''; $('qimgel').sizes=q.sizes||''; $('qimgel').alt=''; }
+    else { $('qimg').hidden=true; $('qimgel').removeAttribute('srcset'); $('qimgel').removeAttribute('sizes'); }
     startTimer();
   }
 

@@ -46,7 +46,9 @@ window.QUESTIONS = {
         "id": "e05",
         "type": "mcq",
         "q": "ما اسم هذا المبنى؟",
-        "img": "assets/img/game/q-fortress.jpg",
+        "img": "assets/img/game/q-fortress.webp",
+        "srcset": "assets/img/game/q-fortress-600.webp 600w, assets/img/game/q-fortress.webp 1000w",
+        "sizes": "(max-width: 600px) 88vw, 480px",
         "options": [
           "قصر الضيافة",
           "البوابة الرئيسية للدير",
@@ -102,7 +104,9 @@ window.QUESTIONS = {
         "id": "m05",
         "type": "mcq",
         "q": "ما اسم العنصر المعماري الظاهر في الصورة؟",
-        "img": "assets/img/game/q-iconostasis.jpg",
+        "img": "assets/img/game/q-iconostasis.webp",
+        "srcset": "assets/img/game/q-iconostasis-600.webp 600w, assets/img/game/q-iconostasis.webp 1000w",
+        "sizes": "(max-width: 600px) 88vw, 480px",
         "options": [
           "المذبح",
           "الأيقونستاز",
@@ -158,7 +162,9 @@ window.QUESTIONS = {
         "id": "h05",
         "type": "mcq",
         "q": "ماذا تمثل الصورة؟",
-        "img": "assets/img/game/q-angel-michael.jpg",
+        "img": "assets/img/game/q-angel-michael.webp",
+        "srcset": "assets/img/game/q-angel-michael-600.webp 600w, assets/img/game/q-angel-michael.webp 1000w",
+        "sizes": "(max-width: 600px) 88vw, 480px",
         "options": [
           "أيقونة الملاك ميخائيل",
           "أيقونة الملاك غبريال",

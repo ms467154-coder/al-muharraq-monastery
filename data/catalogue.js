@@ -19,659 +19,805 @@ window.CATEGORIES = [
 window.CATALOGUE = [
   {
     "id": "p001",
-    "src": "assets/img/catalogue/photos/photo-001.jpg",
+    "src": "assets/img/catalogue/photos/photo-001.webp",
     "caption": "واجهة مبنى الكنيسة",
     "alt": "واجهة مبنى الكنيسة",
     "category": "ancient",
     "w": 863,
-    "h": 646
+    "h": 646,
+    "srcset": "assets/img/catalogue/photos/photo-001-600.webp 600w, assets/img/catalogue/photos/photo-001.webp 863w",
+    "sizes": "(max-width: 620px) 92vw, (max-width: 1100px) 42vw, 360px"
   },
   {
     "id": "p002",
-    "src": "assets/img/catalogue/photos/photo-002.jpg",
+    "src": "assets/img/catalogue/photos/photo-002.webp",
     "caption": "مدخل الكنيسة",
     "alt": "مدخل الكنيسة",
     "category": "ancient",
     "w": 1170,
-    "h": 1251
+    "h": 1251,
+    "srcset": "assets/img/catalogue/photos/photo-002-600.webp 600w, assets/img/catalogue/photos/photo-002.webp 1170w",
+    "sizes": "(max-width: 620px) 92vw, (max-width: 1100px) 42vw, 360px"
   },
   {
     "id": "p003",
-    "src": "assets/img/catalogue/photos/photo-003.jpg",
+    "src": "assets/img/catalogue/photos/photo-003.webp",
     "caption": "قوس حجري عند المدخل",
     "alt": "قوس حجري عند المدخل",
     "category": "ancient",
     "w": 1168,
-    "h": 1210
+    "h": 1210,
+    "srcset": "assets/img/catalogue/photos/photo-003-600.webp 600w, assets/img/catalogue/photos/photo-003.webp 1168w",
+    "sizes": "(max-width: 620px) 92vw, (max-width: 1100px) 42vw, 360px"
   },
   {
     "id": "p004",
-    "src": "assets/img/catalogue/photos/photo-004.jpg",
+    "src": "assets/img/catalogue/photos/photo-004.webp",
     "caption": "مقتنيات داخل صندوق عرض",
     "alt": "مقتنيات داخل صندوق عرض",
     "category": "ancient",
     "w": 1168,
-    "h": 1239
+    "h": 1239,
+    "srcset": "assets/img/catalogue/photos/photo-004-600.webp 600w, assets/img/catalogue/photos/photo-004.webp 1168w",
+    "sizes": "(max-width: 620px) 92vw, (max-width: 1100px) 42vw, 360px"
   },
   {
     "id": "p005",
-    "src": "assets/img/catalogue/photos/photo-005.jpg",
+    "src": "assets/img/catalogue/photos/photo-005.webp",
     "caption": "أيقونة معروضة داخل صندوق",
     "alt": "أيقونة معروضة داخل صندوق",
     "category": "ancient",
     "w": 1168,
-    "h": 1242
+    "h": 1242,
+    "srcset": "assets/img/catalogue/photos/photo-005-600.webp 600w, assets/img/catalogue/photos/photo-005.webp 1168w",
+    "sizes": "(max-width: 620px) 92vw, (max-width: 1100px) 42vw, 360px"
   },
   {
     "id": "p006",
-    "src": "assets/img/catalogue/photos/photo-006.jpg",
+    "src": "assets/img/catalogue/photos/photo-006.webp",
     "caption": "لوحات وأيقونات داخل صندوق عرض",
     "alt": "لوحات وأيقونات داخل صندوق عرض",
     "category": "ancient",
     "w": 1169,
-    "h": 1253
+    "h": 1253,
+    "srcset": "assets/img/catalogue/photos/photo-006-600.webp 600w, assets/img/catalogue/photos/photo-006.webp 1169w",
+    "sizes": "(max-width: 620px) 92vw, (max-width: 1100px) 42vw, 360px"
   },
   {
     "id": "p007",
-    "src": "assets/img/catalogue/photos/photo-007.jpg",
+    "src": "assets/img/catalogue/photos/photo-007.webp",
     "caption": "أيقونة وقطع أثرية معروضة",
     "alt": "أيقونة وقطع أثرية معروضة",
     "category": "ancient",
     "w": 1168,
-    "h": 1236
+    "h": 1236,
+    "srcset": "assets/img/catalogue/photos/photo-007-600.webp 600w, assets/img/catalogue/photos/photo-007.webp 1168w",
+    "sizes": "(max-width: 620px) 92vw, (max-width: 1100px) 42vw, 360px"
   },
   {
     "id": "p008",
-    "src": "assets/img/catalogue/photos/photo-008.jpg",
+    "src": "assets/img/catalogue/photos/photo-008.webp",
     "caption": "لوحات دينية داخل صندوق عرض",
     "alt": "لوحات دينية داخل صندوق عرض",
     "category": "ancient",
     "w": 1168,
-    "h": 1249
+    "h": 1249,
+    "srcset": "assets/img/catalogue/photos/photo-008-600.webp 600w, assets/img/catalogue/photos/photo-008.webp 1168w",
+    "sizes": "(max-width: 620px) 92vw, (max-width: 1100px) 42vw, 360px"
   },
   {
     "id": "p009",
-    "src": "assets/img/catalogue/photos/photo-009.jpg",
+    "src": "assets/img/catalogue/photos/photo-009.webp",
     "caption": "أيقونة وكتابات تعريفية",
     "alt": "أيقونة وكتابات تعريفية",
     "category": "ancient",
     "w": 1168,
-    "h": 1234
+    "h": 1234,
+    "srcset": "assets/img/catalogue/photos/photo-009-600.webp 600w, assets/img/catalogue/photos/photo-009.webp 1168w",
+    "sizes": "(max-width: 620px) 92vw, (max-width: 1100px) 42vw, 360px"
   },
   {
     "id": "p010",
-    "src": "assets/img/catalogue/photos/photo-010.jpg",
+    "src": "assets/img/catalogue/photos/photo-010.webp",
     "caption": "لوحة دينية داخل صندوق عرض",
     "alt": "لوحة دينية داخل صندوق عرض",
     "category": "ancient",
     "w": 1168,
-    "h": 1242
+    "h": 1242,
+    "srcset": "assets/img/catalogue/photos/photo-010-600.webp 600w, assets/img/catalogue/photos/photo-010.webp 1168w",
+    "sizes": "(max-width: 620px) 92vw, (max-width: 1100px) 42vw, 360px"
   },
   {
     "id": "p011",
-    "src": "assets/img/catalogue/photos/photo-011.jpg",
+    "src": "assets/img/catalogue/photos/photo-011.webp",
     "caption": "أيقونة معروضة خلف الزجاج",
     "alt": "أيقونة معروضة خلف الزجاج",
     "category": "ancient",
     "w": 1164,
-    "h": 1253
+    "h": 1253,
+    "srcset": "assets/img/catalogue/photos/photo-011-600.webp 600w, assets/img/catalogue/photos/photo-011.webp 1164w",
+    "sizes": "(max-width: 620px) 92vw, (max-width: 1100px) 42vw, 360px"
   },
   {
     "id": "p012",
-    "src": "assets/img/catalogue/photos/photo-012.jpg",
+    "src": "assets/img/catalogue/photos/photo-012.webp",
     "caption": "مقاعد وسجاد داخل الكنيسة",
     "alt": "مقاعد وسجاد داخل الكنيسة",
     "category": "ancient",
     "w": 1167,
-    "h": 1222
+    "h": 1222,
+    "srcset": "assets/img/catalogue/photos/photo-012-600.webp 600w, assets/img/catalogue/photos/photo-012.webp 1167w",
+    "sizes": "(max-width: 620px) 92vw, (max-width: 1100px) 42vw, 360px"
   },
   {
     "id": "p013",
-    "src": "assets/img/catalogue/photos/photo-013.jpg",
+    "src": "assets/img/catalogue/photos/photo-013.webp",
     "caption": "مقاعد خشبية داخل الكنيسة",
     "alt": "مقاعد خشبية داخل الكنيسة",
     "category": "ancient",
     "w": 1169,
-    "h": 1248
+    "h": 1248,
+    "srcset": "assets/img/catalogue/photos/photo-013-600.webp 600w, assets/img/catalogue/photos/photo-013.webp 1169w",
+    "sizes": "(max-width: 620px) 92vw, (max-width: 1100px) 42vw, 360px"
   },
   {
     "id": "p014",
-    "src": "assets/img/catalogue/photos/photo-014.jpg",
+    "src": "assets/img/catalogue/photos/photo-014.webp",
     "caption": "مقاعد وسجاد في صحن الكنيسة",
     "alt": "مقاعد وسجاد في صحن الكنيسة",
     "category": "ancient",
     "w": 1169,
-    "h": 1236
+    "h": 1236,
+    "srcset": "assets/img/catalogue/photos/photo-014-600.webp 600w, assets/img/catalogue/photos/photo-014.webp 1169w",
+    "sizes": "(max-width: 620px) 92vw, (max-width: 1100px) 42vw, 360px"
   },
   {
     "id": "p015",
-    "src": "assets/img/catalogue/photos/photo-015.jpg",
+    "src": "assets/img/catalogue/photos/photo-015.webp",
     "caption": "حاجز خشبي مزخرف",
     "alt": "حاجز خشبي مزخرف",
     "category": "ancient",
     "w": 1168,
-    "h": 1248
+    "h": 1248,
+    "srcset": "assets/img/catalogue/photos/photo-015-600.webp 600w, assets/img/catalogue/photos/photo-015.webp 1168w",
+    "sizes": "(max-width: 620px) 92vw, (max-width: 1100px) 42vw, 360px"
   },
   {
     "id": "p016",
-    "src": "assets/img/catalogue/photos/photo-016.jpg",
+    "src": "assets/img/catalogue/photos/photo-016.webp",
     "caption": "مذبح داخل حنية مقوسة",
     "alt": "مذبح داخل حنية مقوسة",
     "category": "ancient",
     "w": 1167,
-    "h": 1243
+    "h": 1243,
+    "srcset": "assets/img/catalogue/photos/photo-016-600.webp 600w, assets/img/catalogue/photos/photo-016.webp 1167w",
+    "sizes": "(max-width: 620px) 92vw, (max-width: 1100px) 42vw, 360px"
   },
   {
     "id": "p017",
-    "src": "assets/img/catalogue/photos/photo-017.jpg",
+    "src": "assets/img/catalogue/photos/photo-017.webp",
     "caption": "حجر منقوش داخل الكنيسة",
     "alt": "حجر منقوش داخل الكنيسة",
     "category": "ancient",
     "w": 952,
-    "h": 610
+    "h": 610,
+    "srcset": "assets/img/catalogue/photos/photo-017-600.webp 600w, assets/img/catalogue/photos/photo-017.webp 952w",
+    "sizes": "(max-width: 620px) 92vw, (max-width: 1100px) 42vw, 360px"
   },
   {
     "id": "p018",
-    "src": "assets/img/catalogue/photos/photo-018.jpg",
+    "src": "assets/img/catalogue/photos/photo-018.webp",
     "caption": "مزار مغطى بقماش أحمر",
     "alt": "مزار مغطى بقماش أحمر",
     "category": "ancient",
     "w": 853,
-    "h": 1280
+    "h": 1280,
+    "srcset": "assets/img/catalogue/photos/photo-018-600.webp 600w, assets/img/catalogue/photos/photo-018.webp 853w",
+    "sizes": "(max-width: 620px) 92vw, (max-width: 1100px) 42vw, 360px"
   },
   {
     "id": "p019",
-    "src": "assets/img/catalogue/photos/photo-019.jpg",
+    "src": "assets/img/catalogue/photos/photo-019.webp",
     "caption": "ممر مقوس داخل الكنيسة",
     "alt": "ممر مقوس داخل الكنيسة",
     "category": "ancient",
     "w": 1169,
-    "h": 1246
+    "h": 1246,
+    "srcset": "assets/img/catalogue/photos/photo-019-600.webp 600w, assets/img/catalogue/photos/photo-019.webp 1169w",
+    "sizes": "(max-width: 620px) 92vw, (max-width: 1100px) 42vw, 360px"
   },
   {
     "id": "p021",
-    "src": "assets/img/catalogue/photos/photo-021.jpg",
+    "src": "assets/img/catalogue/photos/photo-021.webp",
     "caption": "مقاعد وأعمدة حجرية",
     "alt": "مقاعد وأعمدة حجرية",
     "category": "ancient",
     "w": 1168,
-    "h": 1239
+    "h": 1239,
+    "srcset": "assets/img/catalogue/photos/photo-021-600.webp 600w, assets/img/catalogue/photos/photo-021.webp 1168w",
+    "sizes": "(max-width: 620px) 92vw, (max-width: 1100px) 42vw, 360px"
   },
   {
     "id": "p022",
-    "src": "assets/img/catalogue/photos/photo-022.jpg",
+    "src": "assets/img/catalogue/photos/photo-022.webp",
     "caption": "أيقونة مؤطرة على الحائط",
     "alt": "أيقونة مؤطرة على الحائط",
     "category": "ancient",
     "w": 1168,
-    "h": 1222
+    "h": 1222,
+    "srcset": "assets/img/catalogue/photos/photo-022-600.webp 600w, assets/img/catalogue/photos/photo-022.webp 1168w",
+    "sizes": "(max-width: 620px) 92vw, (max-width: 1100px) 42vw, 360px"
   },
   {
     "id": "p023",
-    "src": "assets/img/catalogue/photos/photo-023.jpg",
+    "src": "assets/img/catalogue/photos/photo-023.webp",
     "caption": "أيقونة على حاجز خشبي مزخرف",
     "alt": "أيقونة على حاجز خشبي مزخرف",
     "category": "ancient",
     "w": 1170,
-    "h": 1182
+    "h": 1182,
+    "srcset": "assets/img/catalogue/photos/photo-023-600.webp 600w, assets/img/catalogue/photos/photo-023.webp 1170w",
+    "sizes": "(max-width: 620px) 92vw, (max-width: 1100px) 42vw, 360px"
   },
   {
     "id": "p024",
-    "src": "assets/img/catalogue/photos/photo-024.jpg",
+    "src": "assets/img/catalogue/photos/photo-024.webp",
     "caption": "أيقونة مؤطرة",
     "alt": "أيقونة مؤطرة",
     "category": "ancient",
     "w": 1170,
-    "h": 1164
+    "h": 1164,
+    "srcset": "assets/img/catalogue/photos/photo-024-600.webp 600w, assets/img/catalogue/photos/photo-024.webp 1170w",
+    "sizes": "(max-width: 620px) 92vw, (max-width: 1100px) 42vw, 360px"
   },
   {
     "id": "p044",
-    "src": "assets/img/catalogue/photos/photo-044.jpg",
+    "src": "assets/img/catalogue/photos/photo-044.webp",
     "caption": "مدخل حجري مزخرف",
     "alt": "مدخل حجري مزخرف",
     "category": "ancient",
     "w": 1280,
-    "h": 1180
+    "h": 1180,
+    "srcset": "assets/img/catalogue/photos/photo-044-600.webp 600w, assets/img/catalogue/photos/photo-044.webp 1280w",
+    "sizes": "(max-width: 620px) 92vw, (max-width: 1100px) 42vw, 360px"
   },
   {
     "id": "p029",
-    "src": "assets/img/catalogue/photos/photo-029.jpg",
+    "src": "assets/img/catalogue/photos/photo-029.webp",
     "caption": "مدخل الكنيسة الأثرية واللوحة التعريفية",
     "alt": "مدخل الكنيسة الأثرية واللوحة التعريفية",
     "category": "ancient",
     "w": 1170,
-    "h": 1224
+    "h": 1224,
+    "srcset": "assets/img/catalogue/photos/photo-029-600.webp 600w, assets/img/catalogue/photos/photo-029.webp 1170w",
+    "sizes": "(max-width: 620px) 92vw, (max-width: 1100px) 42vw, 360px"
   },
   {
     "id": "p045",
-    "src": "assets/img/catalogue/photos/photo-045.jpg",
+    "src": "assets/img/catalogue/photos/photo-045.webp",
     "caption": "مدخل الكنيسة الأثرية",
     "alt": "مدخل الكنيسة الأثرية",
     "category": "ancient",
     "w": 1170,
-    "h": 1224
+    "h": 1224,
+    "srcset": "assets/img/catalogue/photos/photo-045-600.webp 600w, assets/img/catalogue/photos/photo-045.webp 1170w",
+    "sizes": "(max-width: 620px) 92vw, (max-width: 1100px) 42vw, 360px"
   },
   {
     "id": "p025",
-    "src": "assets/img/catalogue/photos/photo-025.jpg",
+    "src": "assets/img/catalogue/photos/photo-025.webp",
     "caption": "برج الكنيسة وواجهتها",
     "alt": "برج الكنيسة وواجهتها",
     "category": "st-george",
     "w": 960,
-    "h": 1280
+    "h": 1280,
+    "srcset": "assets/img/catalogue/photos/photo-025-600.webp 600w, assets/img/catalogue/photos/photo-025.webp 960w",
+    "sizes": "(max-width: 620px) 92vw, (max-width: 1100px) 42vw, 360px"
   },
   {
     "id": "p026",
-    "src": "assets/img/catalogue/photos/photo-026.jpg",
+    "src": "assets/img/catalogue/photos/photo-026.webp",
     "caption": "الهيكل والأيقونات داخل الكنيسة",
     "alt": "الهيكل والأيقونات داخل الكنيسة",
     "category": "st-george",
     "w": 1280,
-    "h": 853
+    "h": 853,
+    "srcset": "assets/img/catalogue/photos/photo-026-600.webp 600w, assets/img/catalogue/photos/photo-026.webp 1280w",
+    "sizes": "(max-width: 620px) 92vw, (max-width: 1100px) 42vw, 360px"
   },
   {
     "id": "p027",
-    "src": "assets/img/catalogue/photos/photo-027.jpg",
+    "src": "assets/img/catalogue/photos/photo-027.webp",
     "caption": "أيقونة داخل حنية مضاءة",
     "alt": "أيقونة داخل حنية مضاءة",
     "category": "st-george",
     "w": 576,
-    "h": 1280
+    "h": 1280,
+    "srcset": "assets/img/catalogue/photos/photo-027-600.webp 600w, assets/img/catalogue/photos/photo-027.webp 576w",
+    "sizes": "(max-width: 620px) 92vw, (max-width: 1100px) 42vw, 360px"
   },
   {
     "id": "p028",
-    "src": "assets/img/catalogue/photos/photo-028.jpg",
+    "src": "assets/img/catalogue/photos/photo-028.webp",
     "caption": "لوحة تعريفية عند المدخل",
     "alt": "لوحة تعريفية عند المدخل",
     "category": "st-george",
     "w": 1170,
-    "h": 1234
+    "h": 1234,
+    "srcset": "assets/img/catalogue/photos/photo-028-600.webp 600w, assets/img/catalogue/photos/photo-028.webp 1170w",
+    "sizes": "(max-width: 620px) 92vw, (max-width: 1100px) 42vw, 360px"
   },
   {
     "id": "p030",
-    "src": "assets/img/catalogue/photos/photo-030.jpg",
+    "src": "assets/img/catalogue/photos/photo-030.webp",
     "caption": "أيقونة داخل حنية مزخرفة",
     "alt": "أيقونة داخل حنية مزخرفة",
     "category": "st-george",
     "w": 1170,
-    "h": 1236
+    "h": 1236,
+    "srcset": "assets/img/catalogue/photos/photo-030-600.webp 600w, assets/img/catalogue/photos/photo-030.webp 1170w",
+    "sizes": "(max-width: 620px) 92vw, (max-width: 1100px) 42vw, 360px"
   },
   {
     "id": "p031",
-    "src": "assets/img/catalogue/photos/photo-031.jpg",
+    "src": "assets/img/catalogue/photos/photo-031.webp",
     "caption": "الهيكل والمقاعد داخل الكنيسة",
     "alt": "الهيكل والمقاعد داخل الكنيسة",
     "category": "st-george",
     "w": 1170,
-    "h": 1249
+    "h": 1249,
+    "srcset": "assets/img/catalogue/photos/photo-031-600.webp 600w, assets/img/catalogue/photos/photo-031.webp 1170w",
+    "sizes": "(max-width: 620px) 92vw, (max-width: 1100px) 42vw, 360px"
   },
   {
     "id": "p032",
-    "src": "assets/img/catalogue/photos/photo-032.jpg",
+    "src": "assets/img/catalogue/photos/photo-032.webp",
     "caption": "أيقونة داخل إطار خشبي",
     "alt": "أيقونة داخل إطار خشبي",
     "category": "st-george",
     "w": 1170,
-    "h": 1259
+    "h": 1259,
+    "srcset": "assets/img/catalogue/photos/photo-032-600.webp 600w, assets/img/catalogue/photos/photo-032.webp 1170w",
+    "sizes": "(max-width: 620px) 92vw, (max-width: 1100px) 42vw, 360px"
   },
   {
     "id": "p033",
-    "src": "assets/img/catalogue/photos/photo-033.jpg",
+    "src": "assets/img/catalogue/photos/photo-033.webp",
     "caption": "مدخل جانبي وستارة حمراء",
     "alt": "مدخل جانبي وستارة حمراء",
     "category": "st-george",
     "w": 1168,
-    "h": 1234
+    "h": 1234,
+    "srcset": "assets/img/catalogue/photos/photo-033-600.webp 600w, assets/img/catalogue/photos/photo-033.webp 1168w",
+    "sizes": "(max-width: 620px) 92vw, (max-width: 1100px) 42vw, 360px"
   },
   {
     "id": "p034",
-    "src": "assets/img/catalogue/photos/photo-034.jpg",
+    "src": "assets/img/catalogue/photos/photo-034.webp",
     "caption": "أيقونات وحواجز داخلية",
     "alt": "أيقونات وحواجز داخلية",
     "category": "st-george",
     "w": 1169,
-    "h": 1241
+    "h": 1241,
+    "srcset": "assets/img/catalogue/photos/photo-034-600.webp 600w, assets/img/catalogue/photos/photo-034.webp 1169w",
+    "sizes": "(max-width: 620px) 92vw, (max-width: 1100px) 42vw, 360px"
   },
   {
     "id": "p035",
-    "src": "assets/img/catalogue/photos/photo-035.jpg",
+    "src": "assets/img/catalogue/photos/photo-035.webp",
     "caption": "الهيكل من داخل الكنيسة",
     "alt": "الهيكل من داخل الكنيسة",
     "category": "st-george",
     "w": 1168,
-    "h": 1241
+    "h": 1241,
+    "srcset": "assets/img/catalogue/photos/photo-035-600.webp 600w, assets/img/catalogue/photos/photo-035.webp 1168w",
+    "sizes": "(max-width: 620px) 92vw, (max-width: 1100px) 42vw, 360px"
   },
   {
     "id": "p036",
-    "src": "assets/img/catalogue/photos/photo-036.jpg",
+    "src": "assets/img/catalogue/photos/photo-036.webp",
     "caption": "أيقونات ومدخل جانبي",
     "alt": "أيقونات ومدخل جانبي",
     "category": "st-george",
     "w": 1168,
-    "h": 1244
+    "h": 1244,
+    "srcset": "assets/img/catalogue/photos/photo-036-600.webp 600w, assets/img/catalogue/photos/photo-036.webp 1168w",
+    "sizes": "(max-width: 620px) 92vw, (max-width: 1100px) 42vw, 360px"
   },
   {
     "id": "p037",
-    "src": "assets/img/catalogue/photos/photo-037.jpg",
+    "src": "assets/img/catalogue/photos/photo-037.webp",
     "caption": "مزار مغطى بقماش أحمر",
     "alt": "مزار مغطى بقماش أحمر",
     "category": "st-george",
     "w": 1170,
-    "h": 1254
+    "h": 1254,
+    "srcset": "assets/img/catalogue/photos/photo-037-600.webp 600w, assets/img/catalogue/photos/photo-037.webp 1170w",
+    "sizes": "(max-width: 620px) 92vw, (max-width: 1100px) 42vw, 360px"
   },
   {
     "id": "p038",
-    "src": "assets/img/catalogue/photos/photo-038.jpg",
+    "src": "assets/img/catalogue/photos/photo-038.webp",
     "caption": "جدارية داخل الكنيسة",
     "alt": "جدارية داخل الكنيسة",
     "category": "st-george",
     "w": 1170,
-    "h": 1246
+    "h": 1246,
+    "srcset": "assets/img/catalogue/photos/photo-038-600.webp 600w, assets/img/catalogue/photos/photo-038.webp 1170w",
+    "sizes": "(max-width: 620px) 92vw, (max-width: 1100px) 42vw, 360px"
   },
   {
     "id": "p039",
-    "src": "assets/img/catalogue/photos/photo-039.jpg",
+    "src": "assets/img/catalogue/photos/photo-039.webp",
     "caption": "مزار أمام جدارية",
     "alt": "مزار أمام جدارية",
     "category": "st-george",
     "w": 1170,
-    "h": 1251
+    "h": 1251,
+    "srcset": "assets/img/catalogue/photos/photo-039-600.webp 600w, assets/img/catalogue/photos/photo-039.webp 1170w",
+    "sizes": "(max-width: 620px) 92vw, (max-width: 1100px) 42vw, 360px"
   },
   {
     "id": "p040",
-    "src": "assets/img/catalogue/photos/photo-040.jpg",
+    "src": "assets/img/catalogue/photos/photo-040.webp",
     "caption": "مذبح أمام جدارية",
     "alt": "مذبح أمام جدارية",
     "category": "st-george",
     "w": 1170,
-    "h": 1224
+    "h": 1224,
+    "srcset": "assets/img/catalogue/photos/photo-040-600.webp 600w, assets/img/catalogue/photos/photo-040.webp 1170w",
+    "sizes": "(max-width: 620px) 92vw, (max-width: 1100px) 42vw, 360px"
   },
   {
     "id": "p041",
-    "src": "assets/img/catalogue/photos/photo-041.jpg",
+    "src": "assets/img/catalogue/photos/photo-041.webp",
     "caption": "مذبح وكتب صلاة",
     "alt": "مذبح وكتب صلاة",
     "category": "st-george",
     "w": 1169,
-    "h": 1242
+    "h": 1242,
+    "srcset": "assets/img/catalogue/photos/photo-041-600.webp 600w, assets/img/catalogue/photos/photo-041.webp 1169w",
+    "sizes": "(max-width: 620px) 92vw, (max-width: 1100px) 42vw, 360px"
   },
   {
     "id": "p042",
-    "src": "assets/img/catalogue/photos/photo-042.jpg",
+    "src": "assets/img/catalogue/photos/photo-042.webp",
     "caption": "حاجز خشبي وأيقونات",
     "alt": "حاجز خشبي وأيقونات",
     "category": "st-george",
     "w": 1170,
-    "h": 1212
+    "h": 1212,
+    "srcset": "assets/img/catalogue/photos/photo-042-600.webp 600w, assets/img/catalogue/photos/photo-042.webp 1170w",
+    "sizes": "(max-width: 620px) 92vw, (max-width: 1100px) 42vw, 360px"
   },
   {
     "id": "p043",
-    "src": "assets/img/catalogue/photos/photo-043.jpg",
+    "src": "assets/img/catalogue/photos/photo-043.webp",
     "caption": "أعمدة ومقاعد داخل الكنيسة",
     "alt": "أعمدة ومقاعد داخل الكنيسة",
     "category": "st-george",
     "w": 1170,
-    "h": 1216
+    "h": 1216,
+    "srcset": "assets/img/catalogue/photos/photo-043-600.webp 600w, assets/img/catalogue/photos/photo-043.webp 1170w",
+    "sizes": "(max-width: 620px) 92vw, (max-width: 1100px) 42vw, 360px"
   },
   {
     "id": "p046",
-    "src": "assets/img/catalogue/photos/photo-046.jpg",
+    "src": "assets/img/catalogue/photos/photo-046.webp",
     "caption": "برج وقباب الكنيسة",
     "alt": "برج وقباب الكنيسة",
     "category": "st-george",
     "w": 1280,
-    "h": 850
+    "h": 850,
+    "srcset": "assets/img/catalogue/photos/photo-046-600.webp 600w, assets/img/catalogue/photos/photo-046.webp 1280w",
+    "sizes": "(max-width: 620px) 92vw, (max-width: 1100px) 42vw, 360px"
   },
   {
     "id": "p047",
-    "src": "assets/img/catalogue/photos/photo-047.jpg",
+    "src": "assets/img/catalogue/photos/photo-047.webp",
     "caption": "لوحة تعريفية عند المدخل",
     "alt": "لوحة تعريفية عند المدخل",
     "category": "st-george",
     "w": 1170,
-    "h": 1234
+    "h": 1234,
+    "srcset": "assets/img/catalogue/photos/photo-047-600.webp 600w, assets/img/catalogue/photos/photo-047.webp 1170w",
+    "sizes": "(max-width: 620px) 92vw, (max-width: 1100px) 42vw, 360px"
   },
   {
     "id": "p048",
-    "src": "assets/img/catalogue/photos/photo-048.jpg",
+    "src": "assets/img/catalogue/photos/photo-048.webp",
     "caption": "لوحة تعريفية عند المدخل",
     "alt": "لوحة تعريفية عند المدخل",
     "category": "fortress",
     "w": 1169,
-    "h": 1253
+    "h": 1253,
+    "srcset": "assets/img/catalogue/photos/photo-048-600.webp 600w, assets/img/catalogue/photos/photo-048.webp 1169w",
+    "sizes": "(max-width: 620px) 92vw, (max-width: 1100px) 42vw, 360px"
   },
   {
     "id": "p049",
-    "src": "assets/img/catalogue/photos/photo-049.jpg",
+    "src": "assets/img/catalogue/photos/photo-049.webp",
     "caption": "برج الحصن من الساحة",
     "alt": "برج الحصن من الساحة",
     "category": "fortress",
     "w": 853,
-    "h": 1280
+    "h": 1280,
+    "srcset": "assets/img/catalogue/photos/photo-049-600.webp 600w, assets/img/catalogue/photos/photo-049.webp 853w",
+    "sizes": "(max-width: 620px) 92vw, (max-width: 1100px) 42vw, 360px"
   },
   {
     "id": "p050",
-    "src": "assets/img/catalogue/photos/photo-050.jpg",
+    "src": "assets/img/catalogue/photos/photo-050.webp",
     "caption": "ممر مرتفع إلى الحصن",
     "alt": "ممر مرتفع إلى الحصن",
     "category": "fortress",
     "w": 853,
-    "h": 1280
+    "h": 1280,
+    "srcset": "assets/img/catalogue/photos/photo-050-600.webp 600w, assets/img/catalogue/photos/photo-050.webp 853w",
+    "sizes": "(max-width: 620px) 92vw, (max-width: 1100px) 42vw, 360px"
   },
   {
     "id": "p051",
-    "src": "assets/img/catalogue/photos/photo-051.jpg",
+    "src": "assets/img/catalogue/photos/photo-051.webp",
     "caption": "برج الحصن من الخارج",
     "alt": "برج الحصن من الخارج",
     "category": "fortress",
     "w": 495,
-    "h": 619
+    "h": 619,
+    "srcset": "assets/img/catalogue/photos/photo-051-600.webp 600w, assets/img/catalogue/photos/photo-051.webp 495w",
+    "sizes": "(max-width: 620px) 92vw, (max-width: 1100px) 42vw, 360px"
   },
   {
     "id": "p052",
-    "src": "assets/img/catalogue/photos/photo-052.jpg",
+    "src": "assets/img/catalogue/photos/photo-052.webp",
     "caption": "تفصيل حجري في الجدار",
     "alt": "تفصيل حجري في الجدار",
     "category": "fortress",
     "w": 853,
-    "h": 1280
+    "h": 1280,
+    "srcset": "assets/img/catalogue/photos/photo-052-600.webp 600w, assets/img/catalogue/photos/photo-052.webp 853w",
+    "sizes": "(max-width: 620px) 92vw, (max-width: 1100px) 42vw, 360px"
   },
   {
     "id": "p053",
-    "src": "assets/img/catalogue/photos/photo-053.jpg",
+    "src": "assets/img/catalogue/photos/photo-053.webp",
     "caption": "الحصن والكنيسة من بعيد",
     "alt": "الحصن والكنيسة من بعيد",
     "category": "fortress",
     "w": 1280,
-    "h": 631
+    "h": 631,
+    "srcset": "assets/img/catalogue/photos/photo-053-600.webp 600w, assets/img/catalogue/photos/photo-053.webp 1280w",
+    "sizes": "(max-width: 620px) 92vw, (max-width: 1100px) 42vw, 360px"
   },
   {
     "id": "p054",
-    "src": "assets/img/catalogue/photos/photo-054.jpg",
+    "src": "assets/img/catalogue/photos/photo-054.webp",
     "caption": "مدخل الحصن والجسر",
     "alt": "مدخل الحصن والجسر",
     "category": "fortress",
     "w": 1169,
-    "h": 1253
+    "h": 1253,
+    "srcset": "assets/img/catalogue/photos/photo-054-600.webp 600w, assets/img/catalogue/photos/photo-054.webp 1169w",
+    "sizes": "(max-width: 620px) 92vw, (max-width: 1100px) 42vw, 360px"
   },
   {
     "id": "p062",
-    "src": "assets/img/catalogue/photos/photo-062.jpg",
+    "src": "assets/img/catalogue/photos/photo-062.webp",
     "caption": "درج حجري داخل الحصن",
     "alt": "درج حجري داخل الحصن",
     "category": "fortress",
     "w": 1169,
-    "h": 1253
+    "h": 1253,
+    "srcset": "assets/img/catalogue/photos/photo-062-600.webp 600w, assets/img/catalogue/photos/photo-062.webp 1169w",
+    "sizes": "(max-width: 620px) 92vw, (max-width: 1100px) 42vw, 360px"
   },
   {
     "id": "p063",
-    "src": "assets/img/catalogue/photos/photo-063.jpg",
+    "src": "assets/img/catalogue/photos/photo-063.webp",
     "caption": "ممر وأثاث داخل الحصن",
     "alt": "ممر وأثاث داخل الحصن",
     "category": "fortress",
     "w": 1169,
-    "h": 1246
+    "h": 1246,
+    "srcset": "assets/img/catalogue/photos/photo-063-600.webp 600w, assets/img/catalogue/photos/photo-063.webp 1169w",
+    "sizes": "(max-width: 620px) 92vw, (max-width: 1100px) 42vw, 360px"
   },
   {
     "id": "p064",
-    "src": "assets/img/catalogue/photos/photo-064.jpg",
+    "src": "assets/img/catalogue/photos/photo-064.webp",
     "caption": "أيقونة فوق قوس حجري",
     "alt": "أيقونة فوق قوس حجري",
     "category": "fortress",
     "w": 1169,
-    "h": 1251
+    "h": 1251,
+    "srcset": "assets/img/catalogue/photos/photo-064-600.webp 600w, assets/img/catalogue/photos/photo-064.webp 1169w",
+    "sizes": "(max-width: 620px) 92vw, (max-width: 1100px) 42vw, 360px"
   },
   {
     "id": "p065",
-    "src": "assets/img/catalogue/photos/photo-065.jpg",
+    "src": "assets/img/catalogue/photos/photo-065.webp",
     "caption": "حجرة حجرية ومائدة",
     "alt": "حجرة حجرية ومائدة",
     "category": "fortress",
     "w": 1168,
-    "h": 1244
+    "h": 1244,
+    "srcset": "assets/img/catalogue/photos/photo-065-600.webp 600w, assets/img/catalogue/photos/photo-065.webp 1168w",
+    "sizes": "(max-width: 620px) 92vw, (max-width: 1100px) 42vw, 360px"
   },
   {
     "id": "p066",
-    "src": "assets/img/catalogue/photos/photo-066.jpg",
+    "src": "assets/img/catalogue/photos/photo-066.webp",
     "caption": "أيقونة داخل حنية",
     "alt": "أيقونة داخل حنية",
     "category": "fortress",
     "w": 1169,
-    "h": 1246
+    "h": 1246,
+    "srcset": "assets/img/catalogue/photos/photo-066-600.webp 600w, assets/img/catalogue/photos/photo-066.webp 1169w",
+    "sizes": "(max-width: 620px) 92vw, (max-width: 1100px) 42vw, 360px"
   },
   {
     "id": "p067",
-    "src": "assets/img/catalogue/photos/photo-067.jpg",
+    "src": "assets/img/catalogue/photos/photo-067.webp",
     "caption": "مذبح داخل حجرة مقببة",
     "alt": "مذبح داخل حجرة مقببة",
     "category": "fortress",
     "w": 1168,
-    "h": 1249
+    "h": 1249,
+    "srcset": "assets/img/catalogue/photos/photo-067-600.webp 600w, assets/img/catalogue/photos/photo-067.webp 1168w",
+    "sizes": "(max-width: 620px) 92vw, (max-width: 1100px) 42vw, 360px"
   },
   {
     "id": "p068",
-    "src": "assets/img/catalogue/photos/photo-068.jpg",
+    "src": "assets/img/catalogue/photos/photo-068.webp",
     "caption": "مزار أمام حنية مزخرفة",
     "alt": "مزار أمام حنية مزخرفة",
     "category": "fortress",
     "w": 1169,
-    "h": 1231
+    "h": 1231,
+    "srcset": "assets/img/catalogue/photos/photo-068-600.webp 600w, assets/img/catalogue/photos/photo-068.webp 1169w",
+    "sizes": "(max-width: 620px) 92vw, (max-width: 1100px) 42vw, 360px"
   },
   {
     "id": "p069",
-    "src": "assets/img/catalogue/photos/photo-069.jpg",
+    "src": "assets/img/catalogue/photos/photo-069.webp",
     "caption": "واجهة مبنى في الدير",
     "alt": "واجهة مبنى في الدير",
     "category": "rest",
     "w": 1280,
-    "h": 853
+    "h": 853,
+    "srcset": "assets/img/catalogue/photos/photo-069-600.webp 600w, assets/img/catalogue/photos/photo-069.webp 1280w",
+    "sizes": "(max-width: 620px) 92vw, (max-width: 1100px) 42vw, 360px"
   },
   {
     "id": "p076",
-    "src": "assets/img/catalogue/photos/photo-076.jpg",
+    "src": "assets/img/catalogue/photos/photo-076.webp",
     "caption": "سور الدير من أعلى",
     "alt": "سور الدير من أعلى",
     "category": "rest",
     "w": 1280,
-    "h": 948
+    "h": 948,
+    "srcset": "assets/img/catalogue/photos/photo-076-600.webp 600w, assets/img/catalogue/photos/photo-076.webp 1280w",
+    "sizes": "(max-width: 620px) 92vw, (max-width: 1100px) 42vw, 360px"
   },
   {
     "id": "p071",
-    "src": "assets/img/catalogue/photos/photo-071.jpg",
+    "src": "assets/img/catalogue/photos/photo-071.webp",
     "caption": "حديقة داخل الدير",
     "alt": "حديقة داخل الدير",
     "category": "rest",
     "w": 1280,
-    "h": 853
+    "h": 853,
+    "srcset": "assets/img/catalogue/photos/photo-071-600.webp 600w, assets/img/catalogue/photos/photo-071.webp 1280w",
+    "sizes": "(max-width: 620px) 92vw, (max-width: 1100px) 42vw, 360px"
   },
   {
     "id": "p073",
-    "src": "assets/img/catalogue/photos/photo-073.jpg",
+    "src": "assets/img/catalogue/photos/photo-073.webp",
     "caption": "مدخل داخلي وحاجز خشبي",
     "alt": "مدخل داخلي وحاجز خشبي",
     "category": "rest",
     "w": 1280,
-    "h": 853
+    "h": 853,
+    "srcset": "assets/img/catalogue/photos/photo-073-600.webp 600w, assets/img/catalogue/photos/photo-073.webp 1280w",
+    "sizes": "(max-width: 620px) 92vw, (max-width: 1100px) 42vw, 360px"
   },
   {
     "id": "p070",
-    "src": "assets/img/catalogue/photos/photo-070.jpg",
+    "src": "assets/img/catalogue/photos/photo-070.webp",
     "caption": "ممر وساحة داخل الدير",
     "alt": "ممر وساحة داخل الدير",
     "category": "rest",
     "w": 1280,
-    "h": 853
+    "h": 853,
+    "srcset": "assets/img/catalogue/photos/photo-070-600.webp 600w, assets/img/catalogue/photos/photo-070.webp 1280w",
+    "sizes": "(max-width: 620px) 92vw, (max-width: 1100px) 42vw, 360px"
   },
   {
     "id": "p078",
-    "src": "assets/img/catalogue/photos/photo-078.jpg",
+    "src": "assets/img/catalogue/photos/photo-078.webp",
     "caption": "ممر مرتفع بين المباني",
     "alt": "ممر مرتفع بين المباني",
     "category": "rest",
     "w": 1170,
-    "h": 1244
+    "h": 1244,
+    "srcset": "assets/img/catalogue/photos/photo-078-600.webp 600w, assets/img/catalogue/photos/photo-078.webp 1170w",
+    "sizes": "(max-width: 620px) 92vw, (max-width: 1100px) 42vw, 360px"
   },
   {
     "id": "p072",
-    "src": "assets/img/catalogue/photos/photo-072.jpg",
+    "src": "assets/img/catalogue/photos/photo-072.webp",
     "caption": "مبنى وساحة خارجية",
     "alt": "مبنى وساحة خارجية",
     "category": "rest",
     "w": 1280,
-    "h": 853
+    "h": 853,
+    "srcset": "assets/img/catalogue/photos/photo-072-600.webp 600w, assets/img/catalogue/photos/photo-072.webp 1280w",
+    "sizes": "(max-width: 620px) 92vw, (max-width: 1100px) 42vw, 360px"
   },
   {
     "id": "p081",
-    "src": "assets/img/catalogue/photos/photo-081.jpg",
+    "src": "assets/img/catalogue/photos/photo-081.webp",
     "caption": "واجهة مبنى محاطة بالأشجار",
     "alt": "واجهة مبنى محاطة بالأشجار",
     "category": "rest",
     "w": 1168,
-    "h": 1249
+    "h": 1249,
+    "srcset": "assets/img/catalogue/photos/photo-081-600.webp 600w, assets/img/catalogue/photos/photo-081.webp 1168w",
+    "sizes": "(max-width: 620px) 92vw, (max-width: 1100px) 42vw, 360px"
   },
   {
     "id": "p077",
-    "src": "assets/img/catalogue/photos/photo-077.jpg",
+    "src": "assets/img/catalogue/photos/photo-077.webp",
     "caption": "ممر خشبي بجوار المبنى",
     "alt": "ممر خشبي بجوار المبنى",
     "category": "rest",
     "w": 1170,
-    "h": 1231
+    "h": 1231,
+    "srcset": "assets/img/catalogue/photos/photo-077-600.webp 600w, assets/img/catalogue/photos/photo-077.webp 1170w",
+    "sizes": "(max-width: 620px) 92vw, (max-width: 1100px) 42vw, 360px"
   },
   {
     "id": "p075",
-    "src": "assets/img/catalogue/photos/photo-075.jpg",
+    "src": "assets/img/catalogue/photos/photo-075.webp",
     "caption": "بوابة الدير",
     "alt": "بوابة الدير",
     "category": "rest",
     "w": 1226,
-    "h": 1280
+    "h": 1280,
+    "srcset": "assets/img/catalogue/photos/photo-075-600.webp 600w, assets/img/catalogue/photos/photo-075.webp 1226w",
+    "sizes": "(max-width: 620px) 92vw, (max-width: 1100px) 42vw, 360px"
   },
   {
     "id": "p074",
-    "src": "assets/img/catalogue/photos/photo-074.jpg",
+    "src": "assets/img/catalogue/photos/photo-074.webp",
     "caption": "مبنى في ساحة الدير",
     "alt": "مبنى في ساحة الدير",
     "category": "rest",
     "w": 853,
-    "h": 1280
+    "h": 1280,
+    "srcset": "assets/img/catalogue/photos/photo-074-600.webp 600w, assets/img/catalogue/photos/photo-074.webp 853w",
+    "sizes": "(max-width: 620px) 92vw, (max-width: 1100px) 42vw, 360px"
   },
   {
     "id": "p082",
-    "src": "assets/img/catalogue/photos/photo-082.jpg",
+    "src": "assets/img/catalogue/photos/photo-082.webp",
     "caption": "بوابة الدير من الخارج",
     "alt": "بوابة الدير من الخارج",
     "category": "rest",
     "w": 1084,
-    "h": 610
+    "h": 610,
+    "srcset": "assets/img/catalogue/photos/photo-082-600.webp 600w, assets/img/catalogue/photos/photo-082.webp 1084w",
+    "sizes": "(max-width: 620px) 92vw, (max-width: 1100px) 42vw, 360px"
   },
   {
     "id": "p079",
-    "src": "assets/img/catalogue/photos/photo-079.jpg",
+    "src": "assets/img/catalogue/photos/photo-079.webp",
     "caption": "واجهة مبنى في الدير",
     "alt": "واجهة مبنى في الدير",
     "category": "rest",
     "w": 1168,
-    "h": 1232
+    "h": 1232,
+    "srcset": "assets/img/catalogue/photos/photo-079-600.webp 600w, assets/img/catalogue/photos/photo-079.webp 1168w",
+    "sizes": "(max-width: 620px) 92vw, (max-width: 1100px) 42vw, 360px"
   }
 ];

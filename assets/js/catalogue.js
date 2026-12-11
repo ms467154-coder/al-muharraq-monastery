@@ -12,7 +12,7 @@
       '<h2 id="heading-'+c.id+'">'+c.label+' <span class="section-count">('+list.length+')</span></h2>'+
       '<div class="gal-grid">'+list.map(function(it){
         return '<button class="gitem" type="button" data-i="'+items.indexOf(it)+'">'+
-          '<div class="ph"><img src="'+it.src+'" alt="'+it.alt+'" loading="lazy" width="'+it.w+'" height="'+it.h+'"></div>'+
+          '<div class="ph"><img src="'+it.src+'"'+(it.srcset?' srcset="'+it.srcset+'"':'')+(it.sizes?' sizes="'+it.sizes+'"':'')+' alt="'+it.alt+'" loading="lazy" decoding="async" width="'+it.w+'" height="'+it.h+'"></div>'+
           '<span class="cap">'+it.caption+'</span></button>';
       }).join('')+'</div></section>';
   }).join('');
