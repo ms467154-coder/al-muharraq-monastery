@@ -1,13 +1,13 @@
 <!doctype html>
-<html dir="rtl" lang="ar">
+<html dir="rtl" lang="ar" data-i18n-ready>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>دير السيدة العذراء المحرق</title>
-<meta name="description" content="الموقع التعريفي بـدير السيدة العذراء المحرق — التاريخ، المكونات الأثرية، كتالوج الصور، ولعبة الدير.">
-<meta name="description-en" lang="en" content="The Monastery of the Virgin Mary Al-Muharraq — history, antiquities, photo catalogue and a quiz game.">
-<meta name="description-fr" lang="fr" content="Le Monastère de la Vierge Marie Al-Mouharraq — histoire, antiquités, catalogue photo et jeu de questions.">
-<meta property="og:title" content="دير السيدة العذراء المحرق — The Monastery of the Virgin Mary Al-Muharraq">
+<title data-i18n-ar="دير السيدة العذراء المحرق">دير السيدة العذراء المحرق</title>
+<meta name="description" content="الموقع التعريفي بـدير السيدة العذراء المحرق — التاريخ، المكونات الأثرية، كتالوج الصور، ولعبة الدير." data-i18n-content-ar="الموقع التعريفي بـدير السيدة العذراء المحرق — التاريخ، المكونات الأثرية، كتالوج الصور، ولعبة الدير.">
+
+
+<meta property="og:title" content="دير السيدة العذراء المحرق" data-i18n-content-ar="دير السيدة العذراء المحرق">
 <meta property="og:site_name" content="Deir Al-Muharraq">
 <link rel="icon" href="assets/img/brand-logo.webp" type="image/webp">
 <link rel="preload" href="assets/fonts/amiri-700-arabic.woff2" as="font" type="font/woff2" crossorigin>
@@ -17,20 +17,22 @@
 <link rel="stylesheet" href="assets/css/base.css?v=20261211i2">
 <link rel="stylesheet" href="assets/css/layout.css?v=20261211i2">
 <link rel="stylesheet" href="assets/css/motion.css?v=20261211i2">
+<link rel="stylesheet" href="assets/css/language.css?v=20261211i3">
+<link rel="stylesheet" href="assets/css/language.css?v=20261211i3">
 </head>
 <body>
-<a class="skip" href="#main">تخطَّ إلى المحتوى</a>
+<a class="skip" href="#main" data-i18n-ar="تخطَّ إلى المحتوى">تخطَّ إلى المحتوى</a>
 <header class="topbar" id="topbar">
   <div class="wrap">
-    <a class="brand" href="index.html"><img class="brand-logo" src="assets/img/brand-logo.webp" alt="دير المحرق" width="52" height="52" loading="eager"></a>
+    <a class="brand" href="index.html"><img class="brand-logo" src="assets/img/brand-logo.webp" alt="دير المحرق" data-i18n-alt-ar="دير المحرق" width="52" height="52" loading="eager"></a>
     <div class="tools" id="tools">
-      <div class="lang" role="group" aria-label="اللغة">
-        <span class="on" aria-current="true">ع</span><span>EN</span><span>FR</span>
+      <div class="lang" role="group" aria-label="اللغة" data-i18n-aria-label-ar="اللغة">
+        <button type="button" class="on" aria-current="true" data-lang-choice="ar" data-i18n-ar="ع" disabled>ع</button><button type="button" data-lang-choice="en" disabled>EN</button><button type="button" data-lang-choice="fr" disabled>FR</button>
       </div>
-      <a class="chip" href="visit.html"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg>مواعيد الزيارة</a>
-      <a class="chip" href="location.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s7-6.1 7-11a7 7 0 1 0-14 0c0 4.9 7 11 7 11z"/><circle cx="12" cy="10" r="2.6"/></svg>موقع الدير</a>
+      <a class="chip" href="visit.html"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg><span data-i18n-ar="مواعيد الزيارة">مواعيد الزيارة</span></a>
+      <a class="chip" href="location.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s7-6.1 7-11a7 7 0 1 0-14 0c0 4.9 7 11 7 11z"/><circle cx="12" cy="10" r="2.6"/></svg><span data-i18n-ar="موقع الدير">موقع الدير</span></a>
     </div>
-    <button class="burger" id="burger" aria-label="القائمة" aria-expanded="false" aria-controls="tools">
+    <button class="burger" id="burger" aria-label="القائمة" data-i18n-aria-label-ar="القائمة" aria-expanded="false" aria-controls="tools">
       <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
     </button>
   </div>
@@ -39,77 +41,79 @@
 
 <div class="wrap">
   <section class="masthead">
-    <div class="mast-title"><svg class="orn" viewBox="0 0 24 24" aria-hidden="true"><path d="M11 2h2v6h6v2h-6v12h-2V10H5V8h6z"/></svg><h1>دير السيدة العذراء المحرق</h1><svg class="orn" viewBox="0 0 24 24" aria-hidden="true"><path d="M11 2h2v6h6v2h-6v12h-2V10H5V8h6z"/></svg></div>
-    <p class="mast-sub"><span dir="ltr">The Monastery of the Virgin Mary Al-Muharraq</span><span class="dotsep" aria-hidden="true">•</span><span dir="ltr">Monastère de la Vierge Marie Al-Mouharraq</span></p>
-    <div class="ph heroimg"><img src="assets/img/hero/hero.webp" alt="دير السيدة العذراء المحرق من برا" fetchpriority="high" width="1440" height="960" srcset="assets/img/hero/hero-600.webp 600w, assets/img/hero/hero-1100.webp 1100w, assets/img/hero/hero.webp 1440w" sizes="(max-width:820px) 100vw, 720px" loading="eager"></div>
+    <div class="mast-title"><svg class="orn" viewBox="0 0 24 24" aria-hidden="true"><path d="M11 2h2v6h6v2h-6v12h-2V10H5V8h6z"/></svg><h1 data-i18n-ar="دير السيدة العذراء المحرق">دير السيدة العذراء المحرق</h1><svg class="orn" viewBox="0 0 24 24" aria-hidden="true"><path d="M11 2h2v6h6v2h-6v12h-2V10H5V8h6z"/></svg></div>
+    <p class="mast-sub"><span data-i18n-ar="دير السيدة العذراء المحرق">دير السيدة العذراء المحرق</span></p>
+    <div class="ph heroimg"><img src="assets/img/hero/hero.webp" alt="دير السيدة العذراء المحرق من برا" data-i18n-alt-ar="دير السيدة العذراء المحرق من برا" fetchpriority="high" width="1440" height="960" srcset="assets/img/hero/hero-600.webp 600w, assets/img/hero/hero-1100.webp 1100w, assets/img/hero/hero.webp 1440w" sizes="(max-width:820px) 100vw, 720px" loading="eager"></div>
   </section>
 
-  <section class="duo" aria-label="المقدمة ومحتويات الدير">
+  <section class="duo" aria-label="المقدمة ومحتويات الدير" data-i18n-aria-label-ar="المقدمة ومحتويات الدير">
     <article class="intro-teaser">
-      <h2 class="it-title">المقدمة</h2>
-      <p class="lead">تُعد الأديرة القبطية الأرثوذكسية من أهم المعالم الدينية والتاريخية في مصر، حيث تمثل جزءًا أصيلًا من التراث القبطي، وتعكس تاريخ انتشار المسيحية ونشأة الحياة الرهبانية وتطورها عبر العصور. ولم تقتصر أهمية هذه الأديرة على دورها الديني فقط، بل أصبحت أيضًا مراكز مهمة لحفظ التراث والفنون والعمارة القبطية، بما تضمه من كنائس أثرية وأيقونات ومخطوطات ومبانٍ تاريخية.</p>
-      <p>ومن أبرز هذه الأديرة دير السيدة العذراء مريم المحرق بمحافظة أسيوط، الذي يتمتع بمكانة دينية وتاريخية مميزة لارتباطه برحلة العائلة المقدسة إلى مصر، حيث يُعد من أهم المحطات التي ارتبطت بإقامتها في أرض مصر، ويُعرف أيضًا باسم «بيت لحم الثاني».</p>
-      <p>ويتميز الدير بمكوناته المعمارية والأثرية المتنوعة، التي تشمل الكنائس، والكنيسة الأثرية المقامة على موضع المغارة المرتبطة بإقامة العائلة المقدسة، والحصن، إلى جانب الأيقونات والمخطوطات والمباني التابعة للدير، مما يجعله شاهدًا مهمًا على تاريخ الرهبنة والعمارة والفنون القبطية.</p>
+      <h2 class="it-title" data-i18n-ar="المقدمة">المقدمة</h2>
+      <p class="lead" data-i18n-ar="تُعد الأديرة القبطية الأرثوذكسية من أهم المعالم الدينية والتاريخية في مصر، حيث تمثل جزءًا أصيلًا من التراث القبطي، وتعكس تاريخ انتشار المسيحية ونشأة الحياة الرهبانية وتطورها عبر العصور. ولم تقتصر أهمية هذه الأديرة على دورها الديني فقط، بل أصبحت أيضًا مراكز مهمة لحفظ التراث والفنون والعمارة القبطية، بما تضمه من كنائس أثرية وأيقونات ومخطوطات ومبانٍ تاريخية.">تُعد الأديرة القبطية الأرثوذكسية من أهم المعالم الدينية والتاريخية في مصر، حيث تمثل جزءًا أصيلًا من التراث القبطي، وتعكس تاريخ انتشار المسيحية ونشأة الحياة الرهبانية وتطورها عبر العصور. ولم تقتصر أهمية هذه الأديرة على دورها الديني فقط، بل أصبحت أيضًا مراكز مهمة لحفظ التراث والفنون والعمارة القبطية، بما تضمه من كنائس أثرية وأيقونات ومخطوطات ومبانٍ تاريخية.</p>
+      <p data-i18n-ar="ومن أبرز هذه الأديرة دير السيدة العذراء مريم المحرق بمحافظة أسيوط، الذي يتمتع بمكانة دينية وتاريخية مميزة لارتباطه برحلة العائلة المقدسة إلى مصر، حيث يُعد من أهم المحطات التي ارتبطت بإقامتها في أرض مصر، ويُعرف أيضًا باسم «بيت لحم الثاني».">ومن أبرز هذه الأديرة دير السيدة العذراء مريم المحرق بمحافظة أسيوط، الذي يتمتع بمكانة دينية وتاريخية مميزة لارتباطه برحلة العائلة المقدسة إلى مصر، حيث يُعد من أهم المحطات التي ارتبطت بإقامتها في أرض مصر، ويُعرف أيضًا باسم «بيت لحم الثاني».</p>
+      <p data-i18n-ar="ويتميز الدير بمكوناته المعمارية والأثرية المتنوعة، التي تشمل الكنائس، والكنيسة الأثرية المقامة على موضع المغارة المرتبطة بإقامة العائلة المقدسة، والحصن، إلى جانب الأيقونات والمخطوطات والمباني التابعة للدير، مما يجعله شاهدًا مهمًا على تاريخ الرهبنة والعمارة والفنون القبطية.">ويتميز الدير بمكوناته المعمارية والأثرية المتنوعة، التي تشمل الكنائس، والكنيسة الأثرية المقامة على موضع المغارة المرتبطة بإقامة العائلة المقدسة، والحصن، إلى جانب الأيقونات والمخطوطات والمباني التابعة للدير، مما يجعله شاهدًا مهمًا على تاريخ الرهبنة والعمارة والفنون القبطية.</p>
 
     </article>
 
     <a class="ms" href="contents.html">
-      <div class="ph ms-ph fit plan"><img src="assets/img/home/mokhattat.webp" alt="مخطط دير السيدة العذراء المحرق — المدخل والأبراج" loading="lazy" width="1100" height="619" srcset="assets/img/home/mokhattat-600.webp 600w, assets/img/home/mokhattat.webp 1100w" sizes="(max-width:820px) 100vw, 720px"></div>
-      <div class="ms-note"><span class="dot"></span><p>التخطيط ومحتويات الدير</p></div>
-      <span class="openlink">محتويات الدير<svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 6l-6 6 6 6"/></svg></span>
+      <div class="ph ms-ph fit plan"><img src="assets/img/home/mokhattat.webp" alt="مخطط دير السيدة العذراء المحرق — المدخل والأبراج" data-i18n-alt-ar="مخطط دير السيدة العذراء المحرق — المدخل والأبراج" loading="lazy" width="1100" height="619" srcset="assets/img/home/mokhattat-600.webp 600w, assets/img/home/mokhattat.webp 1100w" sizes="(max-width:820px) 100vw, 720px"></div>
+      <div class="ms-note"><span class="dot"></span><p data-i18n-ar="التخطيط ومحتويات الدير">التخطيط ومحتويات الدير</p></div>
+      <span class="openlink"><span data-i18n-ar="محتويات الدير">محتويات الدير</span><svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 6l-6 6 6 6"/></svg></span>
     </a>
   </section>
 
   <section>
-    <div class="sechead"><svg class="cross" viewBox="0 0 24 24" aria-hidden="true"><path d="M11 2h2v6h6v2h-6v12h-2V10H5V8h6z"/><path d="M8 20h8v1.6H8z"/></svg><h2>عن الدير</h2><div class="rule"></div></div>
+    <div class="sechead"><svg class="cross" viewBox="0 0 24 24" aria-hidden="true"><path d="M11 2h2v6h6v2h-6v12h-2V10H5V8h6z"/><path d="M8 20h8v1.6H8z"/></svg><h2 data-i18n-ar="عن الدير">عن الدير</h2><div class="rule"></div></div>
     <div class="rows">
-      <a class="row" href="about/holy-family.html"><span class="num">١</span><h3>الدير والعائلة المقدسة</h3><p class="excerpt">استقرت العائلة المقدسة في موضعه ستة أشهر وعشرة أيام، وصارت غرفة البيت الأول نواةً لأول كنيسة في مصر.</p><svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 6l-6 6 6 6"/></svg></a>
-      <a class="row" href="about/location-name.html"><span class="num">٢</span><h3>الموقع وأسباب التسمية</h3><p class="excerpt">عشرون فدانًا بين الصحراء والأرض الزراعية، على مسار رحلة العائلة المقدسة في جبل قسقام.</p><svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 6l-6 6 6 6"/></svg></a>
-      <a class="row" href="about/timeline.html"><span class="num">٣</span><h3>أحداث على مر العصور</h3><p class="excerpt">من إقامة العائلة المقدسة والوعود الثلاثة، إلى الغارات والأوبئة والترميمات، حتى معالم الدير القائمة اليوم.</p><svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 6l-6 6 6 6"/></svg></a>
+      <a class="row" href="about/holy-family.html"><span class="num" data-i18n-ar="١">١</span><h3 data-i18n-ar="الدير والعائلة المقدسة">الدير والعائلة المقدسة</h3><p class="excerpt" data-i18n-ar="استقرت العائلة المقدسة في موضعه ستة أشهر وعشرة أيام، وصارت غرفة البيت الأول نواةً لأول كنيسة في مصر.">استقرت العائلة المقدسة في موضعه ستة أشهر وعشرة أيام، وصارت غرفة البيت الأول نواةً لأول كنيسة في مصر.</p><svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 6l-6 6 6 6"/></svg></a>
+      <a class="row" href="about/location-name.html"><span class="num" data-i18n-ar="٢">٢</span><h3 data-i18n-ar="الموقع وأسباب التسمية">الموقع وأسباب التسمية</h3><p class="excerpt" data-i18n-ar="عشرون فدانًا بين الصحراء والأرض الزراعية، على مسار رحلة العائلة المقدسة في جبل قسقام.">عشرون فدانًا بين الصحراء والأرض الزراعية، على مسار رحلة العائلة المقدسة في جبل قسقام.</p><svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 6l-6 6 6 6"/></svg></a>
+      <a class="row" href="about/timeline.html"><span class="num" data-i18n-ar="٣">٣</span><h3 data-i18n-ar="أحداث على مر العصور">أحداث على مر العصور</h3><p class="excerpt" data-i18n-ar="من إقامة العائلة المقدسة والوعود الثلاثة، إلى الغارات والأوبئة والترميمات، حتى معالم الدير القائمة اليوم.">من إقامة العائلة المقدسة والوعود الثلاثة، إلى الغارات والأوبئة والترميمات، حتى معالم الدير القائمة اليوم.</p><svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 6l-6 6 6 6"/></svg></a>
     </div>
   </section>
 
   <section>
-    <div class="sechead"><svg class="cross" viewBox="0 0 24 24" aria-hidden="true"><path d="M11 2h2v6h6v2h-6v12h-2V10H5V8h6z"/><path d="M8 20h8v1.6H8z"/></svg><h2>المكونات الأثرية</h2><div class="rule"></div></div>
+    <div class="sechead"><svg class="cross" viewBox="0 0 24 24" aria-hidden="true"><path d="M11 2h2v6h6v2h-6v12h-2V10H5V8h6z"/><path d="M8 20h8v1.6H8z"/></svg><h2 data-i18n-ar="المكونات الأثرية">المكونات الأثرية</h2><div class="rule"></div></div>
     <div class="cards">
-      <a class="card" href="antiquities/st-george.html"><div class="ph"><img src="assets/img/antiquities/st-george-outside.webp" alt="كنيسة مارجرجس من الخارج" width="2160" height="1436" loading="lazy" style="object-position:center 6%" srcset="assets/img/antiquities/st-george-outside-600.webp 600w, assets/img/antiquities/st-george-outside-1100.webp 1100w, assets/img/antiquities/st-george-outside.webp 2160w" sizes="(max-width:820px) 100vw, 720px"></div>
-        <div class="body"><h3>كنيسة مار جرجس</h3><p class="excerpt">شُيّدت على أنقاض كنيسة أقدم حملت الاسم نفسه، واكتمل بناؤها بشكلها الحالي بين عامي ١٨٧٨ و١٨٨٠م.</p></div></a>
-      <a class="card" href="antiquities/fortress.html"><div class="ph"><img src="assets/img/antiquities/fortress/fortress-card.webp" alt="الكتلة الخارجية للحصن الأثري من فناء الدير" width="1100" height="620" loading="lazy" style="object-position:center 48%" srcset="assets/img/antiquities/fortress/fortress-card-600.webp 600w, assets/img/antiquities/fortress/fortress-card.webp 1100w" sizes="(max-width:620px) 100vw, (max-width:900px) 45vw, 360px"></div>
-        <div class="body"><h3>الحصن الأثري</h3><div class="bar w90"></div><div class="bar w60"></div></div></a>
-      <a class="card" href="antiquities/main-church.html"><div class="ph"><img src="assets/img/antiquities/old-church-card.webp" alt="كنيسة العذراء الأثرية من الخارج" width="975" height="515" loading="lazy" srcset="assets/img/antiquities/old-church-card-600.webp 600w, assets/img/antiquities/old-church-card.webp 975w" sizes="(max-width:620px) 100vw, 420px"></div>
-        <div class="body"><h3>كنيسة العذراء الأثرية</h3><p class="excerpt">ترجع إلى عهد البابا ثاؤفيلس، وأقدم أجزائها من القرنين الثاني عشر والثالث عشر، والقباب الثلاث فوق الهيكل من القرن السادس عشر.</p></div></a>
+      <a class="card" href="antiquities/st-george.html"><div class="ph"><img src="assets/img/antiquities/st-george-outside.webp" alt="كنيسة مارجرجس من الخارج" data-i18n-alt-ar="كنيسة مارجرجس من الخارج" width="2160" height="1436" loading="lazy" style="object-position:center 6%" srcset="assets/img/antiquities/st-george-outside-600.webp 600w, assets/img/antiquities/st-george-outside-1100.webp 1100w, assets/img/antiquities/st-george-outside.webp 2160w" sizes="(max-width:820px) 100vw, 720px"></div>
+        <div class="body"><h3 data-i18n-ar="كنيسة مار جرجس">كنيسة مار جرجس</h3><p class="excerpt" data-i18n-ar="شُيّدت على أنقاض كنيسة أقدم حملت الاسم نفسه، واكتمل بناؤها بشكلها الحالي بين عامي ١٨٧٨ و١٨٨٠م.">شُيّدت على أنقاض كنيسة أقدم حملت الاسم نفسه، واكتمل بناؤها بشكلها الحالي بين عامي ١٨٧٨ و١٨٨٠م.</p></div></a>
+      <a class="card" href="antiquities/fortress.html"><div class="ph"><img src="assets/img/antiquities/fortress/fortress-card.webp" alt="الكتلة الخارجية للحصن الأثري من فناء الدير" data-i18n-alt-ar="الكتلة الخارجية للحصن الأثري من فناء الدير" width="1100" height="620" loading="lazy" style="object-position:center 48%" srcset="assets/img/antiquities/fortress/fortress-card-600.webp 600w, assets/img/antiquities/fortress/fortress-card.webp 1100w" sizes="(max-width:620px) 100vw, (max-width:900px) 45vw, 360px"></div>
+        <div class="body"><h3 data-i18n-ar="الحصن الأثري">الحصن الأثري</h3><div class="bar w90"></div><div class="bar w60"></div></div></a>
+      <a class="card" href="antiquities/main-church.html"><div class="ph"><img src="assets/img/antiquities/old-church-card.webp" alt="كنيسة العذراء الأثرية من الخارج" data-i18n-alt-ar="كنيسة العذراء الأثرية من الخارج" width="975" height="515" loading="lazy" srcset="assets/img/antiquities/old-church-card-600.webp 600w, assets/img/antiquities/old-church-card.webp 975w" sizes="(max-width:620px) 100vw, 420px"></div>
+        <div class="body"><h3 data-i18n-ar="كنيسة العذراء الأثرية">كنيسة العذراء الأثرية</h3><p class="excerpt" data-i18n-ar="ترجع إلى عهد البابا ثاؤفيلس، وأقدم أجزائها من القرنين الثاني عشر والثالث عشر، والقباب الثلاث فوق الهيكل من القرن السادس عشر.">ترجع إلى عهد البابا ثاؤفيلس، وأقدم أجزائها من القرنين الثاني عشر والثالث عشر، والقباب الثلاث فوق الهيكل من القرن السادس عشر.</p></div></a>
       
       
     </div>
   </section>
 
   <section>
-    <div class="sechead"><svg class="cross" viewBox="0 0 24 24" aria-hidden="true"><path d="M11 2h2v6h6v2h-6v12h-2V10H5V8h6z"/><path d="M8 20h8v1.6H8z"/></svg><h2>مكونات حديثة</h2><div class="rule"></div></div>
+    <div class="sechead"><svg class="cross" viewBox="0 0 24 24" aria-hidden="true"><path d="M11 2h2v6h6v2h-6v12h-2V10H5V8h6z"/><path d="M8 20h8v1.6H8z"/></svg><h2 data-i18n-ar="مكونات حديثة">مكونات حديثة</h2><div class="rule"></div></div>
     <div class="modern">
-      <div class="ph"><img src="assets/img/modern/modern-gate.webp" alt="البوابة الخارجية للدير ببرجيها وشرفاتها المسننة" width="1600" height="1066" loading="lazy" srcset="assets/img/modern/modern-gate-600.webp 600w, assets/img/modern/modern-gate-1100.webp 1100w, assets/img/modern/modern-gate.webp 1600w" sizes="(max-width:820px) 100vw, 720px"></div>
+      <div class="ph"><img src="assets/img/modern/modern-gate.webp" alt="البوابة الخارجية للدير ببرجيها وشرفاتها المسننة" data-i18n-alt-ar="البوابة الخارجية للدير ببرجيها وشرفاتها المسننة" width="1600" height="1066" loading="lazy" srcset="assets/img/modern/modern-gate-600.webp 600w, assets/img/modern/modern-gate-1100.webp 1100w, assets/img/modern/modern-gate.webp 1600w" sizes="(max-width:820px) 100vw, 720px"></div>
       <div class="body">
-        <h3>مكونات حديثة</h3>
-        <p class="excerpt">الدير ليس مبنى واحدًا من عصر واحد: تحت المباني الحديثة نواة أثرية من القرنين الرابع والخامس، وفوقها بوابة حجرية ببرجين وشرفات مسننة، وساحة داخلية أُعيد رصفها بالبلاط الحجري وحدائق على الجانبين، وكنيسة جديدة للسيدة العذراء بُنيت عام ١٩٦٤ لاستقبال الحجاج، ومبانٍ للضيافة والكلية الإكليريكية.</p>
-        <a class="openlink" href="modern.html">اعرف أكتر<svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 6l-6 6 6 6"/></svg></a>
+        <h3 data-i18n-ar="مكونات حديثة">مكونات حديثة</h3>
+        <p class="excerpt" data-i18n-ar="الدير ليس مبنى واحدًا من عصر واحد: تحت المباني الحديثة نواة أثرية من القرنين الرابع والخامس، وفوقها بوابة حجرية ببرجين وشرفات مسننة، وساحة داخلية أُعيد رصفها بالبلاط الحجري وحدائق على الجانبين، وكنيسة جديدة للسيدة العذراء بُنيت عام ١٩٦٤ لاستقبال الحجاج، ومبانٍ للضيافة والكلية الإكليريكية.">الدير ليس مبنى واحدًا من عصر واحد: تحت المباني الحديثة نواة أثرية من القرنين الرابع والخامس، وفوقها بوابة حجرية ببرجين وشرفات مسننة، وساحة داخلية أُعيد رصفها بالبلاط الحجري وحدائق على الجانبين، وكنيسة جديدة للسيدة العذراء بُنيت عام ١٩٦٤ لاستقبال الحجاج، ومبانٍ للضيافة والكلية الإكليريكية.</p>
+        <a class="openlink" href="modern.html"><span data-i18n-ar="اعرف أكتر">اعرف أكتر</span><svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 6l-6 6 6 6"/></svg></a>
       </div>
     </div>
   </section>
 
   <section class="cta">
     <div class="btnrow">
-      <a class="btn" href="game.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5.2 11.2h13.6" stroke="#D9B45E" stroke-width="2.6"/><path d="M12 2.8a3.3 3.3 0 0 1 3.3 3.3c0 1.9-1.5 3.3-3.3 3.3S8.7 8 8.7 6.1A3.3 3.3 0 0 1 12 2.8z"/><path d="M5.2 11.2h13.6"/><path d="M12 9.4V21.2"/></svg>ابدأ اللعبة</a>
-      <a class="btn alt" href="catalogue.html"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7.4" y="6.4" width="12.4" height="9.6" rx="1.6"/><path d="M4.2 9.6v9.2a1.6 1.6 0 0 0 1.6 1.6h11.4"/><circle cx="11.2" cy="10" r="1.3"/><path d="M19.8 13.4l-3.4-3.2-4.6 5.8"/></svg>كتالوج الصور</a>
+      <a class="btn" href="game.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5.2 11.2h13.6" stroke="#D9B45E" stroke-width="2.6"/><path d="M12 2.8a3.3 3.3 0 0 1 3.3 3.3c0 1.9-1.5 3.3-3.3 3.3S8.7 8 8.7 6.1A3.3 3.3 0 0 1 12 2.8z"/><path d="M5.2 11.2h13.6"/><path d="M12 9.4V21.2"/></svg><span data-i18n-ar="ابدأ اللعبة">ابدأ اللعبة</span></a>
+      <a class="btn alt" href="catalogue.html"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7.4" y="6.4" width="12.4" height="9.6" rx="1.6"/><path d="M4.2 9.6v9.2a1.6 1.6 0 0 0 1.6 1.6h11.4"/><circle cx="11.2" cy="10" r="1.3"/><path d="M19.8 13.4l-3.4-3.2-4.6 5.8"/></svg><span data-i18n-ar="كتالوج الصور">كتالوج الصور</span></a>
     </div>
-    <p>كويز الدير بثلاث مستويات صعوبة · كتالوج صور الدير والكنائس</p>
+    <p data-i18n-ar="كويز الدير بثلاث مستويات صعوبة · كتالوج صور الدير والكنائس">كويز الدير بثلاث مستويات صعوبة · كتالوج صور الدير والكنائس</p>
   </section>
 </div>
 </main>
 <footer>
   <div class="wrap">
-    <span class="fname"><img src="assets/img/brand-logo.webp" alt="" width="24" height="24" loading="lazy">دير السيدة العذراء المحرق</span>
-    <span><a href="visit.html">مواعيد الزيارة</a> · <a href="location.html">العنوان</a> · تواصل</span>
+    <span class="fname"><img src="assets/img/brand-logo.webp" alt="" width="24" height="24" loading="lazy"><span data-i18n-ar="دير السيدة العذراء المحرق">دير السيدة العذراء المحرق</span></span>
+    <span><a href="visit.html" data-i18n-ar="مواعيد الزيارة">مواعيد الزيارة</a> · <a href="location.html" data-i18n-ar="العنوان">العنوان</a><span data-i18n-ar=" · تواصل"> · تواصل</span></span>
   </div>
 </footer>
+<script src="data/translations.js?v=20261211i3" defer></script>
+<script src="assets/js/i18n.js?v=20261211i3" defer></script>
 <script src="assets/js/main.js?v=20261211i2" defer></script>
 <script src="assets/js/motion.js?v=20261211i2" defer></script>
 </body>
