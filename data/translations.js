@@ -1,6 +1,7 @@
 window.I18N = {
   "en": {
     "ثلاث لوحات دينية متجاورة": "Three religious panels displayed side by side",
+    "أيقونة تمثل القديس مكاريوس (أبو مقار)، ومعها أيقونات مستوحاة من أحداث الكتاب المقدس": "An icon of Saint Macarius (Abu Magar), with icons inspired by events from the Bible",
     "الأيقونات القبطية تعبير فني وروحي عن الإيمان والتراث الكنسي. تضم كنائس الدير أيقونات قديمة ولوحات مرسومة على جدرانه، إلى جانب أيقونات محفوظة في صناديق عرض.": "Coptic icons are an artistic and spiritual expression of faith and church heritage. The monastery churches hold old icons and painted panels on their walls, alongside icons kept in display cases.",
     "الكنيسة الأثرية": "The Ancient Church",
     "كنيسة مارجرجس": "St. George Church",
@@ -581,6 +582,7 @@ window.I18N = {
   },
   "fr": {
     "ثلاث لوحات دينية متجاورة": "Trois panneaux religieux présentés côte à côte",
+    "أيقونة تمثل القديس مكاريوس (أبو مقار)، ومعها أيقونات مستوحاة من أحداث الكتاب المقدس": "Une icône de saint Macaire (Abou Maqar), avec des icônes inspirées d’événements bibliques",
     "الأيقونات القبطية تعبير فني وروحي عن الإيمان والتراث الكنسي. تضم كنائس الدير أيقونات قديمة ولوحات مرسومة على جدرانه، إلى جانب أيقونات محفوظة في صناديق عرض.": "Les icônes coptes expriment la foi et le patrimoine de l’Église par l’art. Les églises du monastère conservent de vieilles icônes et des panneaux peints sur leurs murs, ainsi que des icônes présentées dans des vitrines.",
     "الكنيسة الأثرية": "L'Église Ancienne",
     "كنيسة مارجرجس": "Église Saint-Georges",
