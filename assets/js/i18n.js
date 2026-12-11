@@ -2,7 +2,7 @@
   var KEY='deir.site.language', READY=false, I=window.I18N||{en:{},fr:{}};
   function lang(){try{var v=localStorage.getItem(KEY);return v==='en'||v==='fr'?v:'ar';}catch(e){return 'ar';}}
   function norm(s){return String(s).replace(/\s+/g,' ').trim();}
-  function text(s,l){l=l||lang();if(l==='ar')return s;var d=I[l]||{};return Object.prototype.hasOwnProperty.call(d,norm(s))?d[norm(s)]:s;}
+  function text(s,l){l=l||lang();if(l==='ar')return s;var d=I[l]||{},k=norm(s),v=Object.prototype.hasOwnProperty.call(d,k)?d[k]:null;return typeof v==='string'&&v.length?v:s;}
   function apply(l){
     if(!READY)return;
     l=(l==='en'||l==='fr')?l:'ar';
