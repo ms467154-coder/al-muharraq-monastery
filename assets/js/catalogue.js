@@ -13,7 +13,7 @@
   chipsEl.innerHTML=cats.map(function(c,i){return '<button type="button" data-cat="'+c.id+'" data-i18n-ar="'+attr(c.label)+'"'+(i===0?' class="on"':'')+'>'+label(c.label)+'</button>';}).join('');
   gal.innerHTML=cats.map(function(c){
     var list=items.filter(function(it){return it.category===c.id;});
-    return '<section class="gallery-section" id="section-'+c.id+'" aria-labelledby="heading-'+c.id+'"><h2 id="heading-'+c.id+'" data-i18n-ar="'+attr(c.label)+'">'+label(c.label)+' <span class="section-count">('+list.length+')</span></h2><div class="gal-grid">'+list.map(function(it){
+    return '<section class="gallery-section" id="section-'+c.id+'" aria-labelledby="heading-'+c.id+'"><h2 id="heading-'+c.id+'"><span data-i18n-ar="'+attr(c.label)+'">'+label(c.label)+'</span> <span class="section-count">('+list.length+')</span></h2><div class="gal-grid">'+list.map(function(it){
       return '<button class="gitem" type="button" data-i="'+items.indexOf(it)+'"><div class="ph"><img src="'+it.src+'"'+(it.srcset?' srcset="'+it.srcset+'"':'')+(it.sizes?' sizes="'+it.sizes+'"':'')+' alt="'+attr(itemText(it,'alt'))+'" data-i18n-alt-ar="'+attr(it.alt)+'" loading="lazy" decoding="async" width="'+it.w+'" height="'+it.h+'"></div><span class="cap" data-i18n-ar="'+attr(it.caption)+'">'+itemText(it,'caption')+'</span></button>';
     }).join('')+'</div></section>';}).join('');
  }
