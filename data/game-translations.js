@@ -1,7 +1,7 @@
 window.GAME_TRANSLATIONS = {
   "static": {
     "١٠٠ نقطة للسؤال": {"en":"100 points per question","fr":"100 points par question"},
-    "ل ع ب ة   ا ل د ي ر": {"en":"THE MONASTERY QUIZ","fr":"QUIZ DU MONASTÈRE"},
+    "ل ع ب ة   ا ل د ي ر": {"en":"THE MONASTERY QUIZ","fr":"QUIZ DU MONASTÈRE"},
     "ا ل ت ق ي ي م ا ل ن ه ا ئ ي": {"en":"FINAL SCORE","fr":"SCORE FINAL"},
     "١٠٠ نقطة للسؤال": {"en":"100 points per question","fr":"100 points par question"},
     "١٠٠ نقطة للسؤال": {"en":"100 points per question","fr":"100 points par question"},
@@ -9,7 +9,7 @@ window.GAME_TRANSLATIONS = {
       "en": "THE MONASTERY QUIZ",
       "fr": "QUIZ DU MONASTÈRE"
     },
-    "ل ع ب ة   ا ل د ي ر": {
+    "ل ع ب ة   ا ل د ي ر": {
       "en": "THE MONASTERY QUIZ",
       "fr": "QUIZ DU MONASTÈRE"
     },
@@ -105,7 +105,7 @@ window.GAME_TRANSLATIONS = {
       "en": "Level",
       "fr": "Niveau"
     },
-    "ا ل ت ق ي ي م   ا ل ن ه ا ئ ي": {
+    "ا ل ت ق ي ي م   ا ل ن ه ا ئ ي": {
       "en": "FINAL SCORE",
       "fr": "SCORE FINAL"
     },
