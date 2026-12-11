@@ -1,5 +1,6 @@
 window.GAME_TRANSLATIONS = {
   "static": {
+    "لعبة كويز الدير: تلات مستويات، ٥ أسئلة في كل مستوى، ١٥ ثانية للسؤال.": {"en":"Monastery quiz: three levels, five questions per level, 15 seconds per question.","fr":"Quiz du monastère : trois niveaux, cinq questions par niveau, 15 secondes par question."},
     "١٠٠ نقطة للسؤال": {"en":"100 points per question","fr":"100 points par question"},
     "ل ع ب ة   ا ل د ي ر": {"en":"THE MONASTERY QUIZ","fr":"QUIZ DU MONASTÈRE"},
     "ا ل ت ق ي ي م ا ل ن ه ا ئ ي": {"en":"FINAL SCORE","fr":"SCORE FINAL"},
