@@ -9,7 +9,7 @@ window.GAME_TRANSLATIONS = {
       "en": "THE MONASTERY QUIZ",
       "fr": "QUIZ DU MONASTÈRE"
     },
-    "ل ع ب ة   ا ل د ي ر": {
+    "ل ع ب ة ا ل د ي ر": {
       "en": "THE MONASTERY QUIZ",
       "fr": "QUIZ DU MONASTÈRE"
     },
