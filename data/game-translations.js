@@ -10,9 +10,9 @@ window.GAME_TRANSLATIONS = {
       "en": "THE MONASTERY QUIZ",
       "fr": "QUIZ DU MONASTÈRE"
     },
-    "ل ع ب ة   ا ل د ي ر": {
-      "en": "THE MONASTERY QUIZ",
-      "fr": "QUIZ DU MONASTÈRE"
+    "لعبة الدير": {
+      "en": "The Monastery Game",
+      "fr": "Le Jeu du Monastère"
     },
     "قد إيه تعرف الدير؟": {
       "en": "How well do you know the monastery?",

@@ -5,8 +5,8 @@
   var GT=window.GAME_TRANSLATIONS||{static:{},questions:{}};
   function L(){return window.SiteI18n?window.SiteI18n.get():'ar';}
   function T(ar){return L()==='ar'?ar:((GT.static||{})[ar]&&GT.static[ar][L()]||ar);}
-  function Q(q){var d=GT.questions&&GT.questions[q.id]&&GT.questions[q.id][L()];if(!d||L()==='ar')return q;var c={};Object.keys(q).forEach(function(k){c[k]=q[k];});c.q=d.q;c.note=d.note;if(d.options)c.options=d.options;return c;}
-  function listenLang(){window.addEventListener('site-language-change',function(){if(bank){buildLevels();buildLadder();if($('s-q').classList.contains('on')){if(locked)refreshLocked();else{var remain=left;renderQ();left=remain;paintTimer();}}if($('s-res').classList.contains('on'))finishView();if($('s-final').classList.contains('on'))showFinal();$('coinNum').textContent=L()==='ar'?ar(points):points;}});}
+  function Q(q){var d=GT.questions&&GT.questions[q.id]&&GT.questions[q.id][L()];if(!d||L()==='ar')return q;var c={};Object.keys(q).forEach(function(k){c[k]=q[k];});c.q=formatNumber(d.q);c.note=typeof d.note==='string'?formatNumber(d.note):d.note;if(d.options)c.options=d.options.map(formatNumber);return c;}
+  function listenLang(){window.addEventListener('site-language-change',function(){localizeVisibleNumbers();$('scoreMax').textContent=formatNumber(PER);$('finPointsLabel').textContent=formatNumber(L()==='ar'?'من '+(PER*PV)+' نقطة':(PER*PV)+' points');if(bank){buildLevels();buildLadder();if($('s-q').classList.contains('on')){if(locked)refreshLocked();else{var remain=left;renderQ();left=remain;paintTimer();}}if($('s-res').classList.contains('on'))finishView();if($('s-final').classList.contains('on'))showFinal();$('coinNum').textContent=formatNumber(points);}});}
   var TIERS=[[5,'خبير الدير'],[4,'زائر متمكن'],[3,'زائر مهتم'],[0,'لسه في حاجات كتير تعرفها']];
   var FIN=[[15,'خبير الدير','إنت عارف الدير حتة حتة.'],
            [13,'زائر متمكن','معرفتك بالدير قوية، ناقصك تفاصيل صغيرة.'],
@@ -23,9 +23,27 @@
   var $=function(id){return document.getElementById(id);};
   function load(){ try{ return JSON.parse(localStorage.getItem(KEY))||{best:{},unlocked:['easy']}; }catch(e){ return {best:{},unlocked:['easy']}; } }
   function save(){ try{ localStorage.setItem(KEY, JSON.stringify(store)); }catch(e){} }
-  function ar(n){ return String(n).replace(/\d/g,function(d){return '٠١٢٣٤٥٦٧٨٩'[d];}); }
+  function formatNumber(value){
+    var latin='0123456789', arabic='٠١٢٣٤٥٦٧٨٩';
+    return String(value).replace(/[0-9٠-٩]/g,function(d){
+      var n=d>='٠'&&d<='٩'?d.charCodeAt(0)-'٠'.charCodeAt(0):d.charCodeAt(0)-48;
+      return L()==='ar'?arabic[n]:latin[n];
+    });
+  }
+  function localizeVisibleNumbers(){
+    var walker=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT),node;
+    while((node=walker.nextNode())){
+      if(node.parentElement&&/^(SCRIPT|STYLE)$/.test(node.parentElement.tagName))continue;
+      if(/[0-9٠-٩]/.test(node.nodeValue))node.nodeValue=formatNumber(node.nodeValue);
+    }
+  }
+  function questionCount(current,total){
+    if(L()==='ar')return 'سؤال '+formatNumber(current)+' من '+formatNumber(total);
+    var template=L()==='fr'?'Question {current} sur {total}':'Question {current} of {total}';
+    return template.replace('{current}',formatNumber(current)).replace('{total}',formatNumber(total));
+  }
   function paintCoins(v){
-    $('coinNum').textContent=L()==='ar'?ar(v):v;
+    $('coinNum').textContent=formatNumber(v);
     $('coinhud').classList.add('bump');
     setTimeout(function(){ $('coinhud').classList.remove('bump'); },200);
   }
@@ -35,7 +53,7 @@
     coinAnim=setInterval(function(){
       from+=Math.max(1,Math.round(n/6));
       if(from>=points){ from=points; clearInterval(coinAnim); }
-      $('coinNum').textContent=L()==='ar'?ar(from):from;
+      $('coinNum').textContent=formatNumber(from);
     },45);
     $('coinhud').classList.add('bump');
     setTimeout(function(){ $('coinhud').classList.remove('bump'); },220);
@@ -45,7 +63,7 @@
     var a=fromEl.getBoundingClientRect(), b=hud.getBoundingClientRect();
     var el=document.createElement('div');
     el.className='flycoin';
-    el.textContent='+'+ar(PV);
+    el.textContent='+'+formatNumber(PV);
     el.style.left=(a.left+a.width/2-14)+'px';
     el.style.top=(a.top+8)+'px';
     document.body.appendChild(el);
@@ -54,7 +72,7 @@
   function levelIntro(name,sub,after){
     var ov=$('lvloverlay');
     $('lvoName').textContent=T(name);
-    $('lvoSub').textContent=L()==='ar'?sub:T('٥ أسئلة · ١٥ ثانية للسؤال')+' · '+T('١٠٠ نقطة للسؤال');
+    $('lvoSub').textContent=L()==='ar'?formatNumber(sub):T('٥ أسئلة · ١٥ ثانية للسؤال')+' · '+T('١٠٠ نقطة للسؤال');
     var box=$('lvoCoins'); box.innerHTML='';
     for(var k=0;k<14;k++){
       var c=document.createElement('i');
@@ -79,7 +97,7 @@
       q.options.forEach(function(opt,idx){
         var b=document.createElement('button');
         b.className='ans opt'; b.type='button'; b.dataset.v=idx;
-        b.innerHTML='<span class="ol">'+ar(idx+1)+'</span><span class="ot">'+opt+'</span>';
+        b.innerHTML='<span class="ol">'+formatNumber(idx+1)+'</span><span class="ot">'+formatNumber(opt)+'</span>';
         box.appendChild(b);
       });
     } else {
@@ -108,7 +126,7 @@
       var on = store.unlocked.indexOf(l)>-1;
       var best = store.best[l];
       return '<button class="lv'+(l===level?' on':'')+'" data-l="'+l+'"'+(on?'':' disabled')+'>'+
-             T(NAMES[l])+(best!=null?' · '+(L()==='ar'?ar(best):best)+(L()==='ar'?'/٥':'/5'):'')+(on?'':' <svg viewBox="0 0 24 24" width="12" height="12" aria-hidden="true" style="vertical-align:-1px;fill:none;stroke:#CFDCF5;stroke-width:2"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>')+'</button>';
+             formatNumber(T(NAMES[l])+(best!=null?' · '+best+'/'+PER:''))+(on?'':' <svg viewBox="0 0 24 24" width="12" height="12" aria-hidden="true" style="vertical-align:-1px;fill:none;stroke:#CFDCF5;stroke-width:2"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>')+'</button>';
     }).join('');
     $('levels').onclick=function(e){
       var b=e.target.closest('.lv'); if(!b||b.disabled) return;
@@ -118,7 +136,7 @@
   function buildLadder(){
     var rows='';
     for(var n=PER;n>=1;n--){
-      rows+='<div class="'+(n===PER?'cp':'')+'"><span>'+(L()==='ar'?ar(n):n)+'</span><span>'+(L()==='ar'?ar(n*100):n*100)+'</span></div>';
+      rows+='<div class="'+(n===PER?'cp':'')+'"><span>'+formatNumber(n)+'</span><span>'+formatNumber(n*100)+'</span></div>';
     }
     $('ladder').innerHTML=rows;
   }
@@ -131,23 +149,23 @@
 
   function resetRun(){
     points=0; runLevels={};
-    $('coinNum').textContent=L()==='ar'?ar(0):'0';
+    $('coinNum').textContent=formatNumber(0);
   }
 
   function startGame(){
     if(!bank) return;
     qs=pick(); i=0; score=0;
-    $('coinNum').textContent=L()==='ar'?ar(points):points;
+    $('coinNum').textContent=formatNumber(points);
     show('s-q'); renderQ();
   }
 
   function renderQ(){
     locked=false; timedOut=false;lastAnswerOK=false;lastChosen=null;
     var q=Q(qs[i]);
-    $('qcount').textContent=L()==='ar'?'سؤال '+ar(i+1)+' من '+ar(PER):T('سؤال ١ من ٥').replace('1',String(i+1)).replace('5',String(PER));
+    $('qcount').textContent=formatNumber(questionCount(i+1,PER));
     $('qlvl').textContent=T(NAMES[level]);
     $('progress').style.width=Math.round((i)/PER*100)+'%';
-    $('qtext').textContent=q.q;
+    $('qtext').textContent=formatNumber(q.q);
     $('qnote').textContent='';
     $('next').hidden=true;
     renderAnswers(q);
@@ -167,10 +185,10 @@
     var pct=Math.max(0,left/TIME*100), t=$('timer');
     t.style.background='conic-gradient(from 0deg,#FFE9A8 0 '+pct+'%,rgba(255,255,255,.07) '+pct+'% 100%)';
     t.classList.toggle('low', left<=5);
-    $('tnum').textContent=L()==='ar'?'٠:'+ar(Math.max(0,left)).padStart(2,'٠'):'0:'+String(Math.max(0,left)).padStart(2,'0');
+    $('tnum').textContent=(L()==='ar'?'٠:':'0:')+formatNumber(Math.max(0,left)).padStart(2,L()==='ar'?'٠':'0');
   }
 
-  function refreshLocked(){var q=Q(qs[i]);renderAnswers(q);setAnswersDisabled(true);[].forEach.call($('answers').children,function(b){var v=Number(b.dataset.v);if(v===correctV(q))b.classList.add('right');if(lastChosen!==null&&v===lastChosen&&!lastAnswerOK)b.classList.add('wrong');});$('qtext').textContent=q.q;$('qnote').textContent=timedOut?answerPrefix(true)+answerLabel(q)+'. '+q.note:(lastAnswerOK?T('صح.')+' ':answerPrefix(false)+answerLabel(q)+'. ')+q.note;$('next').hidden=false;$('next').textContent=T((i===PER-1)?'شوف نتيجتك':'السؤال اللي بعده');}
+  function refreshLocked(){var q=Q(qs[i]);renderAnswers(q);setAnswersDisabled(true);[].forEach.call($('answers').children,function(b){var v=Number(b.dataset.v);if(v===correctV(q))b.classList.add('right');if(lastChosen!==null&&v===lastChosen&&!lastAnswerOK)b.classList.add('wrong');});$('qtext').textContent=formatNumber(q.q);$('qnote').textContent=formatNumber(timedOut?answerPrefix(true)+answerLabel(q)+'. '+q.note:(lastAnswerOK?T('صح.')+' ':answerPrefix(false)+answerLabel(q)+'. ')+q.note);$('next').hidden=false;$('next').textContent=T((i===PER-1)?'شوف نتيجتك':'السؤال اللي بعده');}
   function answer(v,e_btn){
     if(locked) return;
     locked=true; timedOut=false; clearInterval(tick);
@@ -178,7 +196,7 @@
     lastChosen=Number(v);lastAnswerOK=ok; if(ok){ score++; addCoins(PV); flyCoin(e_btn||null); }
     setAnswersDisabled(true);
     markAnswer(Number(v),ok);
-    $('qnote').textContent = (ok?T('صح.')+' ':answerPrefix(false)+answerLabel(Q(q))+'. ')+(Q(q).note||'');
+    $('qnote').textContent = formatNumber((ok?T('صح.')+' ':answerPrefix(false)+answerLabel(Q(q))+'. ')+(Q(q).note||''));
     $('next').hidden=false;
     $('next').textContent = T((i===PER-1)?'شوف نتيجتك':'السؤال اللي بعده');
   }
@@ -190,7 +208,7 @@
     [].forEach.call($('answers').children,function(b){
       if(Number(b.dataset.v)===correctV(q)) b.classList.add('right');
     });
-    $('qnote').textContent=answerPrefix(true)+answerLabel(Q(q))+'. '+(Q(q).note||'');
+    $('qnote').textContent=formatNumber(answerPrefix(true)+answerLabel(Q(q))+'. '+(Q(q).note||''));
     $('next').hidden=false;
     $('next').textContent=T((i===PER-1)?'شوف نتيجتك':'السؤال اللي بعده');
   }
@@ -209,15 +227,15 @@
     save();
     runLevels[level]=score;
     if(idx===ORDER.length-1) return showFinal();
-    $('scoreNum').textContent=L()==='ar'?ar(score):score;
+    $('scoreNum').textContent=formatNumber(score);
     $('stars').textContent = score>=4?'★★★':(score>=3?'★★☆':'★☆☆');
     $('verdict').textContent=T('تقييمك:')+' '+T(TIERS.filter(function(t){return score>=t[0];})[0][1]);
     var total=points, shown=0, tot=$('coinTotal'), tAnim=setInterval(function(){
       shown+=Math.max(10,Math.round(total/14));
       if(shown>=total){ shown=total; clearInterval(tAnim); }
-      tot.textContent=L()==='ar'?ar(shown):shown;
+      tot.textContent=formatNumber(shown);
     },55);
-    if(total===0) tot.textContent=ar(0);
+    if(total===0) tot.textContent=formatNumber(0);
     var harder=$('harder'), nx=ORDER[idx+1];
     if(nx && store.unlocked.indexOf(nx)>-1){ harder.hidden=false; harder.textContent=T('المستوى')+' '+T(NAMES[nx]); harder.dataset.l=nx; }
     else harder.hidden=true;
@@ -225,7 +243,7 @@
   }
 
   function finishView(){
-    $('scoreNum').textContent=L()==='ar'?ar(score):score; $('coinTotal').textContent=L()==='ar'?ar(points):points;
+    $('scoreNum').textContent=formatNumber(score); $('coinTotal').textContent=formatNumber(points);
     $('verdict').textContent=T('تقييمك:')+' '+T(TIERS.filter(function(t){return score>=t[0];})[0][1]);
     var nx=ORDER[ORDER.indexOf(level)+1],harder=$('harder');if(nx&&store.unlocked.indexOf(nx)>-1){harder.textContent=T('المستوى')+' '+T(NAMES[nx]);}
   }
@@ -236,18 +254,17 @@
     var total=points;
     finalRight=right; $('finRank').textContent=T(tier[1]);
     $('finStars').textContent = right>=13?'★★★':(right>=9?'★★☆':'★☆☆');
-    $('finSub').textContent = T(tier[2])+' '+T('جاوبت')+' '+(L()==='ar'?ar(right):right)+' '+T('من')+' '+(L()==='ar'?ar(MAX):MAX)+' '+T('صح.') ;
+    $('finSub').textContent = formatNumber(T(tier[2])+' '+T('جاوبت')+' '+right+' '+T('من')+' '+MAX+' '+T('صح.'));
     $('finBreak').innerHTML = ORDER.map(function(l){
       var sc=runLevels[l];
-      return '<i>'+T(NAMES[l])+': '+(sc==null?'—':(L()==='ar'?ar(sc):sc)+(L()==='ar'?'/٥':'/5'))+'</i>';
+      return '<i>'+formatNumber(T(NAMES[l])+': '+(sc==null?'—':sc+'/'+PER))+'</i>';
     }).join('');
     var shown=0, el=$('finTotal'), a=setInterval(function(){
       shown+=Math.max(15,Math.round(total/16));
       if(shown>=total){ shown=total; clearInterval(a); }
-      el.textContent=L()==='ar'?ar(shown):shown;
+      el.textContent=formatNumber(shown);
     },55);
-    if(total===0) el.textContent=ar(0);
-    if(L()!=='ar') el.textContent=total;
+    if(total===0) el.textContent=formatNumber(0);
     show('s-final');
   }
 
@@ -277,5 +294,8 @@
 
   bank = window.QUESTIONS;
   if(!bank){ $('qtext').textContent=T('تعذّر تحميل الأسئلة.'); return; }
+  $('scoreMax').textContent=formatNumber(PER);
+  $('finPointsLabel').textContent=formatNumber(L()==='ar'?'من '+(PER*PV)+' نقطة':(PER*PV)+' points');
+  localizeVisibleNumbers();
   buildLevels(); buildLadder(); listenLang();
 })();
