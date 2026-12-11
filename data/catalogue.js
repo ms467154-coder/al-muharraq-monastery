@@ -20,7 +20,6 @@ window.CATALOGUE = [
   {
     "id": "p001",
     "src": "assets/img/catalogue/photos/photo-001.webp",
-    "caption": "واجهة مبنى الكنيسة",
     "alt": "واجهة مبنى الكنيسة",
     "category": "ancient",
     "w": 863,
@@ -31,7 +30,6 @@ window.CATALOGUE = [
   {
     "id": "p002",
     "src": "assets/img/catalogue/photos/photo-002.webp",
-    "caption": "مدخل الكنيسة",
     "alt": "مدخل الكنيسة",
     "category": "ancient",
     "w": 1170,
@@ -42,7 +40,6 @@ window.CATALOGUE = [
   {
     "id": "p003",
     "src": "assets/img/catalogue/photos/photo-003.webp",
-    "caption": "قوس حجري عند المدخل",
     "alt": "قوس حجري عند المدخل",
     "category": "ancient",
     "w": 1168,
@@ -53,7 +50,6 @@ window.CATALOGUE = [
   {
     "id": "p004",
     "src": "assets/img/catalogue/photos/photo-004.webp",
-    "caption": "مقتنيات داخل صندوق عرض",
     "alt": "مقتنيات داخل صندوق عرض",
     "category": "ancient",
     "w": 1168,
@@ -64,7 +60,6 @@ window.CATALOGUE = [
   {
     "id": "p005",
     "src": "assets/img/catalogue/photos/photo-005.webp",
-    "caption": "أيقونة معروضة داخل صندوق",
     "alt": "أيقونة معروضة داخل صندوق",
     "category": "ancient",
     "w": 1168,
@@ -75,7 +70,6 @@ window.CATALOGUE = [
   {
     "id": "p006",
     "src": "assets/img/catalogue/photos/photo-006.webp",
-    "caption": "لوحات وأيقونات داخل صندوق عرض",
     "alt": "لوحات وأيقونات داخل صندوق عرض",
     "category": "ancient",
     "w": 1169,
@@ -86,7 +80,6 @@ window.CATALOGUE = [
   {
     "id": "p007",
     "src": "assets/img/catalogue/photos/photo-007.webp",
-    "caption": "أيقونة وقطع أثرية معروضة",
     "alt": "أيقونة وقطع أثرية معروضة",
     "category": "ancient",
     "w": 1168,
@@ -97,7 +90,6 @@ window.CATALOGUE = [
   {
     "id": "p008",
     "src": "assets/img/catalogue/photos/photo-008.webp",
-    "caption": "لوحات دينية داخل صندوق عرض",
     "alt": "لوحات دينية داخل صندوق عرض",
     "category": "ancient",
     "w": 1168,
@@ -108,7 +100,6 @@ window.CATALOGUE = [
   {
     "id": "p009",
     "src": "assets/img/catalogue/photos/photo-009.webp",
-    "caption": "أيقونة وكتابات تعريفية",
     "alt": "أيقونة وكتابات تعريفية",
     "category": "ancient",
     "w": 1168,
@@ -119,7 +110,6 @@ window.CATALOGUE = [
   {
     "id": "p010",
     "src": "assets/img/catalogue/photos/photo-010.webp",
-    "caption": "لوحة دينية داخل صندوق عرض",
     "alt": "لوحة دينية داخل صندوق عرض",
     "category": "ancient",
     "w": 1168,
@@ -130,7 +120,6 @@ window.CATALOGUE = [
   {
     "id": "p011",
     "src": "assets/img/catalogue/photos/photo-011.webp",
-    "caption": "أيقونة معروضة خلف الزجاج",
     "alt": "أيقونة معروضة خلف الزجاج",
     "category": "ancient",
     "w": 1164,
@@ -141,7 +130,6 @@ window.CATALOGUE = [
   {
     "id": "p012",
     "src": "assets/img/catalogue/photos/photo-012.webp",
-    "caption": "مقاعد وسجاد داخل الكنيسة",
     "alt": "مقاعد وسجاد داخل الكنيسة",
     "category": "ancient",
     "w": 1167,
@@ -152,7 +140,6 @@ window.CATALOGUE = [
   {
     "id": "p013",
     "src": "assets/img/catalogue/photos/photo-013.webp",
-    "caption": "مقاعد خشبية داخل الكنيسة",
     "alt": "مقاعد خشبية داخل الكنيسة",
     "category": "ancient",
     "w": 1169,
@@ -163,7 +150,6 @@ window.CATALOGUE = [
   {
     "id": "p014",
     "src": "assets/img/catalogue/photos/photo-014.webp",
-    "caption": "مقاعد وسجاد في صحن الكنيسة",
     "alt": "مقاعد وسجاد في صحن الكنيسة",
     "category": "ancient",
     "w": 1169,
@@ -174,7 +160,6 @@ window.CATALOGUE = [
   {
     "id": "p015",
     "src": "assets/img/catalogue/photos/photo-015.webp",
-    "caption": "حاجز خشبي مزخرف",
     "alt": "حاجز خشبي مزخرف",
     "category": "ancient",
     "w": 1168,
@@ -185,7 +170,6 @@ window.CATALOGUE = [
   {
     "id": "p016",
     "src": "assets/img/catalogue/photos/photo-016.webp",
-    "caption": "مذبح داخل حنية مقوسة",
     "alt": "مذبح داخل حنية مقوسة",
     "category": "ancient",
     "w": 1167,
@@ -196,7 +180,6 @@ window.CATALOGUE = [
   {
     "id": "p017",
     "src": "assets/img/catalogue/photos/photo-017.webp",
-    "caption": "حجر منقوش داخل الكنيسة",
     "alt": "حجر منقوش داخل الكنيسة",
     "category": "ancient",
     "w": 952,
@@ -207,7 +190,6 @@ window.CATALOGUE = [
   {
     "id": "p018",
     "src": "assets/img/catalogue/photos/photo-018.webp",
-    "caption": "مزار مغطى بقماش أحمر",
     "alt": "مزار مغطى بقماش أحمر",
     "category": "ancient",
     "w": 853,
@@ -218,7 +200,6 @@ window.CATALOGUE = [
   {
     "id": "p019",
     "src": "assets/img/catalogue/photos/photo-019.webp",
-    "caption": "ممر مقوس داخل الكنيسة",
     "alt": "ممر مقوس داخل الكنيسة",
     "category": "ancient",
     "w": 1169,
@@ -229,7 +210,6 @@ window.CATALOGUE = [
   {
     "id": "p021",
     "src": "assets/img/catalogue/photos/photo-021.webp",
-    "caption": "مقاعد وأعمدة حجرية",
     "alt": "مقاعد وأعمدة حجرية",
     "category": "ancient",
     "w": 1168,
@@ -240,7 +220,6 @@ window.CATALOGUE = [
   {
     "id": "p022",
     "src": "assets/img/catalogue/photos/photo-022.webp",
-    "caption": "أيقونة مؤطرة على الحائط",
     "alt": "أيقونة مؤطرة على الحائط",
     "category": "ancient",
     "w": 1168,
@@ -251,7 +230,6 @@ window.CATALOGUE = [
   {
     "id": "p023",
     "src": "assets/img/catalogue/photos/photo-023.webp",
-    "caption": "أيقونة على حاجز خشبي مزخرف",
     "alt": "أيقونة على حاجز خشبي مزخرف",
     "category": "ancient",
     "w": 1170,
@@ -262,7 +240,6 @@ window.CATALOGUE = [
   {
     "id": "p024",
     "src": "assets/img/catalogue/photos/photo-024.webp",
-    "caption": "أيقونة مؤطرة",
     "alt": "أيقونة مؤطرة",
     "category": "ancient",
     "w": 1170,
@@ -273,7 +250,6 @@ window.CATALOGUE = [
   {
     "id": "p044",
     "src": "assets/img/catalogue/photos/photo-044.webp",
-    "caption": "مدخل حجري مزخرف",
     "alt": "مدخل حجري مزخرف",
     "category": "ancient",
     "w": 1280,
@@ -284,7 +260,6 @@ window.CATALOGUE = [
   {
     "id": "p029",
     "src": "assets/img/catalogue/photos/photo-029.webp",
-    "caption": "مدخل الكنيسة الأثرية واللوحة التعريفية",
     "alt": "مدخل الكنيسة الأثرية واللوحة التعريفية",
     "category": "ancient",
     "w": 1170,
@@ -295,7 +270,6 @@ window.CATALOGUE = [
   {
     "id": "p045",
     "src": "assets/img/catalogue/photos/photo-045.webp",
-    "caption": "مدخل الكنيسة الأثرية",
     "alt": "مدخل الكنيسة الأثرية",
     "category": "ancient",
     "w": 1170,
@@ -306,7 +280,6 @@ window.CATALOGUE = [
   {
     "id": "p025",
     "src": "assets/img/catalogue/photos/photo-025.webp",
-    "caption": "برج الكنيسة وواجهتها",
     "alt": "برج الكنيسة وواجهتها",
     "category": "st-george",
     "w": 960,
@@ -317,7 +290,6 @@ window.CATALOGUE = [
   {
     "id": "p026",
     "src": "assets/img/catalogue/photos/photo-026.webp",
-    "caption": "الهيكل والأيقونات داخل الكنيسة",
     "alt": "الهيكل والأيقونات داخل الكنيسة",
     "category": "st-george",
     "w": 1280,
@@ -328,7 +300,6 @@ window.CATALOGUE = [
   {
     "id": "p027",
     "src": "assets/img/catalogue/photos/photo-027.webp",
-    "caption": "أيقونة داخل حنية مضاءة",
     "alt": "أيقونة داخل حنية مضاءة",
     "category": "st-george",
     "w": 576,
@@ -339,7 +310,6 @@ window.CATALOGUE = [
   {
     "id": "p028",
     "src": "assets/img/catalogue/photos/photo-028.webp",
-    "caption": "لوحة تعريفية عند المدخل",
     "alt": "لوحة تعريفية عند المدخل",
     "category": "st-george",
     "w": 1170,
@@ -350,7 +320,6 @@ window.CATALOGUE = [
   {
     "id": "p030",
     "src": "assets/img/catalogue/photos/photo-030.webp",
-    "caption": "أيقونة داخل حنية مزخرفة",
     "alt": "أيقونة داخل حنية مزخرفة",
     "category": "st-george",
     "w": 1170,
@@ -361,7 +330,6 @@ window.CATALOGUE = [
   {
     "id": "p031",
     "src": "assets/img/catalogue/photos/photo-031.webp",
-    "caption": "الهيكل والمقاعد داخل الكنيسة",
     "alt": "الهيكل والمقاعد داخل الكنيسة",
     "category": "st-george",
     "w": 1170,
@@ -372,7 +340,6 @@ window.CATALOGUE = [
   {
     "id": "p032",
     "src": "assets/img/catalogue/photos/photo-032.webp",
-    "caption": "أيقونة داخل إطار خشبي",
     "alt": "أيقونة داخل إطار خشبي",
     "category": "st-george",
     "w": 1170,
@@ -383,7 +350,6 @@ window.CATALOGUE = [
   {
     "id": "p033",
     "src": "assets/img/catalogue/photos/photo-033.webp",
-    "caption": "مدخل جانبي وستارة حمراء",
     "alt": "مدخل جانبي وستارة حمراء",
     "category": "st-george",
     "w": 1168,
@@ -394,7 +360,6 @@ window.CATALOGUE = [
   {
     "id": "p034",
     "src": "assets/img/catalogue/photos/photo-034.webp",
-    "caption": "أيقونات وحواجز داخلية",
     "alt": "أيقونات وحواجز داخلية",
     "category": "st-george",
     "w": 1169,
@@ -405,7 +370,6 @@ window.CATALOGUE = [
   {
     "id": "p035",
     "src": "assets/img/catalogue/photos/photo-035.webp",
-    "caption": "الهيكل من داخل الكنيسة",
     "alt": "الهيكل من داخل الكنيسة",
     "category": "st-george",
     "w": 1168,
@@ -416,7 +380,6 @@ window.CATALOGUE = [
   {
     "id": "p036",
     "src": "assets/img/catalogue/photos/photo-036.webp",
-    "caption": "أيقونات ومدخل جانبي",
     "alt": "أيقونات ومدخل جانبي",
     "category": "st-george",
     "w": 1168,
@@ -427,7 +390,6 @@ window.CATALOGUE = [
   {
     "id": "p037",
     "src": "assets/img/catalogue/photos/photo-037.webp",
-    "caption": "مزار مغطى بقماش أحمر",
     "alt": "مزار مغطى بقماش أحمر",
     "category": "st-george",
     "w": 1170,
@@ -438,7 +400,6 @@ window.CATALOGUE = [
   {
     "id": "p038",
     "src": "assets/img/catalogue/photos/photo-038.webp",
-    "caption": "جدارية داخل الكنيسة",
     "alt": "جدارية داخل الكنيسة",
     "category": "st-george",
     "w": 1170,
@@ -449,7 +410,6 @@ window.CATALOGUE = [
   {
     "id": "p039",
     "src": "assets/img/catalogue/photos/photo-039.webp",
-    "caption": "مزار أمام جدارية",
     "alt": "مزار أمام جدارية",
     "category": "st-george",
     "w": 1170,
@@ -460,7 +420,6 @@ window.CATALOGUE = [
   {
     "id": "p040",
     "src": "assets/img/catalogue/photos/photo-040.webp",
-    "caption": "مذبح أمام جدارية",
     "alt": "مذبح أمام جدارية",
     "category": "st-george",
     "w": 1170,
@@ -471,7 +430,6 @@ window.CATALOGUE = [
   {
     "id": "p041",
     "src": "assets/img/catalogue/photos/photo-041.webp",
-    "caption": "مذبح وكتب صلاة",
     "alt": "مذبح وكتب صلاة",
     "category": "st-george",
     "w": 1169,
@@ -482,7 +440,6 @@ window.CATALOGUE = [
   {
     "id": "p042",
     "src": "assets/img/catalogue/photos/photo-042.webp",
-    "caption": "حاجز خشبي وأيقونات",
     "alt": "حاجز خشبي وأيقونات",
     "category": "st-george",
     "w": 1170,
@@ -493,7 +450,6 @@ window.CATALOGUE = [
   {
     "id": "p043",
     "src": "assets/img/catalogue/photos/photo-043.webp",
-    "caption": "أعمدة ومقاعد داخل الكنيسة",
     "alt": "أعمدة ومقاعد داخل الكنيسة",
     "category": "st-george",
     "w": 1170,
@@ -504,7 +460,6 @@ window.CATALOGUE = [
   {
     "id": "p046",
     "src": "assets/img/catalogue/photos/photo-046.webp",
-    "caption": "برج وقباب الكنيسة",
     "alt": "برج وقباب الكنيسة",
     "category": "st-george",
     "w": 1280,
@@ -515,7 +470,6 @@ window.CATALOGUE = [
   {
     "id": "p047",
     "src": "assets/img/catalogue/photos/photo-047.webp",
-    "caption": "لوحة تعريفية عند المدخل",
     "alt": "لوحة تعريفية عند المدخل",
     "category": "st-george",
     "w": 1170,
@@ -526,7 +480,6 @@ window.CATALOGUE = [
   {
     "id": "p048",
     "src": "assets/img/catalogue/photos/photo-048.webp",
-    "caption": "لوحة تعريفية عند المدخل",
     "alt": "لوحة تعريفية عند المدخل",
     "category": "fortress",
     "w": 1169,
@@ -537,7 +490,6 @@ window.CATALOGUE = [
   {
     "id": "p049",
     "src": "assets/img/catalogue/photos/photo-049.webp",
-    "caption": "برج الحصن من الساحة",
     "alt": "برج الحصن من الساحة",
     "category": "fortress",
     "w": 853,
@@ -548,7 +500,6 @@ window.CATALOGUE = [
   {
     "id": "p050",
     "src": "assets/img/catalogue/photos/photo-050.webp",
-    "caption": "ممر مرتفع إلى الحصن",
     "alt": "ممر مرتفع إلى الحصن",
     "category": "fortress",
     "w": 853,
@@ -559,7 +510,6 @@ window.CATALOGUE = [
   {
     "id": "p051",
     "src": "assets/img/catalogue/photos/photo-051.webp",
-    "caption": "برج الحصن من الخارج",
     "alt": "برج الحصن من الخارج",
     "category": "fortress",
     "w": 495,
@@ -570,7 +520,6 @@ window.CATALOGUE = [
   {
     "id": "p052",
     "src": "assets/img/catalogue/photos/photo-052.webp",
-    "caption": "تفصيل حجري في الجدار",
     "alt": "تفصيل حجري في الجدار",
     "category": "fortress",
     "w": 853,
@@ -581,7 +530,6 @@ window.CATALOGUE = [
   {
     "id": "p053",
     "src": "assets/img/catalogue/photos/photo-053.webp",
-    "caption": "الحصن والكنيسة من بعيد",
     "alt": "الحصن والكنيسة من بعيد",
     "category": "fortress",
     "w": 1280,
@@ -592,7 +540,6 @@ window.CATALOGUE = [
   {
     "id": "p054",
     "src": "assets/img/catalogue/photos/photo-054.webp",
-    "caption": "مدخل الحصن والجسر",
     "alt": "مدخل الحصن والجسر",
     "category": "fortress",
     "w": 1169,
@@ -603,7 +550,6 @@ window.CATALOGUE = [
   {
     "id": "p062",
     "src": "assets/img/catalogue/photos/photo-062.webp",
-    "caption": "درج حجري داخل الحصن",
     "alt": "درج حجري داخل الحصن",
     "category": "fortress",
     "w": 1169,
@@ -614,7 +560,6 @@ window.CATALOGUE = [
   {
     "id": "p063",
     "src": "assets/img/catalogue/photos/photo-063.webp",
-    "caption": "ممر وأثاث داخل الحصن",
     "alt": "ممر وأثاث داخل الحصن",
     "category": "fortress",
     "w": 1169,
@@ -625,7 +570,6 @@ window.CATALOGUE = [
   {
     "id": "p064",
     "src": "assets/img/catalogue/photos/photo-064.webp",
-    "caption": "أيقونة فوق قوس حجري",
     "alt": "أيقونة فوق قوس حجري",
     "category": "fortress",
     "w": 1169,
@@ -636,7 +580,6 @@ window.CATALOGUE = [
   {
     "id": "p065",
     "src": "assets/img/catalogue/photos/photo-065.webp",
-    "caption": "حجرة حجرية ومائدة",
     "alt": "حجرة حجرية ومائدة",
     "category": "fortress",
     "w": 1168,
@@ -647,7 +590,6 @@ window.CATALOGUE = [
   {
     "id": "p066",
     "src": "assets/img/catalogue/photos/photo-066.webp",
-    "caption": "أيقونة داخل حنية",
     "alt": "أيقونة داخل حنية",
     "category": "fortress",
     "w": 1169,
@@ -658,7 +600,6 @@ window.CATALOGUE = [
   {
     "id": "p067",
     "src": "assets/img/catalogue/photos/photo-067.webp",
-    "caption": "مذبح داخل حجرة مقببة",
     "alt": "مذبح داخل حجرة مقببة",
     "category": "fortress",
     "w": 1168,
@@ -669,7 +610,6 @@ window.CATALOGUE = [
   {
     "id": "p068",
     "src": "assets/img/catalogue/photos/photo-068.webp",
-    "caption": "مزار أمام حنية مزخرفة",
     "alt": "مزار أمام حنية مزخرفة",
     "category": "fortress",
     "w": 1169,
@@ -680,7 +620,6 @@ window.CATALOGUE = [
   {
     "id": "p069",
     "src": "assets/img/catalogue/photos/photo-069.webp",
-    "caption": "واجهة مبنى في الدير",
     "alt": "واجهة مبنى في الدير",
     "category": "rest",
     "w": 1280,
@@ -691,7 +630,6 @@ window.CATALOGUE = [
   {
     "id": "p076",
     "src": "assets/img/catalogue/photos/photo-076.webp",
-    "caption": "سور الدير من أعلى",
     "alt": "سور الدير من أعلى",
     "category": "rest",
     "w": 1280,
@@ -702,7 +640,6 @@ window.CATALOGUE = [
   {
     "id": "p071",
     "src": "assets/img/catalogue/photos/photo-071.webp",
-    "caption": "حديقة داخل الدير",
     "alt": "حديقة داخل الدير",
     "category": "rest",
     "w": 1280,
@@ -713,7 +650,6 @@ window.CATALOGUE = [
   {
     "id": "p073",
     "src": "assets/img/catalogue/photos/photo-073.webp",
-    "caption": "مدخل داخلي وحاجز خشبي",
     "alt": "مدخل داخلي وحاجز خشبي",
     "category": "rest",
     "w": 1280,
@@ -724,7 +660,6 @@ window.CATALOGUE = [
   {
     "id": "p070",
     "src": "assets/img/catalogue/photos/photo-070.webp",
-    "caption": "ممر وساحة داخل الدير",
     "alt": "ممر وساحة داخل الدير",
     "category": "rest",
     "w": 1280,
@@ -735,7 +670,6 @@ window.CATALOGUE = [
   {
     "id": "p078",
     "src": "assets/img/catalogue/photos/photo-078.webp",
-    "caption": "ممر مرتفع بين المباني",
     "alt": "ممر مرتفع بين المباني",
     "category": "rest",
     "w": 1170,
@@ -746,7 +680,6 @@ window.CATALOGUE = [
   {
     "id": "p072",
     "src": "assets/img/catalogue/photos/photo-072.webp",
-    "caption": "مبنى وساحة خارجية",
     "alt": "مبنى وساحة خارجية",
     "category": "rest",
     "w": 1280,
@@ -757,7 +690,6 @@ window.CATALOGUE = [
   {
     "id": "p081",
     "src": "assets/img/catalogue/photos/photo-081.webp",
-    "caption": "واجهة مبنى محاطة بالأشجار",
     "alt": "واجهة مبنى محاطة بالأشجار",
     "category": "rest",
     "w": 1168,
@@ -768,7 +700,6 @@ window.CATALOGUE = [
   {
     "id": "p077",
     "src": "assets/img/catalogue/photos/photo-077.webp",
-    "caption": "ممر خشبي بجوار المبنى",
     "alt": "ممر خشبي بجوار المبنى",
     "category": "rest",
     "w": 1170,
@@ -779,7 +710,6 @@ window.CATALOGUE = [
   {
     "id": "p075",
     "src": "assets/img/catalogue/photos/photo-075.webp",
-    "caption": "بوابة الدير",
     "alt": "بوابة الدير",
     "category": "rest",
     "w": 1226,
@@ -790,7 +720,6 @@ window.CATALOGUE = [
   {
     "id": "p074",
     "src": "assets/img/catalogue/photos/photo-074.webp",
-    "caption": "مبنى في ساحة الدير",
     "alt": "مبنى في ساحة الدير",
     "category": "rest",
     "w": 853,
@@ -801,7 +730,6 @@ window.CATALOGUE = [
   {
     "id": "p082",
     "src": "assets/img/catalogue/photos/photo-082.webp",
-    "caption": "بوابة الدير من الخارج",
     "alt": "بوابة الدير من الخارج",
     "category": "rest",
     "w": 1084,
@@ -812,7 +740,6 @@ window.CATALOGUE = [
   {
     "id": "p079",
     "src": "assets/img/catalogue/photos/photo-079.webp",
-    "caption": "واجهة مبنى في الدير",
     "alt": "واجهة مبنى في الدير",
     "category": "rest",
     "w": 1168,
