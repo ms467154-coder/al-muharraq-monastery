@@ -542,7 +542,9 @@ window.I18N = {
     "الموقع وأسباب التسمية — دير السيدة مريم العذراء المُحرق": "Location and reasons for naming — Monastery of the Virgin Mary, Muharraq",
     "الحصن الأثري — دير السيدة مريم العذراء المُحرق": "The ancient fortress - Monastery of the Virgin Mary, Muharraq",
     "كنيسة العذراء الأثرية — دير السيدة مريم العذراء المُحرق": "The Ancient Church of the Virgin - Monastery of the Virgin Mary, Muharraq",
-    "كنيسة مار جرجس — دير السيدة مريم العذراء المُحرق": "Saint George Church - Monastery of the Virgin Mary, Muharraq"
+    "كنيسة مار جرجس — دير السيدة مريم العذراء المُحرق": "Saint George Church - Monastery of the Virgin Mary, Muharraq",
+    "الأيقونات": "Icons",
+    "امسح الكود تفتح الموقع": "Scan the code to open the website"
   },
   "fr": {
     "الكنيسة الأثرية": "L'Église Ancienne",
@@ -1087,6 +1089,8 @@ window.I18N = {
     "الموقع وأسباب التسمية — دير السيدة مريم العذراء المُحرق": "Localisation et raisons du nom — Monastère de la Vierge Marie, Muharraq",
     "الحصن الأثري — دير السيدة مريم العذراء المُحرق": "L'ancienne forteresse - Monastère de la Vierge Marie, Muharraq",
     "كنيسة العذراء الأثرية — دير السيدة مريم العذراء المُحرق": "L'ancienne église de la Vierge - Monastère de la Vierge Marie, Muharraq",
-    "كنيسة مار جرجس — دير السيدة مريم العذراء المُحرق": "Église Saint-Georges - Monastère de la Vierge Marie, Muharraq"
+    "كنيسة مار جرجس — دير السيدة مريم العذراء المُحرق": "Église Saint-Georges - Monastère de la Vierge Marie, Muharraq",
+    "الأيقونات": "Icônes",
+    "امسح الكود تفتح الموقع": "Scannez le code pour ouvrir le site"
   }
 };
