@@ -342,7 +342,6 @@ background:var(--earth);color:var(--light);font-size:15.5px;font-weight:700;tran
 .lightbox{position:fixed;inset:0;background:rgba(20,18,16,.92);display:none;align-items:center;justify-content:center;z-index:80;padding:20px}
 .lightbox.on{display:flex}
 .lightbox img{max-width:92vw;max-height:82vh;object-fit:contain;border-radius:4px}
-.lb-cap{position:absolute;bottom:24px;inset-inline:0;text-align:center;color:var(--light);font-size:14px}
 .lb-count{position:absolute;top:20px;inset-inline-start:24px;color:var(--light);font-size:13px}
 .lb-x{position:absolute;top:14px;inset-inline-end:18px;color:var(--light);font-size:30px;line-height:1;padding:6px 12px}
 .lb-arrow{position:absolute;top:50%;transform:translateY(-50%);color:var(--light);font-size:34px;padding:10px 16px}

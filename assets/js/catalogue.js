@@ -21,10 +21,10 @@
  window.addEventListener('site-language-change',function(e){lang=e.detail.lang;render();});
  chipsEl.addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;[].forEach.call(chipsEl.children,function(x){x.classList.toggle('on',x===b);});document.getElementById('section-'+b.dataset.cat).scrollIntoView({behavior:'smooth',block:'start'});});
  gal.addEventListener('click',function(e){var b=e.target.closest('.gitem');if(!b)return;openLb(+b.dataset.i);});
- var lb=document.getElementById('lb'),lbImg=document.getElementById('lbImg'),lbCap=document.getElementById('lbCap'),lbCount=document.getElementById('lbCount'),idx=0,lastFocus=null;
+ var lb=document.getElementById('lb'),lbImg=document.getElementById('lbImg'),lbCount=document.getElementById('lbCount'),idx=0,lastFocus=null;
  function openLb(i){idx=i;lastFocus=document.activeElement;paint();lb.classList.add('on');document.body.style.overflow='hidden';document.getElementById('lbX').focus();}
  function closeLb(){lb.classList.remove('on');document.body.style.overflow='';if(lastFocus)lastFocus.focus();}
- function paint(){var it=items[idx];if(!it)return;lbImg.src=it.src;lbImg.alt=itemText(it,'alt');lbImg.setAttribute('data-i18n-alt-ar',it.alt);lbCap.textContent=itemText(it,'alt')+' — '+label((cats.filter(function(c){return c.id===it.category;})[0]||{}).label||'');lbCount.textContent=(idx+1)+' / '+items.length;}
+ function paint(){var it=items[idx];if(!it)return;lbImg.src=it.src;lbImg.alt=itemText(it,'alt');lbImg.setAttribute('data-i18n-alt-ar',it.alt);lbCount.textContent=(idx+1)+' / '+items.length;}
  function step(d){idx=(idx+d+items.length)%items.length;paint();}
  document.getElementById('lbX').addEventListener('click',closeLb);document.getElementById('lbPrev').addEventListener('click',function(){step(-1);});document.getElementById('lbNext').addEventListener('click',function(){step(1);});
  lb.addEventListener('click',function(e){if(e.target===lb)closeLb();});addEventListener('keydown',function(e){if(!lb.classList.contains('on'))return;if(e.key==='Escape')closeLb();if(e.key==='ArrowLeft')step(1);if(e.key==='ArrowRight')step(-1);});
